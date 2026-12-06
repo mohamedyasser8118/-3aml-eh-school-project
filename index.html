@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rafeeq | رفيق — Pitch Deck &amp; Live MVP</title>
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <style>
+    :root {
+      --navy: #1B365D;
+      --navy-deep: #0B1F3A;
+      --teal: #0D9488;
+      --bg: #F8FAFC;
+      --ink: #0F172A;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', 'Cairo', 'Segoe UI', sans-serif;
+      color: var(--ink);
+      background: radial-gradient(circle at 15% 15%, rgba(13, 148, 136, 0.25), transparent 40%),
+                  linear-gradient(135deg, #0B1F3A 0%, #1B365D 60%, #0F5C5A 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 20px;
+    }
+    .hub {
+      width: 100%;
+      max-width: 1020px;
+      background: rgba(248, 250, 252, 0.98);
+      border-radius: 32px;
+      padding: 44px 48px;
+      box-shadow: 0 36px 90px rgba(4, 12, 26, 0.5);
+    }
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .brand-title {
+      margin: 0;
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+    .brand-title span.ar {
+      font-family: 'Cairo', sans-serif;
+      color: var(--teal);
+      margin-left: 8px;
+    }
+    .hero-sub {
+      margin: 6px 0 0;
+      font-size: 17px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .pill-tag {
+      background: #CCFBF1;
+      color: #0F766E;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 800;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+    @media (max-width: 760px) {
+      .cards-grid { grid-template-columns: 1fr; }
+      .hub { padding: 28px 22px; }
+    }
+    .launch-card {
+      text-decoration: none;
+      background: #FFFFFF;
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+    .launch-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--teal);
+      box-shadow: 0 20px 44px rgba(27, 54, 93, 0.12);
+    }
+    .card-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: rgba(13, 148, 136, 0.12);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .launch-card.is-navy .card-icon {
+      background: rgba(27, 54, 93, 0.1);
+      color: var(--navy);
+    }
+    .card-icon svg { width: 30px; height: 30px; }
+    .launch-card h2 {
+      margin: 0;
+      font-size: 25px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .launch-card p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.5;
+      font-weight: 500;
+    }
+    .launch-cta {
+      margin-top: auto;
+      padding-top: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--teal);
+    }
+    .hints-box {
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+    }
+    .kbd {
+      display: inline-block;
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-weight: 800;
+      margin-right: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="hub">
+    <div class="hero">
+      <div class="brand-row">
+        <svg viewBox="0 0 48 48" width="54" height="54" fill="none" aria-hidden="true">
+          <rect width="48" height="48" rx="14" fill="#0D9488"/>
+          <path d="M24 9L12.5 13.8V23C12.5 30.3 17.4 37.1 24 39C30.6 37.1 35.5 30.3 35.5 23V13.8L24 9Z" stroke="#FFFFFF" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M19 23.8L22.5 27.3L29.5 20.3" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h1 class="brand-title">Rafeeq <span class="ar" dir="rtl">رفيق</span></h1>
+          <p class="hero-sub">Egypt’s Arabic-First School–Parent Communication &amp; Child-Safety Hub</p>
+        </div>
+      </div>
+      <span class="pill-tag">Offline-Ready · Runs via file://</span>
+    </div>
+
+    <div class="cards-grid">
+      <a class="launch-card is-navy" href="presentation/index.html#/1">
+        <div class="card-icon"><i data-lucide="monitor"></i></div>
+        <h2>10-Slide Pitch Deck (7:00)</h2>
+        <p>Full 1920×1080 interactive presentation with speaker notes, 7-minute timer HUD, overview grid, presenter window, and live embedded MVP demo on Slide 3.</p>
+        <span class="launch-cta">Launch Pitch Deck <i data-lucide="arrow-right"></i></span>
+      </a>
+
+      <a class="launch-card" href="app/index.html">
+        <div class="card-icon"><i data-lucide="smartphone"></i></div>
+        <h2>4-Screen Live MVP Prototype</h2>
+        <p>Interactive Arabic-first RTL (with instant EN/LTR toggle) mobile web app following Mona’s 60-second evening flow: KYC &amp; PDPL, Daily Card, Broadcasts, and 2-Tap Booking.</p>
+        <span class="launch-cta">Open Interactive App <i data-lucide="arrow-right"></i></span>
+      </a>
+    </div>
+
+    <div class="hints-box">
+      <div><span class="kbd">→</span> <span class="kbd">Space</span> Next / Previous slide</div>
+      <div><span class="kbd">N</span> Speaker notes drawer &nbsp; <span class="kbd">P</span> Presenter view</div>
+      <div><span class="kbd">O</span> Slide overview grid &nbsp; <span class="kbd">T</span> / <span class="kbd">R</span> Timer</div>
+      <div>MVP School Code: <span class="kbd">482910</span> (or Scan QR)</div>
+    </div>
+  </main>
+
+  <script src="assets/vendor/lucide.min.js"></script>
+  <script>
+    if (window.lucide) window.lucide.createIcons();
+  </script>
+</body>
+</html>
