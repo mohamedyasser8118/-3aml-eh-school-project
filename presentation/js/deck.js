@@ -33,9 +33,12 @@
 
   function scaleDeck() {
     var deck = document.getElementById('deck');
-    if (!deck || isPresenter) return;
-    var scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
-    deck.style.transform = 'scale(' + scale + ')';
+    var viewport = document.getElementById('stageViewport');
+    if (!deck || !viewport || isPresenter) return;
+    var vw = viewport.clientWidth || window.innerWidth;
+    var vh = viewport.clientHeight || window.innerHeight;
+    var scale = Math.min(vw / 1920, vh / 1080);
+    deck.style.transform = 'translate(-50%, -50%) scale(' + scale + ')';
   }
 
   function fmtSec(sec) {
@@ -212,6 +215,10 @@
     if (prog) {
       prog.style.width = (((current + 1) / totalSlides) * 100) + '%';
     }
+    var dockCount = document.getElementById('dockSlideCount');
+    if (dockCount) {
+      dockCount.textContent = 'Slide ' + (current + 1) + ' / ' + totalSlides;
+    }
 
     var targetHash = '#/' + (current + 1);
     if (window.location.hash !== targetHash && !isPresenter) {
@@ -245,7 +252,7 @@
     var ov = document.getElementById('demoOverlay');
     var ifr = document.getElementById('liveDemoIframe');
     if (!ov || !ifr) return;
-    if (!ifr.src) ifr.src = '../app/index.html?stage=1';
+    if (!ifr.src) ifr.src = '../app/index.html?stage=1&step=1';
     ov.classList.add('is-open');
   }
 
@@ -313,9 +320,38 @@
     if (h) h.classList.toggle('is-open');
   }
 
-  function toggleHud() {
+  var timerEnabled = true;
+
+  function setTimerVisible(show) {
+    timerEnabled = show;
     var hud = document.getElementById('timerHud');
-    if (hud) hud.classList.toggle('is-hidden');
+    var addBtn = document.getElementById('addTimerBtn');
+    if (hud) hud.classList.toggle('is-hidden', !show);
+    if (addBtn) addBtn.style.display = show ? 'none' : 'inline-flex';
+  }
+
+  function toggleHud() {
+    setTimerVisible(!timerEnabled);
+  }
+
+  function toggleDock() {
+    var dock = document.getElementById('controlDock');
+    var restore = document.getElementById('restoreDockBtn');
+    if (!dock) return;
+    var hiding = !dock.classList.contains('is-hidden');
+    dock.classList.toggle('is-hidden', hiding);
+    if (restore) restore.classList.toggle('is-visible', hiding);
+    requestAnimationFrame(scaleDeck);
+  }
+
+  function updateFullscreenBtn() {
+    var btn = document.getElementById('fullscreenBtn');
+    if (!btn) return;
+    var isFs = !!document.fullscreenElement;
+    btn.innerHTML = '<i data-lucide="' + (isFs ? 'minimize' : 'maximize') + '"></i><span>' +
+      (isFs ? 'Exit Fullscreen' : 'Fullscreen (F)') + '</span>';
+    if (window.lucide) window.lucide.createIcons();
+    requestAnimationFrame(scaleDeck);
   }
 
   function toggleFullscreen() {
@@ -393,6 +429,13 @@
   });
 
   window.addEventListener('resize', scaleDeck);
+  document.addEventListener('fullscreenchange', updateFullscreenBtn);
+  if (window.ResizeObserver) {
+    var vpObs = document.getElementById('stageViewport');
+    if (vpObs) {
+      new ResizeObserver(scaleDeck).observe(vpObs);
+    }
+  }
   window.addEventListener('hashchange', function () {
     goToSlide(parseHash(), false);
   });
@@ -449,6 +492,8 @@
       resetTimer();
     } else if (k === 'h' || k === 'H') {
       toggleHud();
+    } else if (k === 'b' || k === 'B') {
+      toggleDock();
     }
   });
 
@@ -478,6 +523,16 @@
     if (timerRunning) pauseTimer(); else startTimer();
   });
   document.getElementById('hudResetBtn').addEventListener('click', resetTimer);
+  document.getElementById('removeTimerBtn').addEventListener('click', function () { setTimerVisible(false); });
+  document.getElementById('addTimerBtn').addEventListener('click', function () { setTimerVisible(true); });
+  document.getElementById('dockPrevBtn').addEventListener('click', function () { goToSlide(current - 1, true); });
+  document.getElementById('dockNextBtn').addEventListener('click', function () { goToSlide(current + 1, true); });
+  document.getElementById('dockOverviewBtn').addEventListener('click', toggleOverview);
+  document.getElementById('dockPresenterBtn').addEventListener('click', openPresenter);
+  document.getElementById('fullscreenBtn').addEventListener('click', toggleFullscreen);
+  document.getElementById('dockHelpBtn').addEventListener('click', toggleHelp);
+  document.getElementById('hideDockBtn').addEventListener('click', toggleDock);
+  document.getElementById('restoreDockBtn').addEventListener('click', toggleDock);
   document.getElementById('hudNotesBtn').addEventListener('click', toggleNotes);
   document.getElementById('notesCloseBtn').addEventListener('click', toggleNotes);
   document.getElementById('liveDemoOpenBtn').addEventListener('click', openDemoOverlay);

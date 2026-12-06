@@ -8,8 +8,9 @@
   <link rel="stylesheet" href="css/deck.css" />
 </head>
 <body>
-  <div class="stage-viewport" id="stageViewport">
-    <main class="deck" id="deck">
+  <div class="deck-shell" id="deckShell">
+    <div class="stage-viewport" id="stageViewport">
+      <main class="deck" id="deck">
       <div class="deck-progress"><div class="deck-progress-fill" id="deckProgressFill"></div></div>
 
       <!-- ==================== SLIDE 1: HOOK & 60s ELEVATOR PITCH ==================== -->
@@ -724,18 +725,42 @@
         </aside>
       </section>
     </main>
+    </div>
+
+    <!-- Bottom Control Dock (Never covers slides) -->
+    <footer class="control-dock" id="controlDock" aria-label="Presentation controls">
+      <div class="dock-group">
+        <button type="button" class="dock-btn" id="dockPrevBtn"><i data-lucide="chevron-left"></i><span>Prev</span></button>
+        <span class="dock-slide-count" id="dockSlideCount">Slide 1 / 8</span>
+        <button type="button" class="dock-btn" id="dockNextBtn"><span>Next</span><i data-lucide="chevron-right"></i></button>
+        <button type="button" class="dock-btn" id="hudNotesBtn"><i data-lucide="file-text"></i><span>Notes (N)</span></button>
+        <button type="button" class="dock-btn" id="dockOverviewBtn"><i data-lucide="monitor"></i><span>Overview (O)</span></button>
+        <button type="button" class="dock-btn" id="dockPresenterBtn"><span>Presenter (P)</span></button>
+      </div>
+
+      <div class="dock-group">
+        <div class="timer-pill" id="timerHud">
+          <i data-lucide="clock" style="width:15px;height:15px;color:#2DD4BF;"></i>
+          <span id="hudSlideLeft">0:45 left</span>
+          <span style="opacity:0.4;">|</span>
+          <span id="hudTotal">00:00 / 07:00</span>
+          <span class="hud-cue" id="hudCue" style="display:none;"></span>
+          <button type="button" class="hud-btn" id="hudToggleBtn">Start</button>
+          <button type="button" class="hud-btn" id="hudResetBtn">Reset</button>
+          <button type="button" class="hud-btn" id="removeTimerBtn" title="Remove timer from view"><i data-lucide="x" style="width:12px;height:12px;"></i> Remove Timer</button>
+        </div>
+        <button type="button" class="dock-btn is-teal" id="addTimerBtn" style="display:none;"><i data-lucide="plus"></i><span>Add Timer</span></button>
+      </div>
+
+      <div class="dock-group">
+        <button type="button" class="dock-btn" id="fullscreenBtn"><i data-lucide="maximize"></i><span>Fullscreen (F)</span></button>
+        <button type="button" class="dock-btn" id="dockHelpBtn" title="Shortcuts"><i data-lucide="help-circle"></i></button>
+        <button type="button" class="dock-btn" id="hideDockBtn"><i data-lucide="eye-off"></i><span>Hide Bar (B)</span></button>
+      </div>
+    </footer>
   </div>
 
-  <!-- Timer HUD -->
-  <div class="timer-hud" id="timerHud">
-    <span id="hudSlideLeft">0:45 left</span>
-    <span style="opacity:0.45;">|</span>
-    <span id="hudTotal">00:00 / 07:00</span>
-    <span class="hud-cue" id="hudCue" style="display:none;"></span>
-    <button type="button" class="hud-btn" id="hudToggleBtn">Start</button>
-    <button type="button" class="hud-btn" id="hudResetBtn">Reset</button>
-    <button type="button" class="hud-btn" id="hudNotesBtn">Notes (N)</button>
-  </div>
+  <button type="button" class="dock-restore-btn" id="restoreDockBtn"><i data-lucide="eye" style="width:14px;height:14px;"></i><span>Show Controls (B)</span></button>
 
   <!-- Speaker Notes Drawer -->
   <section class="notes-drawer" id="notesDrawer" aria-label="Speaker Notes">
@@ -763,7 +788,8 @@
         <div><span class="kbd">O</span> 8-slide overview grid</div>
         <div><span class="kbd">P</span> Synced presenter window</div>
         <div><span class="kbd">T</span> / <span class="kbd">R</span> Start-Pause / Reset timer</div>
-        <div><span class="kbd">H</span> Hide/show timer HUD</div>
+        <div><span class="kbd">H</span> Add / Remove timer</div>
+        <div><span class="kbd">B</span> Hide / Show control bar</div>
         <div><span class="kbd">F</span> Fullscreen</div>
         <div><span class="kbd">Esc</span> Close modal / Live Demo</div>
       </div>

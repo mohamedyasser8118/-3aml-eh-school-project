@@ -18,7 +18,8 @@ Zero-build, offline-capable HTML5 + CSS3 + Vanilla JS startup showcase aligned w
 | 7 | Business Model & Go-to-Market Strategy | 1:00 | 5:15 – 6:15 |
 | 8 | SWOT Readiness, Roadmap & The Ask | 0:45 | 6:15 – 7:00 |
 
-- **Shortcuts:** `→`/`↓`/`Space`/`Enter` next · `←`/`↑`/`Backspace` prev · `N` speaker notes · `O` 8-slide overview · `P` synced presenter popup (`?presenter`) · `T`/`R`/`H` timer start-pause/reset/hide (shows `3:30 Halfway` and `6:15 Final 45s` cues) · `F` fullscreen · `?` rehearsal help · `Esc` close overlay.
+- **Shortcuts:** `→`/`↓`/`Space`/`Enter` next · `←`/`↑`/`Backspace` prev · `N` speaker notes · `O` 8-slide overview · `P` synced presenter popup (`?presenter`) · `T`/`R` timer start-pause/reset · `H` add/remove timer · `B` hide/show control bar · `F` fullscreen · `?` rehearsal help · `Esc` close overlay.
+- **Control Dock:** Sits strictly below the scaled slide so the timer and buttons never cover any slide content; use **Remove Timer / Add Timer** or **Hide Bar (B)** anytime.
 - **Export to PDF:** Open `presentation/index.html`, press `Ctrl + P`, select **Save as PDF**, enable **Background graphics**, and set Margins to **None** (8 landscape `1920×1080` pages).
 
 ## Dual-Role MVP Walkthrough (`app/index.html`) — "A Day in Youssef's Life"
@@ -31,7 +32,9 @@ Shows **Ms. Salma's Teacher Portal** (KG1 Butterflies Class) and **Nour's Arabic
 6. **5:00 PM — 30-Second Visual Progress Dashboard:** Shows all 4 cards (`96%` Attendance Rate, Daily Care Summary, Monthly Green Smiley Behavioral Trend `4.2/5 ★`, and `3.25 Proficient` Academic Progress).
 
 ### App URL Query Parameters
+- **View Modes & Full Interactivity:** Use the side control rail to switch between **Dual Phones**, **Focus: Ms. Salma**, or **Focus: Nour**, step through the 6-milestone Day Checklist (`Next Step ▶` or `Auto-Play Full Day`), toggle any classmate's attendance, add quick care tags/notes, click prior grading chips to test Drop-Lowest live, and tap any 5:00 PM Progress Dashboard card or **Day Log** event.
 - `stage=1`: Embedded dual-phone stage (used on Slide 4 and Fullscreen Live Demo overlay)
+- `mode=dual|teacher|parent`: Open desktop directly in Dual or Focus mode
 - `step=1..6`: Jump directly to any time-of-day step (`8:00 AM` through `5:00 PM`)
 - `embed=1&role=teacher|parent`: Single-phone `390×844` frameless embed
 - `lang=en`: Start in English (`ar` default)
