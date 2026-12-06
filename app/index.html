@@ -3,135 +3,98 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>رفيق | Rafeeq — MVP Prototype</title>
+  <title>رفيق | Rafeeq — A Day in Youssef's Life MVP</title>
   <link rel="stylesheet" href="../assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/app.css" />
 </head>
 <body>
-  <div class="desktop-stage" id="desktopStage">
-    <!-- Side Panel (Desktop only, hidden on <=520px and embed=1) -->
-    <aside class="side-panel" id="sidePanel" aria-label="Demo controls">
-      <div class="brand-lockup">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
-            <rect width="40" height="40" rx="12" fill="#0D9488"/>
-            <path d="M20 7.5L10.5 11.5V19.2C10.5 25.3 14.55 30.9 20 32.5C25.45 30.9 29.5 25.3 29.5 19.2V11.5L20 7.5Z" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
-            <path d="M16 19.8L18.8 22.6L24.5 16.9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </span>
-        <div>
-          <div class="brand-name" data-brand>رفيق</div>
-          <div class="brand-sub" data-i18n="demo_title">النموذج التفاعلي — رحلة منى في 60 ثانية</div>
-        </div>
-      </div>
-
-      <div class="panel-steps" id="panelSteps">
-        <button type="button" class="panel-step is-active" data-action="jump-screen" data-screen="1">
-          <span class="step-dot">1</span>
-          <span data-i18n="step1_label">1. التفعيل والموافقة (PDPL)</span>
-        </button>
-        <button type="button" class="panel-step" data-action="jump-screen" data-screen="2">
-          <span class="step-dot">2</span>
-          <span data-i18n="step2_label">2. بطاقة اليوم للأبناء</span>
-        </button>
-        <button type="button" class="panel-step" data-action="jump-screen" data-screen="3">
-          <span class="step-dot">3</span>
-          <span data-i18n="step3_label">3. الإشعارات وتأكيد القراءة</span>
-        </button>
-        <button type="button" class="panel-step" data-action="jump-screen" data-screen="4">
-          <span class="step-dot">4</span>
-          <span data-i18n="step4_label">4. حجز موعد في خطوتين</span>
-        </button>
-      </div>
-
-      <div class="panel-controls">
-        <button type="button" class="panel-btn" data-action="toggle-lang">
-          <i data-lucide="languages"></i>
-          <span data-i18n="toggle_lang">English</span>
-        </button>
-        <button type="button" class="panel-btn" data-action="reset-demo">
-          <i data-lucide="rotate-ccw"></i>
-          <span data-i18n="reset_demo">إعادة ضبط العرض</span>
-        </button>
-      </div>
-
-      <div class="panel-hint">
-        <i data-lucide="sparkles"></i>
-        <span data-i18n="try_code_hint">جرّبي الكود: 482910</span>
-      </div>
-
-      <a class="panel-back-link" href="../presentation/index.html#/3" data-i18n="back_to_deck">← العودة إلى العرض التقديمي</a>
-    </aside>
-
-    <!-- Phone Device Frame -->
-    <main class="phone-frame" id="phoneFrame">
-      <div class="phone-screen">
-        <!-- Status Bar (Desktop bezel only) -->
-        <div class="status-bar" aria-hidden="true">
-          <span class="status-time" id="statusTime">8:05</span>
-          <div class="notch-pill"></div>
-          <div class="status-icons">
-            <i data-lucide="signal"></i>
-            <i data-lucide="wifi"></i>
-            <i data-lucide="battery"></i>
+  <div class="studio-shell" id="studioShell">
+    <!-- Top Studio Header & 6-Step Timeline (Desktop & Stage=1) -->
+    <header class="studio-header" id="studioHeader">
+      <div class="studio-brand-row">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="36" height="36" fill="none">
+              <rect width="40" height="40" rx="12" fill="#0D9488"/>
+              <path d="M20 7.5L10.5 11.5V19.2C10.5 25.3 14.55 30.9 20 32.5C25.45 30.9 29.5 25.3 29.5 19.2V11.5L20 7.5Z" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M16 19.8L18.8 22.6L24.5 16.9" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div>
+            <div class="brand-name" data-brand>رفيق</div>
+            <div class="brand-sub" data-i18n="studio_subtitle">يوم في حياة يوسف — نموذج الـ MVP الأساسي</div>
           </div>
         </div>
 
-        <!-- Scrollable Screen Viewport -->
-        <div class="screen-container" id="screenContainer">
-          <section class="screen is-active" id="screen-1" data-screen="1"></section>
-          <section class="screen" id="screen-2" data-screen="2"></section>
-          <section class="screen" id="screen-3" data-screen="3"></section>
-          <section class="screen" id="screen-4" data-screen="4"></section>
+        <div class="studio-actions">
+          <button type="button" class="studio-btn is-teal" id="autoPlayBtn" data-action="toggle-autoplay">
+            <i data-lucide="play"></i>
+            <span data-i18n="autoplay_btn">تشغيل تلقائي</span>
+          </button>
+          <button type="button" class="studio-btn" data-action="toggle-lang">
+            <i data-lucide="languages"></i>
+            <span data-i18n="toggle_lang">English</span>
+          </button>
+          <button type="button" class="studio-btn" data-action="reset-day">
+            <i data-lucide="rotate-ccw"></i>
+            <span data-i18n="reset_day">إعادة ضبط اليوم</span>
+          </button>
+          <a class="studio-back-link" href="../presentation/index.html#/4" data-i18n="back_to_deck">← العودة للعرض التقديمي</a>
         </div>
+      </div>
 
-        <!-- Persistent Bottom Navigation (Hidden on Screen 1) -->
-        <nav class="bottom-nav is-hidden" id="bottomNav" aria-label="Main navigation">
-          <button type="button" class="nav-tab is-active" data-action="nav" data-screen="2">
-            <i data-lucide="list-checks"></i>
-            <span data-i18n="nav_today">بطاقة اليوم</span>
-          </button>
-          <button type="button" class="nav-tab" data-action="nav" data-screen="3">
-            <span class="nav-icon-wrap">
-              <i data-lucide="bell"></i>
-              <span class="nav-badge" id="navBadge">1</span>
-            </span>
-            <span data-i18n="nav_broadcasts">الإشعارات</span>
-          </button>
-          <button type="button" class="nav-tab" data-action="nav" data-screen="4">
-            <i data-lucide="calendar-days"></i>
-            <span data-i18n="nav_bookings">المواعيد</span>
-          </button>
-        </nav>
+      <div class="timeline-bar" id="timelineBar">
+        <button type="button" class="timeline-step is-active" data-action="jump-step" data-step="1" data-i18n="step_btn_1">1 · 8:00 ص التفعيل</button>
+        <button type="button" class="timeline-step" data-action="jump-step" data-step="2" data-i18n="step_btn_2">2 · 8:15 ص الحضور</button>
+        <button type="button" class="timeline-step" data-action="jump-step" data-step="3" data-i18n="step_btn_3">3 · 12:45 م الرعاية</button>
+        <button type="button" class="timeline-step" data-action="jump-step" data-step="4" data-i18n="step_btn_4">4 · 1:30 م التقييم</button>
+        <button type="button" class="timeline-step" data-action="jump-step" data-step="5" data-i18n="step_btn_5">5 · 2:30 م الباص</button>
+        <button type="button" class="timeline-step" data-action="jump-step" data-step="6" data-i18n="step_btn_6">6 · 5:00 م لوحة التقدم</button>
+      </div>
+    </header>
 
-        <!-- Toast Container -->
-        <div class="toast-host" id="toastHost" aria-live="polite"></div>
+    <!-- Mobile Role Switcher (<=900px, non-embed) -->
+    <div class="mobile-role-bar" id="mobileRoleBar">
+      <button type="button" class="mobile-role-btn is-active" data-action="switch-mobile-role" data-role="parent" data-i18n="role_parent_pill">👩 نور — أم يوسف</button>
+      <button type="button" class="mobile-role-btn" data-action="switch-mobile-role" data-role="teacher" data-i18n="role_teacher_pill">👩‍🏫 أ. سلمى — المعلمة</button>
+      <button type="button" class="mobile-lang-btn" data-action="toggle-lang" data-i18n="toggle_lang">English</button>
+    </div>
 
-        <!-- Bottom Sheet Container -->
-        <div class="sheet-backdrop" id="sheetBackdrop" data-action="close-sheet">
-          <div class="bottom-sheet" id="bottomSheet" role="dialog" aria-modal="true"></div>
+    <!-- Dual-Phone Stage -->
+    <main class="dual-stage" id="dualStage">
+      <!-- Teacher Portal Column -->
+      <div class="phone-col" id="teacherCol">
+        <div class="phone-role-tag is-teacher">
+          <i data-lucide="graduation-cap"></i>
+          <span data-i18n="teacher_phone_label">بوابة المعلمة — أ. سلمى (فصل الفراشات KG1)</span>
         </div>
+        <div class="phone-frame" id="teacherPhoneFrame">
+          <div class="phone-screen" id="teacherScreenRoot"></div>
+        </div>
+      </div>
 
-        <!-- QR Scanner Overlay -->
-        <div class="qr-overlay" id="qrOverlay" aria-hidden="true">
-          <div class="qr-overlay-top">
-            <span class="qr-overlay-brand" data-brand>رفيق</span>
-            <button type="button" class="qr-cancel-btn" data-action="close-qr" data-i18n="s1_qr_cancel">إلغاء</button>
-          </div>
-          <div class="qr-viewfinder">
-            <div class="qr-corner tl"></div>
-            <div class="qr-corner tr"></div>
-            <div class="qr-corner bl"></div>
-            <div class="qr-corner br"></div>
-            <div class="qr-scan-line"></div>
-            <i data-lucide="qr-code" class="qr-ghost-icon"></i>
-          </div>
-          <p class="qr-overlay-hint" data-i18n="s1_qr_scanning">وجّهي الكاميرا نحو رمز QR على كارت المدرسة...</p>
+      <!-- Live Sync Bridge -->
+      <div class="sync-bridge" id="syncBridge" aria-hidden="true">
+        <div class="sync-pulse-circle" id="syncPulse">
+          <i data-lucide="radio"></i>
+        </div>
+        <span class="sync-label" data-i18n="sync_live_badge">تزامن فوري ✓</span>
+      </div>
+
+      <!-- Parent App Column -->
+      <div class="phone-col" id="parentCol">
+        <div class="phone-role-tag is-parent">
+          <i data-lucide="heart-handshake"></i>
+          <span data-i18n="parent_phone_label">تطبيق ولي الأمر — نور (أم يوسف • KG1)</span>
+        </div>
+        <div class="phone-frame" id="parentPhoneFrame">
+          <div class="phone-screen" id="parentScreenRoot"></div>
         </div>
       </div>
     </main>
   </div>
 
+  <!-- Global Toast & Bottom Sheet & QR Scanner inside Parent App or Shell -->
   <script src="../assets/vendor/lucide.min.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/app.js"></script>

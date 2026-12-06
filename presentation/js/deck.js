@@ -3,24 +3,24 @@
 
   var BRAND = { en: 'Rafeeq', ar: 'رفيق' };
   var CONFIG = {
-    contactQR: 'Rafeeq — School–Parent Communication Pilot | ITI Business Workshop'
+    contactQR: 'Rafeeq (رفيق) — Egypt KG & Play School Pilot | ITI Business Workshop'
   };
 
-  var BUDGETS = [40, 40, 70, 45, 45, 45, 45, 30, 30, 30];
-  var TOTAL_BUDGET = 420; // 7:00
+  var BUDGETS = [45, 45, 50, 70, 50, 55, 60, 45]; // Total = 420s = 7:00 exact
+  var TOTAL_BUDGET = 420;
 
   var isPresenter = new URLSearchParams(window.location.search).get('presenter') !== null;
   var slides = Array.from(document.querySelectorAll('.slide'));
   var totalSlides = slides.length;
-  var current = 0; // 0-based
+  var current = 0;
 
   var timerRunning = false;
   var totalElapsed = 0;
   var slideElapsed = 0;
   var timerInterval = null;
   var presenterPopup = null;
-  var slide3IframesLoaded = false;
-  var slide4Counted = false;
+  var slide4StageLoaded = false;
+  var slide5Counted = false;
 
   function applyBrand() {
     document.querySelectorAll('[data-brand]').forEach(function (el) {
@@ -34,9 +34,7 @@
   function scaleDeck() {
     var deck = document.getElementById('deck');
     if (!deck || isPresenter) return;
-    var vw = window.innerWidth;
-    var vh = window.innerHeight;
-    var scale = Math.min(vw / 1920, vh / 1080);
+    var scale = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
     deck.style.transform = 'scale(' + scale + ')';
   }
 
@@ -54,10 +52,17 @@
     return m + ':' + s;
   }
 
+  function getMilestoneCue(elapsed) {
+    if (elapsed >= 375) return '6:15 · Final 45s Cue';
+    if (elapsed >= 210 && elapsed < 235) return '3:30 · Halfway Cue';
+    return '';
+  }
+
   function updateHud() {
     var hud = document.getElementById('timerHud');
     var slideLeftEl = document.getElementById('hudSlideLeft');
     var totalEl = document.getElementById('hudTotal');
+    var cueEl = document.getElementById('hudCue');
     var toggleBtn = document.getElementById('hudToggleBtn');
     if (!hud || !slideLeftEl || !totalEl) return;
 
@@ -66,12 +71,15 @@
     totalEl.textContent = fmtPad(totalElapsed) + ' / 07:00';
     if (toggleBtn) toggleBtn.textContent = timerRunning ? 'Pause' : 'Start';
 
-    hud.classList.remove('is-warn', 'is-over');
-    if (rem < 0) {
-      hud.classList.add('is-over');
-    } else if (rem <= 10) {
-      hud.classList.add('is-warn');
+    var cue = getMilestoneCue(totalElapsed);
+    if (cueEl) {
+      cueEl.textContent = cue;
+      cueEl.style.display = cue ? 'inline-block' : 'none';
     }
+
+    hud.classList.remove('is-warn', 'is-over');
+    if (rem < 0) hud.classList.add('is-over');
+    else if (rem <= 10) hud.classList.add('is-warn');
   }
 
   function startTimer() {
@@ -124,33 +132,31 @@
     if (bodyEl) bodyEl.textContent = getNotesFor(current);
   }
 
-  function loadSlide3Iframes() {
-    if (slide3IframesLoaded) return;
-    slide3IframesLoaded = true;
-    var slide3 = slides[2];
-    if (!slide3) return;
-    slide3.querySelectorAll('iframe[data-src]').forEach(function (ifr) {
+  function loadSlide4Stage() {
+    if (slide4StageLoaded) return;
+    slide4StageLoaded = true;
+    var ifr = document.getElementById('slide4StageIframe');
+    if (ifr && ifr.getAttribute('data-src')) {
       ifr.src = ifr.getAttribute('data-src');
-    });
+    }
   }
 
-  function animateSlide4Counters() {
-    if (slide4Counted) return;
-    slide4Counted = true;
-    var slide4 = slides[3];
-    if (!slide4) return;
-    slide4.querySelectorAll('[data-count-to]').forEach(function (el) {
+  function animateSlide5Counters() {
+    if (slide5Counted) return;
+    slide5Counted = true;
+    var slide5 = slides[4];
+    if (!slide5) return;
+    slide5.querySelectorAll('[data-count-to]').forEach(function (el) {
       var target = parseFloat(el.getAttribute('data-count-to'));
       var prefix = el.getAttribute('data-prefix') || '';
       var suffix = el.getAttribute('data-suffix') || '';
-      var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      var decimals = parseInt(el.getAttribute('data-decimals') || '2', 10);
       var start = performance.now();
-      var dur = 800;
+      var dur = 750;
       function tick(now) {
         var p = Math.min(1, (now - start) / dur);
         var eased = 1 - Math.pow(1 - p, 3);
-        var val = (target * eased).toFixed(decimals);
-        el.textContent = prefix + val + suffix;
+        el.textContent = prefix + (target * eased).toFixed(decimals) + suffix;
         if (p < 1) requestAnimationFrame(tick);
       }
       requestAnimationFrame(tick);
@@ -158,7 +164,7 @@
   }
 
   function renderQR() {
-    var qrEl = document.getElementById('slide10Qr');
+    var qrEl = document.getElementById('slide8Qr');
     if (!qrEl || qrEl.dataset.rendered) return;
     if (typeof window.qrcode === 'function') {
       var q = window.qrcode(0, 'M');
@@ -212,9 +218,9 @@
       history.replaceState(null, '', targetHash);
     }
 
-    if (current === 2) loadSlide3Iframes();
-    if (current === 3 && fromUserNav) animateSlide4Counters();
-    if (current === 9) renderQR();
+    if (current === 3) loadSlide4Stage();
+    if (current === 4 && fromUserNav) animateSlide5Counters();
+    if (current === 7) renderQR();
 
     updateNotesDrawer();
     updateHud();
@@ -238,13 +244,8 @@
   function openDemoOverlay() {
     var ov = document.getElementById('demoOverlay');
     var ifr = document.getElementById('liveDemoIframe');
-    var bezel = document.getElementById('demoBezel');
     if (!ov || !ifr) return;
-    if (!ifr.src) ifr.src = '../app/index.html?embed=1';
-    if (bezel) {
-      var scale = Math.min((window.innerHeight * 0.9) / 872, (window.innerWidth * 0.9) / 418, 1.05);
-      bezel.style.transform = 'scale(' + scale + ')';
-    }
+    if (!ifr.src) ifr.src = '../app/index.html?stage=1';
     ov.classList.add('is-open');
   }
 
@@ -272,19 +273,14 @@
         inner.className = 'overview-thumb-inner';
         var clone = s.cloneNode(true);
         clone.classList.add('is-active');
+        clone.classList.remove('is-entering');
         clone.style.position = 'relative';
         clone.style.opacity = '1';
         clone.style.visibility = 'visible';
-        clone.querySelectorAll('.anim').forEach(function (a) {
-          a.style.opacity = '1';
-          a.style.transform = 'none';
-          a.style.animation = 'none';
-        });
-        // Avoid duplicating heavy iframes in overview thumbnails
         clone.querySelectorAll('iframe').forEach(function (ifr) {
           var ph = document.createElement('div');
-          ph.style.cssText = 'width:100%;height:100%;background:#E2E8F0;display:flex;align-items:center;justify-content:center;font-weight:800;color:#1B365D;font-size:28px;';
-          ph.textContent = 'MVP';
+          ph.style.cssText = 'width:100%;height:100%;background:#1B365D;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:34px;border-radius:20px;';
+          ph.textContent = "Live MVP — A Day in Youssef's Life";
           ifr.replaceWith(ph);
         });
         inner.appendChild(clone);
@@ -299,7 +295,7 @@
         grid.appendChild(card);
 
         requestAnimationFrame(function () {
-          var w = thumb.clientWidth || 280;
+          var w = thumb.clientWidth || 340;
           inner.style.transform = 'scale(' + (w / 1920) + ')';
         });
       });
@@ -332,7 +328,7 @@
 
   function openPresenter() {
     var url = window.location.href.split('#')[0].split('?')[0] + '?presenter';
-    presenterPopup = window.open(url, 'rafeeq_presenter', 'width=1100,height=760');
+    presenterPopup = window.open(url, 'rafeeq_presenter', 'width=1140,height=780');
     setTimeout(syncPresenter, 450);
   }
 
@@ -344,16 +340,21 @@
     var notesEl = document.getElementById('pNotes');
     var sTimerEl = document.getElementById('pSlideTimer');
     var tTimerEl = document.getElementById('pTotalTimer');
+    var cueEl = document.getElementById('pCueBadge');
 
     function paint(i, tEl, sEl) {
       current = i;
-      if (idxEl) idxEl.textContent = 'Slide ' + (i + 1) + ' / ' + totalSlides;
+      if (idxEl) idxEl.textContent = 'Slide ' + (i + 1) + ' / ' + totalSlides + ' (' + fmtSec(BUDGETS[i]) + ')';
       if (curEl) curEl.textContent = getTitleFor(i);
       if (nextEl) nextEl.textContent = i + 1 < totalSlides ? getTitleFor(i + 1) : 'End of presentation';
       if (notesEl) notesEl.textContent = getNotesFor(i);
       var rem = BUDGETS[i] - sEl;
       if (sTimerEl) sTimerEl.textContent = rem >= 0 ? fmtSec(rem) + ' left' : fmtSec(Math.abs(rem)) + ' over';
       if (tTimerEl) tTimerEl.textContent = fmtPad(tEl) + ' / 07:00';
+      if (cueEl) {
+        var c = getMilestoneCue(tEl);
+        cueEl.textContent = c || 'On Pace';
+      }
     }
 
     paint(0, 0, 0);
@@ -379,7 +380,6 @@
     });
   }
 
-  // Event listeners
   if (isPresenter) {
     applyBrand();
     renderPresenterView();
@@ -452,18 +452,13 @@
     }
   });
 
-  // Click left/right 20% edge zones
   document.getElementById('stageViewport').addEventListener('click', function (e) {
-    if (e.target.closest('button, a, .timer-hud, .notes-drawer, .overlay-modal, .mini-phone-shell')) return;
+    if (e.target.closest('button, a, .timer-hud, .notes-drawer, .overlay-modal, .s4-stage-frame')) return;
     var xRatio = e.clientX / window.innerWidth;
-    if (xRatio >= 0.8) {
-      goToSlide(current + 1, true);
-    } else if (xRatio <= 0.2) {
-      goToSlide(current - 1, true);
-    }
+    if (xRatio >= 0.8) goToSlide(current + 1, true);
+    else if (xRatio <= 0.2) goToSlide(current - 1, true);
   });
 
-  // Touch swipe
   var touchStartX = null;
   document.addEventListener('touchstart', function (e) {
     touchStartX = e.changedTouches[0].clientX;
@@ -479,7 +474,6 @@
     }
   }, { passive: true });
 
-  // Button bindings
   document.getElementById('hudToggleBtn').addEventListener('click', function () {
     if (timerRunning) pauseTimer(); else startTimer();
   });
@@ -498,7 +492,6 @@
     goToSlide(targetIdx, true);
   });
 
-  // Init
   applyBrand();
   scaleDeck();
   if (window.lucide) window.lucide.createIcons();

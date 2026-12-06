@@ -1,47 +1,41 @@
-# Rafeeq | رفيق — Pitch Deck & Interactive 4-Screen MVP
+# Rafeeq | رفيق — 8-Slide Pitch Deck & Dual-Role MVP
 
-Zero-build, offline-capable HTML5 + CSS3 + Vanilla JS bundle built for Cairo Play Schools, Kindergartens, and Primary campuses.
+Zero-build, offline-capable HTML5 + CSS3 + Vanilla JS startup showcase aligned with the `Final results/` specification (`Main_Business_Plan`, `Final_Presentation_Outline`, and `MVP_User_Journey`).
 
 ## How to Open
-- Double-click **`index.html`** in Chrome or Microsoft Edge (`file://` works directly with no local server or build step required).
-- Or open **`presentation/index.html`** directly for the 10-slide pitch deck, or **`app/index.html`** for the mobile MVP prototype.
+- Double-click **`index.html`** in Chrome or Microsoft Edge (`file://` works directly with no local server or build step).
+- Or open **`presentation/index.html`** directly for the 8-slide 7:00 pitch deck, or **`app/index.html`** for the interactive Dual-Role MVP.
 
-## Pitch Deck Shortcuts (`presentation/index.html`)
-- `→` / `↓` / `PageDown` / `Space` / `Enter`: Next slide (also click right 20% edge or swipe)
-- `←` / `↑` / `PageUp` / `Backspace`: Previous slide (also click left 20% edge or swipe)
-- `Home` / `End`: Jump to Slide 1 or Slide 10
-- `N`: Toggle speaker notes drawer
-- `O`: Open 10-slide overview thumbnail grid
-- `P`: Open synced **Presenter View** popup (`presentation/index.html?presenter`)
-- `T`: Start / Pause the 7-minute timer (auto-starts on first navigation)
-- `R`: Reset timer
-- `H`: Hide / Show bottom-right timer HUD
-- `F`: Toggle Fullscreen
-- `?`: Show shortcut help overlay
-- `Esc`: Close any open modal or the Slide 3 Live Demo overlay
+## 8-Slide Pitch Deck Pacing & Shortcuts (`presentation/index.html`)
+| Slide | Title | Duration | Cumulative |
+|---|---|---|---|
+| 1 | The Hook & 60-Second Elevator Pitch | 0:45 | 0:00 – 0:45 |
+| 2 | The Problem — Cairo's Early-Childhood Communication Crisis | 0:45 | 0:45 – 1:30 |
+| 3 | Our Solution & Disciplined MVP Scope | 0:50 | 1:30 – 2:20 |
+| 4 | Live MVP Demo — A Day in Youssef's Life | 1:10 | 2:20 – 3:30 |
+| 5 | Market Size — Egypt TAM, SAM & SOM | 0:50 | 3:30 – 4:20 |
+| 6 | Competitive Landscape & Our Regulatory Moat | 0:55 | 4:20 – 5:15 |
+| 7 | Business Model & Go-to-Market Strategy | 1:00 | 5:15 – 6:15 |
+| 8 | SWOT Readiness, Roadmap & The Ask | 0:45 | 6:15 – 7:00 |
 
-### Export to PDF
-1. Open `presentation/index.html` in Chrome or Edge.
-2. Press `Ctrl + P`.
-3. Choose **Save as PDF**, enable **Background graphics**, set Margins to **None**, and save. Each slide prints cleanly as a 1920×1080 landscape page.
+- **Shortcuts:** `→`/`↓`/`Space`/`Enter` next · `←`/`↑`/`Backspace` prev · `N` speaker notes · `O` 8-slide overview · `P` synced presenter popup (`?presenter`) · `T`/`R`/`H` timer start-pause/reset/hide (shows `3:30 Halfway` and `6:15 Final 45s` cues) · `F` fullscreen · `?` rehearsal help · `Esc` close overlay.
+- **Export to PDF:** Open `presentation/index.html`, press `Ctrl + P`, select **Save as PDF**, enable **Background graphics**, and set Margins to **None** (8 landscape `1920×1080` pages).
 
-## MVP App Demo Path (`app/index.html`)
-1. **Screen 1 (KYC & PDPL):** Enter school code **`482910`** (or click **Scan QR Code from School Card**), check the mandatory Arabic PDPL consent box, and tap **Confirm Consent**.
-2. **Screen 2 (Multi-Child Daily Card):** Inspect Ahmed’s KG2 care sheet and toggle his Pickup PIN (`7391`), then switch to **Sara • Primary 3** and tick off her Math homework to reach 100%.
-3. **Screen 3 (Broadcasts):** Tap **Confirm Read Receipt** (`تأكيد القراءة`) to log the timestamped receipt, cancel the WhatsApp fallback, and clear the nav unread badge.
-4. **Screen 4 (2-Tap Booking):** Pick an available slot (e.g., `10:00 AM`) and tap **Confirm** to view the animated confirmation sheet.
-- Use the desktop side panel to jump between screens, toggle **AR / EN** (RTL/LTR mirroring), or **Reset demo**.
+## Dual-Role MVP Walkthrough (`app/index.html`) — "A Day in Youssef's Life"
+Shows **Ms. Salma's Teacher Portal** (KG1 Butterflies Class) and **Nour's Arabic Parent App** syncing in real time across the 5 Must-Have MVP features:
+1. **8:00 AM — KYC & Arabic PDPL Consent:** Enter school code **`482910`** (or click **Scan QR Sticker**) on Nour's phone, tick the under-15 Arabic PDPL consent box (Law 151/2020), and tap **Confirm & Enter**.
+2. **8:15 AM — Safe at School:** On Ms. Salma's phone, tap **حاضر ✓ (Present)** next to Youssef Ahmed → Nour instantly receives `"✓ يوسف وصل المدرسة بأمان – الساعة 8:15 ص"`.
+3. **12:45 PM — 1-Tap Meal & Nap Tracker:** Tap **Ate Full Meal** and **Napped 40 mins (12:00–12:40 PM)** → Calm Teal chips light up on Nour's card.
+4. **1:30 PM — Dynamic Grading & Drop-Lowest:** Award **4/5 Stars** and **3 (Meeting Target)** in Oral Phonics; toggle **Drop-Lowest** ON/OFF to watch `[3, 3, 1, 4, 3]` recalculate live between **`2.80` (Approaching)** and **`3.25` (Proficient)**. Switch between **American 1–4 SBG** and **UK EYFS**.
+5. **2:30–2:55 PM — Manual Bus Milestones:** Tap **Boarded Bus (2:30 PM)** and **Bus Approaching – 10m (2:55 PM)** → updates Nour's 3-step horizontal transit bar live.
+6. **5:00 PM — 30-Second Visual Progress Dashboard:** Shows all 4 cards (`96%` Attendance Rate, Daily Care Summary, Monthly Green Smiley Behavioral Trend `4.2/5 ★`, and `3.25 Proficient` Academic Progress).
 
-## Embed Query Parameters (`app/index.html`)
-- `embed=1`: Renders exact `390×844` frameless viewport (used in Slide 3)
-- `screen=1..4`: Opens directly on a screen (screens `>1` auto-complete onboarding)
-- `child=sara`: Opens Screen 2 on Sara’s Primary 3 view
-- `read=1`: Opens Screen 3 with broadcast already confirmed
-- `slot=10:00`: Pre-selects the 10:00 AM slot on Screen 4
-- `confirmed=1`: Opens Screen 4 with the confirmation bottom sheet displayed
-- `lang=en`: Starts in English (`ar` is default)
+### App URL Query Parameters
+- `stage=1`: Embedded dual-phone stage (used on Slide 4 and Fullscreen Live Demo overlay)
+- `step=1..6`: Jump directly to any time-of-day step (`8:00 AM` through `5:00 PM`)
+- `embed=1&role=teacher|parent`: Single-phone `390×844` frameless embed
+- `lang=en`: Start in English (`ar` default)
 
 ## How to Rename the Brand
 1. Update `BRAND = { en: 'Rafeeq', ar: 'رفيق' }` at the top of `app/js/app.js` and `app/js/i18n.js` (`brand_name`).
-2. Update `BRAND = { en: 'Rafeeq', ar: 'رفيق' }` and `CONFIG.contactQR` at the top of `presentation/js/deck.js`.
-3. Update `<title>` tags in `index.html`, `app/index.html`, and `presentation/index.html` if desired.
+2. Update `BRAND` and `CONFIG.contactQR` at the top of `presentation/js/deck.js`.

@@ -3,1030 +3,851 @@
 
   var BRAND = { en: 'Rafeeq', ar: 'رفيق' };
 
-  var SLOTS_BY_DAY = {
-    mon: ['09:30', '10:00', '11:15', '13:30'],
-    tue: ['09:00', '10:30', '12:00', '13:15'],
-    wed: ['09:30', '10:15', '11:00', '12:45']
-  };
-
-  function createInitialState() {
+  function createBaseState() {
     return {
-      screen: 1,
       lang: 'ar',
-      code: '',
-      consent: { data: false, photos: false, whatsapp: true },
-      consentTime: '',
-      pinVisible: true,
-      child: 'ahmed',
-      hw: { arabic: true, math: false },
-      childView: false,
-      read: false,
-      readTime: '',
-      filter: 'ahmed',
-      booking: {
-        child: 'ahmed',
-        format: 'phone',
-        day: 'mon',
-        slot: null,
-        topic: null,
-        confirmed: false
+      step: 1,
+      mobileRole: 'parent',
+      teacherTab: 'attendance',
+      parentTab: 'today',
+      kyc: {
+        code: '',
+        verified: false,
+        pdplConsent: false,
+        linked: false,
+        consentTime: '8:00 ص'
       },
-      booked: {
-        mon: ['11:15'],
-        tue: ['10:30'],
-        wed: ['09:30']
-      }
+      attendance: {
+        status: 'pending',
+        time: '8:15 ص'
+      },
+      care: {
+        meal: null,
+        nap: null
+      },
+      grading: {
+        framework: 'sbg',
+        stars: 0,
+        phonicsScore: null,
+        dropLowest: true
+      },
+      bus: {
+        stage: 'school'
+      },
+      latestPush: 'waiting',
+      autoPlaying: false
     };
   }
 
-  var state = createInitialState();
+  var state = createBaseState();
   var qrTimer = null;
+  var autoPlayTimer = null;
+  var pulseTimer = null;
 
   function t(key) {
     var dict = window.I18N && window.I18N[state.lang] ? window.I18N[state.lang] : {};
     return dict[key] !== undefined ? dict[key] : key;
   }
 
-  function formatNowTime(lang) {
-    var now = new Date();
-    var h = now.getHours();
-    var m = String(now.getMinutes()).padStart(2, '0');
-    var isPM = h >= 12;
-    var h12 = h % 12 || 12;
-    if (lang === 'en') {
-      return h12 + ':' + m + ' ' + (isPM ? 'PM' : 'AM');
-    }
-    return h12 + ':' + m + ' ' + (isPM ? 'م' : 'ص');
-  }
-
-  function formatSlotLabel(slot24, lang) {
-    var parts = slot24.split(':');
-    var h = parseInt(parts[0], 10);
-    var m = parts[1];
-    var isPM = h >= 12;
-    var h12 = h % 12 || 12;
-    var hStr = lang === 'ar' ? String(h12).padStart(2, '0') : String(h12);
-    if (lang === 'en') {
-      return hStr + ':' + m + ' ' + (isPM ? 'PM' : 'AM');
-    }
-    return hStr + ':' + m + ' ' + (isPM ? 'م' : 'ص');
-  }
-
-  function avatarHtml(file, initialAr, initialEn, cls) {
-    var initial = state.lang === 'en' ? initialEn : initialAr;
+  function avatarHtml(file, initialAr, initialEn) {
+    var ini = state.lang === 'en' ? initialEn : initialAr;
     return (
-      '<span class="avatar-wrap">' +
-        '<img class="' + (cls || 'avatar-img') + '" src="../assets/img/' + file + '" alt="' + initial + '" ' +
-        'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'inline-flex\';">' +
-        '<span class="avatar-fallback" style="display:none">' + initial + '</span>' +
-      '</span>'
+      '<img class="avatar-img" src="../assets/img/' + file + '" alt="' + ini + '" ' +
+      'onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'inline-flex\';">' +
+      '<span class="avatar-fallback" style="display:none">' + ini + '</span>'
     );
+  }
+
+  function applyStepPreset(stepNum) {
+    var lang = state.lang;
+    var mobileRole = state.mobileRole;
+    state = createBaseState();
+    state.lang = lang;
+    state.mobileRole = mobileRole;
+    state.step = stepNum;
+
+    if (stepNum >= 2) {
+      state.kyc = { code: '482910', verified: true, pdplConsent: true, linked: true, consentTime: lang === 'en' ? '8:00 AM' : '8:00 ص' };
+      state.attendance = { status: 'present', time: lang === 'en' ? '8:15 AM' : '8:15 ص' };
+      state.teacherTab = 'attendance';
+      state.parentTab = 'today';
+      state.latestPush = 'safe';
+    }
+    if (stepNum >= 3) {
+      state.care = { meal: 'full', nap: '40m' };
+      state.teacherTab = 'care';
+      state.latestPush = 'care';
+    }
+    if (stepNum >= 4) {
+      state.grading = { framework: 'sbg', stars: 4, phonicsScore: 3, dropLowest: true };
+      state.teacherTab = 'grading';
+    }
+    if (stepNum >= 5) {
+      state.bus = { stage: 'approaching' };
+      state.teacherTab = 'bus';
+      state.latestPush = 'bus_approaching';
+    }
+    if (stepNum >= 6) {
+      state.parentTab = 'dashboard';
+      state.teacherTab = 'bus';
+    }
   }
 
   function applyQueryParams() {
     var params = new URLSearchParams(window.location.search);
-    if (params.get('embed') === '1') {
-      document.documentElement.classList.add('is-embed');
-      document.body.classList.add('is-embed');
-    }
     if (params.get('lang') === 'en') {
       state.lang = 'en';
     }
-    var scr = parseInt(params.get('screen'), 10);
-    if (scr >= 1 && scr <= 4) {
-      state.screen = scr;
-      if (scr > 1) {
-        state.code = '482910';
-        state.consent.data = true;
-        state.consentTime = formatNowTime(state.lang);
-      }
+    if (params.get('stage') === '1') {
+      document.documentElement.classList.add('is-stage');
+      document.body.classList.add('is-stage');
     }
-    if (params.get('child') === 'sara') {
-      state.child = 'sara';
+    if (params.get('embed') === '1') {
+      document.documentElement.classList.add('is-embed');
+      document.body.classList.add('is-embed');
+      var role = params.get('role') === 'teacher' ? 'teacher' : 'parent';
+      document.body.classList.add('role-' + role);
+      state.mobileRole = role;
     }
-    if (params.get('read') === '1') {
-      state.read = true;
-      state.readTime = formatNowTime(state.lang);
-    }
-    var slotParam = params.get('slot');
-    if (slotParam && SLOTS_BY_DAY.mon.indexOf(slotParam) !== -1) {
-      state.booking.slot = slotParam;
-    }
-    if (params.get('confirmed') === '1') {
-      if (!state.booking.slot) state.booking.slot = '10:00';
-      state.booking.confirmed = true;
-      if (state.booked[state.booking.day].indexOf(state.booking.slot) === -1) {
-        state.booked[state.booking.day].push(state.booking.slot);
-      }
+    var st = parseInt(params.get('step'), 10);
+    if (st >= 1 && st <= 6) {
+      applyStepPreset(st);
     }
   }
 
-  function syncBrandAndChrome() {
+  function triggerSyncPulse() {
+    var el = document.getElementById('syncPulse');
+    if (!el) return;
+    el.classList.remove('is-pulsing');
+    void el.offsetWidth;
+    el.classList.add('is-pulsing');
+    clearTimeout(pulseTimer);
+    pulseTimer = setTimeout(function () {
+      el.classList.remove('is-pulsing');
+    }, 650);
+  }
+
+  function computeGradeMetrics() {
+    var base = [3, 3, 1, 4];
+    var curr = state.grading.phonicsScore !== null ? state.grading.phonicsScore : 3;
+    var all = base.concat([curr]);
+    var sum = all.reduce(function (a, b) { return a + b; }, 0);
+    var raw = sum / all.length;
+    var minVal = Math.min.apply(null, all);
+    var dropAvg = (sum - minVal) / (all.length - 1);
+    return {
+      all: all,
+      raw: raw.toFixed(2),
+      dropped: dropAvg.toFixed(2),
+      activeScore: state.grading.dropLowest ? dropAvg : raw,
+      activeStr: (state.grading.dropLowest ? dropAvg : raw).toFixed(2)
+    };
+  }
+
+  function statusBarHtml(timeStr) {
+    return (
+      '<div class="phone-status-bar" aria-hidden="true">' +
+        '<span>' + timeStr + '</span>' +
+        '<div class="notch-pill"></div>' +
+        '<div class="status-icons"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery"></i></div>' +
+      '</div>'
+    );
+  }
+
+  function renderTeacherPhone() {
+    var tab = state.teacherTab;
+    var isLinked = state.kyc.linked;
+    var isPresent = state.attendance.status === 'present';
+    var gm = computeGradeMetrics();
+    var stepTime = ['8:00', '8:15', '12:45', '1:30', '2:55', '5:00'][Math.max(0, state.step - 1)];
+
+    var bodyHtml = '';
+    if (tab === 'attendance') {
+      bodyHtml =
+        '<div class="card">' +
+          '<div class="card-head">' +
+            '<span class="card-title"><i data-lucide="users"></i><span>' + t('t_class_title') + '</span></span>' +
+            '<span class="effort-badge">' + t('t_effort_1tap') + '</span>' +
+          '</div>' +
+          '<div style="font-size:12px;color:var(--muted);font-weight:700;margin-bottom:8px;">' + t('t_class_sub') + '</div>' +
+
+          '<div class="roster-row is-youssef">' +
+            '<div class="roster-left">' +
+              avatarHtml('youssef.jpg', 'ي', 'Y') +
+              '<div>' +
+                '<div class="roster-name">' + t('t_roster_youssef') + '</div>' +
+                '<div class="roster-meta' + (isLinked ? ' is-linked' : '') + '">' + (isLinked ? t('t_status_linked_kyc') : t('t_status_waiting_kyc')) + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<button type="button" class="present-btn' + (isPresent ? ' is-done' : '') + '" data-action="mark-present">' +
+              (isPresent ? t('t_btn_present_done') : t('t_btn_present')) +
+            '</button>' +
+          '</div>' +
+
+          ['1', '2', '3'].map(function (i) {
+            return (
+              '<div class="roster-row">' +
+                '<div class="roster-left">' +
+                  '<span class="avatar-fallback">' + t('t_classmate_' + i).charAt(0) + '</span>' +
+                  '<div class="roster-name">' + t('t_classmate_' + i) + '</div>' +
+                '</div>' +
+                '<span class="mate-badge">' + t('t_classmate_present') + '</span>' +
+              '</div>'
+            );
+          }).join('') +
+        '</div>' +
+        '<div class="card" style="background:var(--teal-soft);border-color:#99F6E4;font-size:13px;font-weight:700;color:#0F766E;">' +
+          t('t_att_hint') +
+        '</div>';
+    } else if (tab === 'care') {
+      bodyHtml =
+        '<div class="card">' +
+          '<div class="card-head">' +
+            '<span class="card-title"><i data-lucide="utensils"></i><span>' + t('t_care_header') + '</span></span>' +
+            '<span class="effort-badge">' + t('t_effort_2taps') + '</span>' +
+          '</div>' +
+
+          '<div style="font-size:13px;font-weight:800;color:var(--navy);margin:6px 0;">' + t('t_meal_label') + '</div>' +
+          '<div class="choice-grid">' +
+            ['full', 'half', 'none'].map(function (m) {
+              var active = state.care.meal === m;
+              return '<button type="button" class="choice-btn' + (active ? ' is-selected' : '') + '" data-action="set-meal" data-val="' + m + '">' +
+                '<span>' + t('t_meal_' + m) + '</span>' +
+                (active ? '<i data-lucide="circle-check" style="width:18px;height:18px;color:var(--teal);"></i>' : '') +
+              '</button>';
+            }).join('') +
+          '</div>' +
+
+          '<div style="font-size:13px;font-weight:800;color:var(--navy);margin:6px 0;">' + t('t_nap_label') + '</div>' +
+          '<div class="choice-grid" style="margin-bottom:0;">' +
+            ['40', '20', 'none'].map(function (n) {
+              var val = n === 'none' ? 'none' : n + 'm';
+              var active = state.care.nap === val;
+              return '<button type="button" class="choice-btn' + (active ? ' is-selected' : '') + '" data-action="set-nap" data-val="' + val + '">' +
+                '<span>' + t('t_nap_' + n) + '</span>' +
+                (active ? '<i data-lucide="circle-check" style="width:18px;height:18px;color:var(--teal);"></i>' : '') +
+              '</button>';
+            }).join('') +
+          '</div>' +
+        '</div>';
+    } else if (tab === 'grading') {
+      var isSbg = state.grading.framework === 'sbg';
+      bodyHtml =
+        '<div class="card">' +
+          '<div class="card-head">' +
+            '<span class="card-title"><i data-lucide="graduation-cap"></i><span>' + t('t_grade_header') + '</span></span>' +
+          '</div>' +
+          '<div class="fw-pills">' +
+            '<button type="button" class="fw-pill' + (isSbg ? ' is-active' : '') + '" data-action="set-fw" data-fw="sbg">' + t('t_fw_sbg') + '</button>' +
+            '<button type="button" class="fw-pill' + (!isSbg ? ' is-active' : '') + '" data-action="set-fw" data-fw="eyfs">' + t('t_fw_eyfs') + '</button>' +
+          '</div>' +
+
+          '<div class="drop-toggle-row">' +
+            '<span>' + t('t_drop_lowest_label') + '</span>' +
+            '<button type="button" class="toggle-switch' + (state.grading.dropLowest ? ' is-on' : '') + '" data-action="toggle-drop-lowest" role="switch" aria-checked="' + state.grading.dropLowest + '"></button>' +
+          '</div>' +
+
+          '<div style="font-size:13px;font-weight:800;color:var(--navy);">' + t('t_stars_label') + '</div>' +
+          '<div class="stars-row">' +
+            [1, 2, 3, 4, 5].map(function (st) {
+              return '<button type="button" class="star-btn' + (state.grading.stars >= st ? ' is-lit' : '') + '" data-action="set-stars" data-val="' + st + '">★</button>';
+            }).join('') +
+            '<span style="font-size:13px;font-weight:800;color:var(--navy);margin-inline-start:6px;">' + (state.grading.stars || 0) + ' ' + t('t_stars_val') + '</span>' +
+          '</div>' +
+
+          '<div style="font-size:13px;font-weight:800;color:var(--navy);margin-bottom:6px;">' + t('t_phonics_label') + '</div>' +
+          (isSbg
+            ? '<div class="rubric-grid">' +
+                [1, 2, 3, 4].map(function (sc) {
+                  var sel = state.grading.phonicsScore === sc;
+                  return '<button type="button" class="rubric-btn' + (sel ? ' is-selected' : '') + '" data-action="set-phonics" data-val="' + sc + '">' + t('t_sbg_' + sc) + '</button>';
+                }).join('') +
+              '</div>'
+            : '<div class="rubric-grid">' +
+                '<button type="button" class="rubric-btn' + (state.grading.phonicsScore === 2 ? ' is-selected' : '') + '" data-action="set-phonics" data-val="2">' + t('t_eyfs_emerging') + '</button>' +
+                '<button type="button" class="rubric-btn' + (state.grading.phonicsScore === 3 || state.grading.phonicsScore === 4 ? ' is-selected' : '') + '" data-action="set-phonics" data-val="3">' + t('t_eyfs_expected') + '</button>' +
+              '</div>'
+          ) +
+
+          '<div class="engine-box">' +
+            '<div style="font-weight:800;color:var(--navy);">' + t('t_engine_title') + '</div>' +
+            '<div style="font-size:12px;color:var(--muted);margin-top:2px;">' + t('t_engine_history') + '</div>' +
+            '<div class="score-chips-row">' +
+              gm.all.map(function (v, idx) {
+                var isMin = state.grading.dropLowest && idx === 2;
+                return '<span class="sc-chip' + (isMin ? ' is-dropped' : '') + '">' + v + '</span>';
+              }).join('') +
+            '</div>' +
+            '<div class="engine-result ' + (state.grading.dropLowest ? 'is-good' : 'is-raw') + '">' +
+              (state.grading.dropLowest ? t('t_engine_protected') : t('t_engine_raw')) +
+            '</div>' +
+          '</div>' +
+        '</div>';
+    } else {
+      bodyHtml =
+        '<div class="card">' +
+          '<div class="card-head">' +
+            '<span class="card-title"><i data-lucide="bus"></i><span>' + t('t_bus_header') + '</span></span>' +
+          '</div>' +
+          '<div style="font-size:12px;color:var(--muted);font-weight:700;margin-bottom:10px;">' + t('t_bus_sub') + '</div>' +
+
+          '<button type="button" class="bus-milestone-btn' + (state.bus.stage === 'boarded' || state.bus.stage === 'approaching' || state.bus.stage === 'arrived' ? ' is-active' : '') + '" data-action="set-bus" data-stage="boarded">' +
+            '<div><strong>' + t('t_bus_btn_boarded') + '</strong><span>' + t('t_bus_btn_boarded_sub') + '</span></div>' +
+            '<i data-lucide="bus" style="color:var(--teal);"></i>' +
+          '</button>' +
+
+          '<button type="button" class="bus-milestone-btn' + (state.bus.stage === 'approaching' || state.bus.stage === 'arrived' ? ' is-active' : '') + '" data-action="set-bus" data-stage="approaching">' +
+            '<div><strong>' + t('t_bus_btn_approaching') + '</strong><span>' + t('t_bus_btn_approaching_sub') + '</span></div>' +
+            '<i data-lucide="clock" style="color:var(--amber-ink);"></i>' +
+          '</button>' +
+
+          '<button type="button" class="bus-milestone-btn' + (state.bus.stage === 'arrived' ? ' is-active' : '') + '" data-action="set-bus" data-stage="arrived">' +
+            '<div><strong>' + t('t_bus_btn_arrived') + '</strong><span>' + t('t_bus_btn_arrived_sub') + '</span></div>' +
+            '<i data-lucide="shield-check" style="color:var(--green-ink);"></i>' +
+          '</button>' +
+        '</div>' +
+
+        '<div class="card" style="background:#EFF6FF;border-color:#BFDBFE;">' +
+          '<div style="font-size:14px;font-weight:800;color:var(--navy);margin-bottom:4px;">' + t('t_end_day_title') + '</div>' +
+          '<div style="font-size:13px;color:var(--ink);font-weight:600;">' + t('t_end_day_body') + '</div>' +
+        '</div>';
+    }
+
+    return (
+      statusBarHtml(stepTime) +
+      '<div class="phone-topbar">' +
+        '<div class="phone-topbar-user">' +
+          avatarHtml('salma.jpg', 'س', 'S') +
+          '<div>' +
+            '<div class="topbar-title">' + (state.lang === 'en' ? 'Ms. Salma' : 'أ. سلمى') + '</div>' +
+            '<div class="topbar-sub">' + t('t_class_title') + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<span class="topbar-pill">' + t('brand_name') + '</span>' +
+      '</div>' +
+      '<div class="phone-body">' + bodyHtml + '</div>' +
+      '<nav class="phone-nav cols-4" aria-label="Teacher tabs">' +
+        ['attendance', 'care', 'grading', 'bus'].map(function (tb) {
+          var icon = tb === 'attendance' ? 'users' : (tb === 'care' ? 'utensils' : (tb === 'grading' ? 'graduation-cap' : 'bus'));
+          return '<button type="button" class="pnav-btn' + (tab === tb ? ' is-active' : '') + '" data-action="set-teacher-tab" data-tab="' + tb + '">' +
+            '<i data-lucide="' + icon + '"></i><span>' + t('t_tab_' + tb) + '</span>' +
+          '</button>';
+        }).join('') +
+      '</nav>'
+    );
+  }
+
+  function renderParentOnboardingHtml() {
+    var codeValid = state.kyc.code === '482910';
+    var canConfirm = codeValid && state.kyc.pdplConsent;
+    var digits = (state.kyc.code + '      ').slice(0, 6).split('');
+
+    return (
+      '<div class="card" style="text-align:center;">' +
+        '<div style="font-size:12px;font-weight:800;color:var(--teal);margin-bottom:4px;">' + t('p_step_label') + '</div>' +
+        '<div style="font-size:18px;font-weight:800;color:var(--navy);margin-bottom:4px;">' + t('p_welcome_title') + '</div>' +
+        '<div style="font-size:13px;color:var(--muted);font-weight:600;">' + t('p_welcome_sub') + '</div>' +
+      '</div>' +
+
+      '<div class="card">' +
+        '<div style="font-size:13px;font-weight:800;color:var(--navy);">' + t('p_code_label') + '</div>' +
+        '<div class="code-slots" id="pCodeSlots" dir="ltr">' +
+          digits.map(function (ch, idx) {
+            return '<input type="text" inputmode="numeric" maxlength="1" class="code-digit' + (codeValid ? ' is-valid' : '') + '" data-code-idx="' + idx + '" value="' + ch.trim() + '" placeholder="' + '482910'[idx] + '">';
+          }).join('') +
+        '</div>' +
+        '<div class="code-error" id="pCodeError">' + t('p_code_invalid') + '</div>' +
+        '<button type="button" class="btn-outline" data-action="open-qr"><i data-lucide="camera"></i><span>' + t('p_scan_qr_btn') + '</span></button>' +
+      '</div>' +
+
+      (codeValid ? (
+        '<div class="verified-card">' +
+          '<div style="font-size:12px;font-weight:800;color:var(--green-ink);display:flex;align-items:center;gap:6px;margin-bottom:4px;">' +
+            '<i data-lucide="circle-check" style="width:16px;height:16px;"></i><span>' + t('p_verified_badge') + '</span>' +
+          '</div>' +
+          '<div style="font-size:15px;font-weight:800;color:var(--navy);margin-bottom:6px;">' + t('p_school_name') + '</div>' +
+          '<div style="display:inline-flex;align-items:center;gap:7px;background:#fff;padding:5px 10px;border-radius:999px;font-size:13px;font-weight:700;color:var(--navy);">' +
+            avatarHtml('youssef.jpg', 'ي', 'Y') + '<span>' + t('p_youssef_chip') + '</span>' +
+          '</div>' +
+        '</div>'
+      ) : '') +
+
+      '<div class="card" style="background:#F1F5F9;">' +
+        '<div style="font-size:13px;font-weight:800;color:var(--navy);margin-bottom:8px;display:flex;align-items:center;gap:6px;">' +
+          '<i data-lucide="lock" style="width:15px;height:15px;color:var(--teal);"></i><span>' + t('p_pdpl_title') + '</span>' +
+        '</div>' +
+        '<div class="consent-row' + (state.kyc.pdplConsent ? ' is-checked' : '') + '" data-action="toggle-pdpl" role="checkbox" aria-checked="' + state.kyc.pdplConsent + '" tabindex="0">' +
+          '<span class="consent-box"><i data-lucide="check"></i></span>' +
+          '<span>' + t('p_pdpl_text') + '</span>' +
+        '</div>' +
+        (state.kyc.pdplConsent ? '<div style="font-size:11px;font-weight:800;color:var(--teal);margin-top:6px;margin-inline-start:30px;">' + t('p_pdpl_ts') + ' ✓</div>' : '') +
+      '</div>' +
+
+      '<button type="button" class="btn-primary" id="pConfirmBtn" data-action="confirm-kyc"' + (canConfirm ? '' : ' disabled') + '>' +
+        t('p_confirm_enter') +
+      '</button>'
+    );
+  }
+
+  function renderParentTodayHtml() {
+    var attOk = state.attendance.status === 'present';
+    var busSt = state.bus.stage;
+    var pushClass = 'push-banner';
+    var pushText = t('p_push_waiting');
+    if (busSt === 'arrived') {
+      pushClass += ' is-safe';
+      pushText = t('p_push_bus_arrived');
+    } else if (busSt === 'approaching') {
+      pushClass += ' is-bus';
+      pushText = t('p_push_bus_approaching');
+    } else if (busSt === 'boarded') {
+      pushClass += ' is-bus';
+      pushText = t('p_push_bus_boarded');
+    } else if (state.care.meal && state.care.nap && state.latestPush === 'care') {
+      pushClass += ' is-safe';
+      pushText = t('p_push_care');
+    } else if (attOk) {
+      pushClass += ' is-safe';
+      pushText = t('p_push_safe');
+    }
+
+    var mealKey = state.care.meal ? 'p_chip_meal_' + state.care.meal : 'p_chip_meal_pending';
+    var napKey = state.care.nap ? 'p_chip_nap_' + state.care.nap.replace('m', '') : 'p_chip_nap_pending';
+
+    var step1Class = attOk ? 'is-done' : '';
+    var step2Class = (busSt === 'boarded' || busSt === 'approaching' || busSt === 'arrived') ? 'is-done' : '';
+    var step3Class = busSt === 'arrived' ? 'is-done' : (busSt === 'approaching' ? 'is-current' : '');
+
+    var gm = computeGradeMetrics();
+    var hasGrades = state.grading.stars > 0 || state.grading.phonicsScore !== null;
+
+    return (
+      '<div class="' + pushClass + '">' +
+        '<div class="push-head"><i data-lucide="bell" style="width:13px;height:13px;"></i><span>' + t('p_push_title') + '</span></div>' +
+        '<div class="push-text">' + pushText + '</div>' +
+      '</div>' +
+
+      '<div class="card">' +
+        '<div class="card-head"><span class="card-title"><i data-lucide="utensils"></i><span>' + t('p_today_care_title') + '</span></span></div>' +
+        '<div class="care-chips">' +
+          '<span class="care-chip' + (state.care.meal ? ' is-lit' : '') + '">' + t(mealKey) + '</span>' +
+          '<span class="care-chip' + (state.care.nap ? ' is-lit' : '') + '">' + t(napKey) + '</span>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="card">' +
+        '<div class="card-head"><span class="card-title"><i data-lucide="bus"></i><span>' + t('p_transit_title') + '</span></span></div>' +
+        '<div class="transit-bar">' +
+          '<div class="transit-step ' + step1Class + '">✓ ' + t('p_transit_1') + '</div>' +
+          '<div class="transit-step ' + step2Class + '">' + (step2Class ? '✓ ' : '') + t('p_transit_2') + '</div>' +
+          '<div class="transit-step ' + step3Class + '">' + (busSt === 'arrived' ? t('p_transit_3_done') : t('p_transit_3')) + '</div>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="card">' +
+        '<div class="card-head"><span class="card-title"><i data-lucide="sparkles"></i><span>' + t('p_quick_grade_title') + '</span></span></div>' +
+        (hasGrades
+          ? '<div style="font-size:14px;font-weight:800;color:var(--green-ink);margin-bottom:6px;">' +
+              '★ ' + (state.grading.stars || 4) + '/5 · ' + (state.grading.dropLowest ? t('p_card_acad_proficient') : t('p_card_acad_approaching')) +
+            '</div>'
+          : '<div style="font-size:13px;color:var(--muted);font-weight:600;margin-bottom:8px;">' + t('p_grade_pending') + '</div>'
+        ) +
+        '<button type="button" class="btn-teal" data-action="set-parent-tab" data-tab="dashboard">' + t('p_open_dash_btn') + '</button>' +
+      '</div>'
+    );
+  }
+
+  function renderParentDashboardHtml() {
+    var gm = computeGradeMetrics();
+    var careDone = state.care.meal === 'full' && state.care.nap === '40m';
+    var isEyfs = state.grading.framework === 'eyfs';
+    var acadLabel = isEyfs ? t('p_card_acad_eyfs') : (state.grading.dropLowest ? t('p_card_acad_proficient') : t('p_card_acad_approaching'));
+    var acadWidth = isEyfs ? '85%' : (state.grading.dropLowest ? '81.25%' : '70%');
+    var acadColor = state.grading.dropLowest || isEyfs ? '#16A34A' : '#F59E0B';
+    var starsNow = state.grading.stars || 4;
+
+    return (
+      '<div style="margin-bottom:10px;">' +
+        '<div style="font-size:17px;font-weight:800;color:var(--navy);">' + t('p_dash_header') + '</div>' +
+        '<div style="font-size:12px;color:var(--muted);font-weight:700;">' + t('p_dash_sub') + '</div>' +
+      '</div>' +
+
+      '<div class="dash-grid">' +
+        // Card 1: Attendance Rate
+        '<div class="card" style="margin-bottom:0;border-inline-start:5px solid #16A34A;">' +
+          '<div class="dash-stat-row">' +
+            '<div>' +
+              '<div class="card-title"><i data-lucide="shield-check"></i><span>' + t('p_card_att_title') + '</span></div>' +
+              '<div style="font-size:12px;color:var(--green-ink);font-weight:700;margin-top:3px;">' + t('p_card_att_sub') + '</div>' +
+            '</div>' +
+            '<div class="dash-big-num">' + t('p_card_att_val') + '</div>' +
+          '</div>' +
+        '</div>' +
+
+        // Card 2: Daily Care Summary
+        '<div class="card" style="margin-bottom:0;border-inline-start:5px solid var(--teal);">' +
+          '<div class="card-title" style="margin-bottom:4px;"><i data-lucide="utensils"></i><span>' + t('p_card_care_title') + '</span></div>' +
+          '<div style="font-size:13px;font-weight:700;color:var(--ink);">' + (careDone ? t('p_card_care_sub_ok') : t('p_card_care_sub_wait')) + '</div>' +
+        '</div>' +
+
+        // Card 3: Behavioral Trend
+        '<div class="card" style="margin-bottom:0;border-inline-start:5px solid #16A34A;">' +
+          '<div class="card-head" style="margin-bottom:2px;">' +
+            '<span class="card-title"><i data-lucide="smile"></i><span>' + t('p_card_beh_title') + '</span></span>' +
+            '<span style="font-size:12px;font-weight:800;color:#D97706;">' + t('p_card_beh_today') + ' ' + starsNow + '/5 ★</span>' +
+          '</div>' +
+          '<div class="smiley-strip">' +
+            [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(function () {
+              return '<span class="smiley-dot"><i data-lucide="smile"></i></span>';
+            }).join('') +
+          '</div>' +
+          '<div style="font-size:12px;font-weight:800;color:var(--navy);">' + t('p_card_beh_avg') + '</div>' +
+        '</div>' +
+
+        // Card 4: Academic Progress
+        '<div class="card" style="margin-bottom:0;border-inline-start:5px solid var(--navy);">' +
+          '<div class="card-title" style="margin-bottom:4px;"><i data-lucide="book-open"></i><span>' + t('p_card_acad_title') + '</span></div>' +
+          '<div style="font-size:14px;font-weight:800;color:' + acadColor + ';">' + acadLabel + '</div>' +
+          '<div class="prog-track"><div class="prog-fill" style="width:' + acadWidth + ';background:' + acadColor + ';"></div></div>' +
+          '<div style="font-size:12px;font-weight:700;color:var(--teal);">' + (state.grading.dropLowest ? t('p_card_acad_badge_on') : t('p_card_acad_badge_off')) + '</div>' +
+        '</div>' +
+
+        '<div class="guardrail-pill">' + t('p_guardrail_pill') + '</div>' +
+      '</div>'
+    );
+  }
+
+  function renderParentPhone() {
+    var stepTime = ['8:00', '8:15', '12:45', '1:30', '2:55', '5:00'][Math.max(0, state.step - 1)];
+    var inner = !state.kyc.linked
+      ? renderParentOnboardingHtml()
+      : (state.parentTab === 'dashboard' ? renderParentDashboardHtml() : renderParentTodayHtml());
+
+    return (
+      statusBarHtml(stepTime) +
+      '<div class="phone-topbar">' +
+        '<div class="phone-topbar-user">' +
+          avatarHtml('nour.jpg', 'ن', 'N') +
+          '<div>' +
+            '<div class="topbar-title">' + t('p_greeting') + '</div>' +
+            '<div class="topbar-sub">' + t('p_child_badge') + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<button type="button" class="topbar-pill" data-action="open-pdpl-sheet">' + t('p_kyc_pill') + '</button>' +
+      '</div>' +
+      '<div class="phone-body">' + inner + '</div>' +
+      (state.kyc.linked ? (
+        '<nav class="phone-nav cols-2" aria-label="Parent tabs">' +
+          '<button type="button" class="pnav-btn' + (state.parentTab === 'today' ? ' is-active' : '') + '" data-action="set-parent-tab" data-tab="today">' +
+            '<i data-lucide="house"></i><span>' + t('p_nav_today') + '</span>' +
+          '</button>' +
+          '<button type="button" class="pnav-btn' + (state.parentTab === 'dashboard' ? ' is-active' : '') + '" data-action="set-parent-tab" data-tab="dashboard">' +
+            '<i data-lucide="list-checks"></i><span>' + t('p_nav_dashboard') + '</span>' +
+          '</button>' +
+        '</nav>'
+      ) : '') +
+      '<div class="toast-host" id="pToastHost"></div>' +
+      '<div class="sheet-backdrop" id="pSheetBackdrop" data-action="close-sheet"><div class="bottom-sheet" id="pBottomSheet"></div></div>' +
+      '<div class="qr-overlay" id="pQrOverlay">' +
+        '<div style="width:100%;display:flex;justify-content:space-between;align-items:center;">' +
+          '<span style="font-weight:800;">' + t('brand_name') + '</span>' +
+          '<button type="button" class="topbar-pill" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.4);" data-action="close-qr">' + t('p_qr_cancel') + '</button>' +
+        '</div>' +
+        '<div class="qr-viewfinder"><div class="qr-corner tl"></div><div class="qr-corner tr"></div><div class="qr-corner bl"></div><div class="qr-corner br"></div><div class="qr-scan-line"></div><i data-lucide="qr-code" style="width:96px;height:96px;color:rgba(255,255,255,0.25);"></i></div>' +
+        '<p style="text-align:center;font-size:14px;font-weight:700;margin:0;">' + t('p_qr_scanning') + '</p>' +
+      '</div>'
+    );
+  }
+
+  function scaleDualStage() {
+    var stage = document.getElementById('dualStage');
+    var header = document.getElementById('studioHeader');
+    if (!stage) return;
+    if (document.body.classList.contains('is-embed') || window.innerWidth <= 900) {
+      stage.style.transform = '';
+      stage.style.marginBottom = '';
+      return;
+    }
+    var headerH = header ? header.offsetHeight : 100;
+    var availH = window.innerHeight - headerH - 42;
+    var availW = window.innerWidth - 40;
+    var natW = 940;
+    var natH = 840;
+    var scale = Math.min(availW / natW, availH / natH, 1);
+    stage.style.transform = scale < 1 ? 'scale(' + scale + ')' : '';
+    stage.style.marginBottom = scale < 1 ? (-natH * (1 - scale)) + 'px' : '';
+  }
+
+  function renderAll() {
     document.documentElement.lang = state.lang;
     document.documentElement.dir = state.lang === 'ar' ? 'rtl' : 'ltr';
+    document.body.classList.toggle('mobile-role-parent', state.mobileRole === 'parent');
+    document.body.classList.toggle('mobile-role-teacher', state.mobileRole === 'teacher');
 
     document.querySelectorAll('[data-brand]').forEach(function (el) {
       el.textContent = BRAND[state.lang];
     });
-
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      var key = el.getAttribute('data-i18n');
-      el.textContent = t(key);
+      el.textContent = t(el.getAttribute('data-i18n'));
     });
 
-    var statusTime = document.getElementById('statusTime');
-    if (statusTime) {
-      var d = new Date();
-      var h = d.getHours() % 12 || 12;
-      var m = String(d.getMinutes()).padStart(2, '0');
-      statusTime.textContent = h + ':' + m;
+    var autoBtn = document.getElementById('autoPlayBtn');
+    if (autoBtn) {
+      autoBtn.innerHTML = '<i data-lucide="' + (state.autoPlaying ? 'x' : 'play') + '"></i><span>' +
+        (state.autoPlaying ? t('autoplay_stop') : t('autoplay_btn')) + '</span>';
     }
 
-    var badge = document.getElementById('navBadge');
-    if (badge) {
-      badge.textContent = state.read ? '0' : '1';
-      badge.classList.toggle('is-zero', state.read);
-    }
-
-    var bottomNav = document.getElementById('bottomNav');
-    if (bottomNav) {
-      bottomNav.classList.toggle('is-hidden', state.screen === 1);
-      bottomNav.querySelectorAll('.nav-tab').forEach(function (tab) {
-        var tabScreen = parseInt(tab.getAttribute('data-screen'), 10);
-        tab.classList.toggle('is-active', tabScreen === state.screen);
-      });
-    }
-
-    document.querySelectorAll('.panel-step').forEach(function (btn) {
-      var s = parseInt(btn.getAttribute('data-screen'), 10);
-      btn.classList.toggle('is-active', s === state.screen);
+    document.querySelectorAll('.timeline-step').forEach(function (b) {
+      b.classList.toggle('is-active', parseInt(b.getAttribute('data-step'), 10) === state.step);
     });
-  }
 
-  function renderScreen1() {
-    var codeValid = state.code === '482910';
-    var canSubmit = codeValid && state.consent.data;
-    var digits = (state.code + '      ').slice(0, 6).split('');
+    document.querySelectorAll('.mobile-role-btn').forEach(function (b) {
+      b.classList.toggle('is-active', b.getAttribute('data-role') === state.mobileRole);
+    });
 
-    return (
-      '<div class="s1-topbar">' +
-        '<div class="s1-step-group">' +
-          '<div class="dots-row"><span class="dot-step"></span><span class="dot-step is-muted"></span><span class="dot-step is-muted"></span></div>' +
-          '<span class="s1-step-label">' + t('s1_step') + '</span>' +
-        '</div>' +
-        '<button type="button" class="lang-pill-btn" data-action="toggle-lang">' + t('s1_lang_pill') + '</button>' +
-      '</div>' +
+    var tRoot = document.getElementById('teacherScreenRoot');
+    var pRoot = document.getElementById('parentScreenRoot');
+    if (tRoot) tRoot.innerHTML = renderTeacherPhone();
+    if (pRoot) pRoot.innerHTML = renderParentPhone();
 
-      '<div class="s1-hero">' +
-        '<div class="s1-shield-badge"><i data-lucide="shield-check"></i></div>' +
-        '<h1>' + t('s1_title') + '</h1>' +
-        '<p>' + t('s1_subtitle') + '</p>' +
-      '</div>' +
-
-      '<div class="card">' +
-        '<label class="field-label">' + t('s1_code_label') + '</label>' +
-        '<div class="code-slots" id="codeSlots" dir="ltr">' +
-          digits.map(function (ch, idx) {
-            var val = ch.trim();
-            var ph = '482910'[idx];
-            return '<input type="text" inputmode="numeric" maxlength="1" class="code-digit' + (codeValid ? ' is-valid' : '') + '" ' +
-              'data-code-idx="' + idx + '" value="' + val + '" placeholder="' + ph + '" aria-label="Digit ' + (idx + 1) + '">';
-          }).join('') +
-        '</div>' +
-        '<div class="code-error-msg" id="codeErrorMsg">' + t('s1_code_invalid') + '</div>' +
-
-        '<button type="button" class="btn-outline" data-action="open-qr" style="margin-top:6px;">' +
-          '<i data-lucide="camera"></i>' +
-          '<span>' + t('s1_scan_qr') + '</span>' +
-        '</button>' +
-
-        '<div style="margin-top:12px;">' +
-          '<label class="field-label" for="phoneInput">' + t('s1_phone_label') + '</label>' +
-          '<div class="phone-input-wrap" dir="ltr">' +
-            '<i data-lucide="smartphone" style="width:18px;height:18px;color:#64748B;flex-shrink:0;"></i>' +
-            '<input id="phoneInput" type="tel" value="+20 100 412 8890" />' +
-          '</div>' +
-        '</div>' +
-      '</div>' +
-
-      '<div class="verified-preview' + (codeValid ? ' is-open' : '') + '" id="verifiedPreview">' +
-        '<div class="verified-banner">' +
-          '<div class="verified-head"><i data-lucide="circle-check"></i><span>' + t('s1_verified_badge') + '</span></div>' +
-          '<div class="verified-school">' + t('s1_school_name') + '</div>' +
-          '<div class="verified-chips">' +
-            '<span class="child-link-chip">' + avatarHtml('ahmed.jpg', 'أ', 'A', 'avatar-img') + '<span>' + t('s1_ahmed_chip') + '</span></span>' +
-            '<span class="child-link-chip">' + avatarHtml('sara.jpg', 'س', 'S', 'avatar-img') + '<span>' + t('s1_sara_chip') + '</span></span>' +
-          '</div>' +
-        '</div>' +
-      '</div>' +
-
-      '<div class="pdpl-card">' +
-        '<div class="pdpl-head"><i data-lucide="lock"></i><span>' + t('s1_pdpl_header') + '</span></div>' +
-
-        '<div class="consent-row' + (state.consent.data ? ' is-checked' : '') + '" role="checkbox" aria-checked="' + state.consent.data + '" tabindex="0" data-action="toggle-consent" data-key="data">' +
-          '<span class="consent-box"><i data-lucide="check"></i></span>' +
-          '<span>' + t('s1_consent_1') + '</span>' +
-        '</div>' +
-        '<div class="consent-timestamp' + (state.consent.data ? ' is-visible' : '') + '" id="consentTs">' +
-          t('s1_consent_timestamp_prefix') + ' ' + (state.consentTime || formatNowTime(state.lang)) +
-        '</div>' +
-
-        '<div class="consent-row' + (state.consent.photos ? ' is-checked' : '') + '" role="checkbox" aria-checked="' + state.consent.photos + '" tabindex="0" data-action="toggle-consent" data-key="photos">' +
-          '<span class="consent-box"><i data-lucide="check"></i></span>' +
-          '<span>' + t('s1_consent_2') + '</span>' +
-        '</div>' +
-
-        '<div class="consent-row' + (state.consent.whatsapp ? ' is-checked' : '') + '" role="checkbox" aria-checked="' + state.consent.whatsapp + '" tabindex="0" data-action="toggle-consent" data-key="whatsapp">' +
-          '<span class="consent-box"><i data-lucide="check"></i></span>' +
-          '<span>' + t('s1_consent_3') + '</span>' +
-        '</div>' +
-
-        '<button type="button" class="privacy-link-btn" data-action="open-privacy">' + t('s1_privacy_link') + '</button>' +
-      '</div>' +
-
-      '<div class="sticky-cta-wrap">' +
-        '<button type="button" class="btn-primary" id="s1SubmitBtn" data-action="submit-s1"' + (canSubmit ? '' : ' disabled') + '>' +
-          t('s1_cta') +
-        '</button>' +
-      '</div>'
-    );
-  }
-
-  function renderScreen2() {
-    var isAhmed = state.child === 'ahmed';
-    var saraPending = !state.hw.math;
-    var hwDoneCount = (state.hw.arabic ? 1 : 0) + (state.hw.math ? 1 : 0);
-    var allHwDone = hwDoneCount === 2;
-
-    return (
-      '<div class="s2-header">' +
-        '<div class="s2-greeting-wrap">' +
-          avatarHtml('mona.jpg', 'م', 'M', 'avatar-img') +
-          '<div>' +
-            '<div class="s2-greeting">' + t('s2_greeting') + '</div>' +
-            '<div class="s2-date">' + t('s2_date') + '</div>' +
-          '</div>' +
-        '</div>' +
-        '<button type="button" class="lang-pill-btn" data-action="toggle-lang">' + (state.lang === 'ar' ? 'EN' : 'عربي') + '</button>' +
-      '</div>' +
-
-      '<div class="sibling-switcher">' +
-        '<button type="button" class="sibling-pill' + (isAhmed ? ' is-active' : '') + '" data-action="switch-child" data-child="ahmed">' +
-          avatarHtml('ahmed.jpg', 'أ', 'A', 'avatar-img') +
-          '<span>' + t('s2_pill_ahmed') + '</span>' +
-        '</button>' +
-        '<button type="button" class="sibling-pill' + (!isAhmed ? ' is-active' : '') + '" data-action="switch-child" data-child="sara">' +
-          avatarHtml('sara.jpg', 'س', 'S', 'avatar-img') +
-          '<span>' + t('s2_pill_sara') + '</span>' +
-          '<span class="pending-dot' + (saraPending ? '' : ' is-hidden') + '" id="saraPendingDot"></span>' +
-        '</button>' +
-      '</div>' +
-
-      '<div class="child-view-panel' + (isAhmed ? '' : ' is-hidden') + '" id="childPanelAhmed">' +
-        '<h2 class="section-heading">' + t('s2_ahmed_title') + '</h2>' +
-
-        '<div class="safety-strip">' +
-          '<div class="safety-strip-main"><i data-lucide="bus"></i><span>' + t('s2_bus_safe') + '</span></div>' +
-          '<button type="button" class="pin-pill-btn" id="pinToggleBtn" data-action="toggle-pin" title="' + t('s2_pin_tap_hint') + '">' +
-            t('s2_pin_label') + ' <span id="pinValue">' + (state.pinVisible ? '7391' : '••••') + '</span>' +
-          '</button>' +
-        '</div>' +
-
-        '<div class="care-grid">' +
-          '<div class="care-card">' +
-            '<div class="care-icon"><i data-lucide="utensils"></i></div>' +
-            '<div class="care-label">' + t('s2_care_meals_label') + '</div>' +
-            '<div class="care-val">' + t('s2_care_meals_val') + '</div>' +
-          '</div>' +
-          '<div class="care-card">' +
-            '<div class="care-icon"><i data-lucide="moon"></i></div>' +
-            '<div class="care-label">' + t('s2_care_nap_label') + '</div>' +
-            '<div class="care-val">' + t('s2_care_nap_val') + '</div>' +
-          '</div>' +
-          '<div class="care-card">' +
-            '<div class="care-icon"><i data-lucide="sun"></i></div>' +
-            '<div class="care-label">' + t('s2_care_mood_label') + '</div>' +
-            '<div class="care-val">' + t('s2_care_mood_val') + '</div>' +
-          '</div>' +
-        '</div>' +
-
-        '<div class="card phonics-card">' +
-          '<div class="phonics-head"><i data-lucide="book-open"></i><span>' + t('s2_phonics_title') + '</span></div>' +
-          '<p class="phonics-body">' + t('s2_phonics_body') + '</p>' +
-        '</div>' +
-
-        '<div class="tomorrow-chip">' +
-          '<div class="tomorrow-left"><i data-lucide="backpack"></i><span>' + t('s2_tomorrow_item') + '</span></div>' +
-          '<button type="button" class="inline-link-btn" data-action="go-broadcast">' + t('s2_view_broadcast') + '</button>' +
-        '</div>' +
-
-        '<div class="card footer-action-card">' +
-          '<span>' + t('s2_question_hoda') + '</span>' +
-          '<button type="button" class="teal-link-pill" data-action="go-booking">' + t('s2_book_2taps') + '</button>' +
-        '</div>' +
-      '</div>' +
-
-      '<div class="child-view-panel' + (!isAhmed ? '' : ' is-hidden') + '" id="childPanelSara">' +
-        '<h2 class="section-heading">' + t('s2_sara_title') + '</h2>' +
-
-        '<div class="card hw-progress-card">' +
-          '<div class="hw-progress-text' + (allHwDone ? ' is-complete' : '') + '" id="hwProgressText">' +
-            (allHwDone ? t('s2_hw_progress_2') : t('s2_hw_progress_1')) +
-          '</div>' +
-          '<div class="hw-bar-track">' +
-            '<div class="hw-bar-fill' + (allHwDone ? ' is-full' : '') + '" id="hwBarFill"></div>' +
-          '</div>' +
-        '</div>' +
-
-        '<div class="hw-list">' +
-          '<button type="button" class="hw-item is-done" data-action="toggle-hw" data-hw="arabic">' +
-            '<span class="hw-check"><i data-lucide="check"></i></span>' +
-            '<span class="hw-content">' +
-              '<div class="hw-title">' + t('s2_hw_arabic') + '</div>' +
-              '<span class="hw-badge done">' + t('s2_hw_done_badge') + '</span>' +
-            '</span>' +
-          '</button>' +
-
-          '<button type="button" class="hw-item' + (state.hw.math ? ' is-done' : '') + '" id="hwMathItem" data-action="toggle-hw" data-hw="math">' +
-            '<span class="hw-check"><i data-lucide="check"></i></span>' +
-            '<span class="hw-content">' +
-              '<div class="hw-title">' + t('s2_hw_math') + '</div>' +
-              '<span class="hw-badge ' + (state.hw.math ? 'done' : 'due') + '" id="hwMathBadge">' +
-                (state.hw.math ? t('s2_hw_done_badge') : t('s2_hw_due_badge')) +
-              '</span>' +
-            '</span>' +
-          '</button>' +
-        '</div>' +
-
-        '<div class="card schedule-strip">' +
-          '<div class="phonics-head" style="margin-bottom:0;"><i data-lucide="calendar-days"></i><span>' + t('s2_schedule_title') + '</span></div>' +
-          '<div class="schedule-chips">' +
-            '<span class="sched-chip">' + t('s2_sched_math') + '</span>' +
-            '<span class="sched-chip">' + t('s2_sched_science') + '</span>' +
-            '<span class="sched-chip highlight">' + t('s2_sched_pe') + '</span>' +
-          '</div>' +
-        '</div>' +
-
-        '<div class="card child-view-card">' +
-          '<div class="child-view-info"><i data-lucide="eye"></i><span>' + t('s2_child_view') + '</span></div>' +
-          '<button type="button" class="toggle-switch' + (state.childView ? ' is-on' : '') + '" id="childViewSwitch" role="switch" aria-checked="' + state.childView + '" data-action="toggle-child-view"></button>' +
-        '</div>' +
-      '</div>'
-    );
-  }
-
-  function renderScreen3() {
-    var f = state.filter;
-    var showPinned = f === 'all' || f === 'ahmed';
-    var showPrev = f === 'all' || f === 'ahmed';
-    var showSaraEmpty = f === 'sara';
-    var readTimeStr = state.readTime || formatNowTime(state.lang);
-
-    return (
-      '<h2 class="s3-title">' + t('s3_title') + '</h2>' +
-      '<div class="filter-row">' +
-        '<button type="button" class="filter-chip' + (f === 'all' ? ' is-active' : '') + '" data-action="filter-bc" data-filter="all">' + t('s3_filter_all') + '</button>' +
-        '<button type="button" class="filter-chip' + (f === 'ahmed' ? ' is-active' : '') + '" data-action="filter-bc" data-filter="ahmed">' + t('s3_filter_ahmed') + '</button>' +
-        '<button type="button" class="filter-chip' + (f === 'sara' ? ' is-active' : '') + '" data-action="filter-bc" data-filter="sara">' + t('s3_filter_sara') + '</button>' +
-      '</div>' +
-
-      (showPinned ? (
-        '<div class="broadcast-card' + (state.read ? ' is-read' : '') + '" id="pinnedBroadcast">' +
-          '<div class="bc-meta">' +
-            '<span class="bc-tag">' + t('s3_tag_kg2') + '</span>' +
-            '<span class="bc-time">' + t('s3_time_today') + '</span>' +
-          '</div>' +
-          '<div class="bc-sender">' + t('s3_sender_hoda') + '</div>' +
-
-          '<div class="bc-status-pill' + (state.read ? ' is-canceled' : '') + '" id="bcStatusPill">' +
-            '<i data-lucide="' + (state.read ? 'check-check' : 'clock') + '"></i>' +
-            '<span id="bcStatusText">' + (state.read ? t('s3_whatsapp_canceled') : t('s3_status_awaiting')) + '</span>' +
-          '</div>' +
-
-          '<h3 class="bc-headline">' + t('s3_headline_1') + '</h3>' +
-          '<ul class="bc-bullets">' +
-            '<li>' + t('s3_body_1_a') + '</li>' +
-            '<li>' + t('s3_body_1_b') + '</li>' +
-            '<li>' + t('s3_body_1_c') + '</li>' +
-          '</ul>' +
-
-          '<div class="anti-chaos-strip"><i data-lucide="lock"></i><span>' + t('s3_anti_chaos') + '</span></div>' +
-
-          '<div id="bcActionZone">' +
-            (state.read
-              ? '<div class="read-registered-pill"><i data-lucide="check-check"></i><span>' + t('s3_read_registered') + ' – ' + readTimeStr + '</span></div>' +
-                '<button type="button" class="ask-teacher-link" data-action="go-booking">' + t('s3_ask_teacher_link') + '</button>'
-              : '<button type="button" class="btn-teal" data-action="confirm-read"><i data-lucide="check-check"></i><span>' + t('s3_confirm_btn') + '</span></button>'
-            ) +
-          '</div>' +
-        '</div>'
-      ) : '') +
-
-      (showPrev ? (
-        '<div class="prev-card">' +
-          '<div class="prev-top">' +
-            '<span class="prev-badge">' + t('s3_prev_read_badge') + '</span>' +
-            '<span class="bc-time">' + t('s3_prev_sender') + ' • ' + t('s3_prev_time') + '</span>' +
-          '</div>' +
-          '<div class="prev-title">' + t('s3_prev_title') + '</div>' +
-          '<p class="prev-body">' + t('s3_prev_body') + '</p>' +
-        '</div>'
-      ) : '') +
-
-      (showSaraEmpty ? (
-        '<div class="card" style="text-align:center;color:var(--muted);padding:28px 16px;font-weight:700;">' +
-          t('s3_sara_empty') +
-        '</div>'
-      ) : '')
-    );
-  }
-
-  function getFormatShortLabel(fmt) {
-    if (fmt === 'campus') return t('s4_fmt_campus');
-    if (fmt === 'video') return t('s4_fmt_video');
-    return t('s4_fmt_phone_short');
-  }
-
-  function getDayShortLabel(day) {
-    return t('s4_day_' + day);
-  }
-
-  function getS4CtaText() {
-    if (!state.booking.slot) return t('s4_cta_idle');
-    var dayShort = getDayShortLabel(state.booking.day).split(' ')[0];
-    var timeLbl = formatSlotLabel(state.booking.slot, state.lang);
-    var fmtLbl = getFormatShortLabel(state.booking.format);
-    if (state.lang === 'en') {
-      return t('s4_cta_selected_prefix') + ' ' + dayShort + ' ' + timeLbl + ' (' + fmtLbl + ')';
-    }
-    return t('s4_cta_selected_prefix') + ' ' + dayShort + ' ' + timeLbl + ' (' + fmtLbl + ')';
-  }
-
-  function renderScreen4() {
-    var b = state.booking;
-    var isAhmed = b.child === 'ahmed';
-    var teacherName = isAhmed ? t('s4_teacher_ahmed_name') : t('s4_teacher_sara_name');
-    var teacherRole = isAhmed ? t('s4_teacher_ahmed_role') : t('s4_teacher_sara_role');
-    var daySlots = SLOTS_BY_DAY[b.day] || SLOTS_BY_DAY.mon;
-    var bookedForDay = state.booked[b.day] || [];
-
-    return (
-      '<div class="s4-header">' +
-        '<h2>' + t('s4_title') + '</h2>' +
-        '<p>' + t('s4_subtitle') + '</p>' +
-      '</div>' +
-
-      '<div class="card" style="margin-bottom:12px;">' +
-        '<button type="button" class="child-dropdown-btn" data-action="toggle-booking-child">' +
-          '<span>' + (isAhmed ? t('s4_child_ahmed') : t('s4_child_sara')) + '</span>' +
-          '<i data-lucide="chevron-down"></i>' +
-        '</button>' +
-
-        '<div class="teacher-row">' +
-          avatarHtml('hoda.jpg', 'ه', 'H', 'avatar-img') +
-          '<div>' +
-            '<div class="teacher-name">' + teacherName + '</div>' +
-            '<div class="teacher-role">' + teacherRole + '</div>' +
-            '<div class="avail-tag"><span class="avail-dot"></span><span>' + t('s4_slots_open') + '</span></div>' +
-          '</div>' +
-        '</div>' +
-
-        '<div class="format-pills">' +
-          '<button type="button" class="format-pill' + (b.format === 'phone' ? ' is-active' : '') + '" data-action="set-format" data-fmt="phone">' +
-            '<i data-lucide="phone"></i><span>' + t('s4_fmt_phone') + '</span>' +
-          '</button>' +
-          '<button type="button" class="format-pill' + (b.format === 'campus' ? ' is-active' : '') + '" data-action="set-format" data-fmt="campus">' +
-            '<i data-lucide="school"></i><span>' + t('s4_fmt_campus') + '</span>' +
-          '</button>' +
-          '<button type="button" class="format-pill' + (b.format === 'video' ? ' is-active' : '') + '" data-action="set-format" data-fmt="video">' +
-            '<i data-lucide="video"></i><span>' + t('s4_fmt_video') + '</span>' +
-          '</button>' +
-        '</div>' +
-      '</div>' +
-
-      '<div class="card">' +
-        '<div class="field-label" style="margin-bottom:2px;">' + t('s4_step2_label') + '</div>' +
-        '<div class="day-strip">' +
-          ['mon', 'tue', 'wed'].map(function (d) {
-            return '<button type="button" class="day-pill' + (b.day === d ? ' is-active' : '') + '" data-action="set-day" data-day="' + d + '">' + t('s4_day_' + d) + '</button>';
-          }).join('') +
-        '</div>' +
-
-        '<div class="slots-grid">' +
-          daySlots.map(function (slot) {
-            var isBooked = bookedForDay.indexOf(slot) !== -1;
-            var isSel = b.slot === slot && !isBooked;
-            var label = formatSlotLabel(slot, state.lang);
-            return (
-              '<button type="button" class="slot-btn' + (isBooked ? ' is-booked' : '') + (isSel ? ' is-selected' : '') + '" ' +
-                (isBooked ? 'disabled' : 'data-action="pick-slot" data-slot="' + slot + '"') + '>' +
-                (isSel ? '<i data-lucide="check" style="width:17px;height:17px;"></i>' : '') +
-                '<span>' + label + (isBooked ? ' (' + t('s4_booked_label') + ')' : '') + '</span>' +
-              '</button>'
-            );
-          }).join('') +
-        '</div>' +
-
-        '<div class="field-label" style="margin-bottom:4px;">' + t('s4_topics_label') + '</div>' +
-        '<div class="topic-chips">' +
-          ['phonics', 'bus', 'behavior', 'other'].map(function (tp) {
-            return '<button type="button" class="topic-chip' + (b.topic === tp ? ' is-active' : '') + '" data-action="pick-topic" data-topic="' + tp + '">' + t('s4_topic_' + tp) + '</button>';
-          }).join('') +
-        '</div>' +
-      '</div>' +
-
-      '<div class="sticky-cta-wrap">' +
-        '<button type="button" class="btn-primary" id="s4ConfirmBtn" data-action="confirm-booking"' + (b.slot ? '' : ' disabled') + '>' +
-          getS4CtaText() +
-        '</button>' +
-      '</div>'
-    );
-  }
-
-  function renderScreen(n) {
-    var el = document.getElementById('screen-' + n);
-    if (!el) return;
-    if (n === 1) el.innerHTML = renderScreen1();
-    if (n === 2) el.innerHTML = renderScreen2();
-    if (n === 3) el.innerHTML = renderScreen3();
-    if (n === 4) el.innerHTML = renderScreen4();
+    bindCodeInputs();
     if (window.lucide) window.lucide.createIcons();
-  }
-
-  function renderAllScreens() {
-    renderScreen(1);
-    renderScreen(2);
-    renderScreen(3);
-    renderScreen(4);
-    syncBrandAndChrome();
-  }
-
-  function goToScreen(n) {
-    state.screen = n;
-    document.querySelectorAll('.screen').forEach(function (sec) {
-      sec.classList.toggle('is-active', parseInt(sec.getAttribute('data-screen'), 10) === n);
-    });
-    renderScreen(n);
-    syncBrandAndChrome();
+    scaleDualStage();
   }
 
   function showToast(msg) {
-    var host = document.getElementById('toastHost');
+    var host = document.getElementById('pToastHost');
     if (!host) return;
     var el = document.createElement('div');
     el.className = 'toast';
     el.textContent = msg;
     host.appendChild(el);
-    setTimeout(function () {
-      el.remove();
-    }, 2400);
-  }
-
-  function openSheet(html) {
-    var backdrop = document.getElementById('sheetBackdrop');
-    var sheet = document.getElementById('bottomSheet');
-    if (!backdrop || !sheet) return;
-    sheet.innerHTML = '<div class="sheet-handle"></div>' + html;
-    backdrop.classList.add('is-open');
-    if (window.lucide) window.lucide.createIcons();
-  }
-
-  function closeSheet() {
-    var backdrop = document.getElementById('sheetBackdrop');
-    if (backdrop) backdrop.classList.remove('is-open');
-  }
-
-  function openBookingConfirmedSheet() {
-    var b = state.booking;
-    var isAhmed = b.child === 'ahmed';
-    var childLabel = isAhmed ? t('s4_child_ahmed') : t('s4_child_sara');
-    var teacherLabel = isAhmed ? t('s4_teacher_ahmed_name') : t('s4_teacher_sara_name');
-    var dateTimeLabel = t('s4_day_' + b.day) + ' – ' + formatSlotLabel(b.slot || '10:00', state.lang) + ' ' + t('s4_summary_duration');
-    var methodLabel = getFormatShortLabel(b.format);
-
-    openSheet(
-      '<svg class="confirm-svg" viewBox="0 0 68 68">' +
-        '<circle class="confirm-circle" cx="34" cy="34" r="30"/>' +
-        '<path class="confirm-check" d="M21 35L30 44L47 26"/>' +
-      '</svg>' +
-      '<h3 style="text-align:center;margin:0;color:var(--navy);font-size:20px;font-weight:800;">' + t('s4_modal_title') + '</h3>' +
-      '<div class="booking-summary-box">' +
-        '<div><strong>' + t('s4_summary_student') + '</strong> ' + childLabel + ' | <strong>' + t('s4_summary_teacher') + '</strong> ' + teacherLabel + '</div>' +
-        '<div><strong>' + t('s4_summary_datetime') + '</strong> ' + dateTimeLabel + '</div>' +
-        '<div><strong>' + t('s4_summary_method') + '</strong> ' + methodLabel + '</div>' +
-        '<div style="color:var(--teal);font-weight:700;"><strong>' + t('s4_summary_reminder_label') + '</strong> ' + t('s4_summary_reminder_text') + '</div>' +
-      '</div>' +
-      '<div class="sheet-actions">' +
-        '<button type="button" class="btn-teal" data-action="sheet-back-today">' + t('s4_btn_back_today') + '</button>' +
-        '<button type="button" class="btn-outline" data-action="cancel-booking">' + t('s4_btn_cancel') + '</button>' +
-      '</div>'
-    );
-  }
-
-  function updateScreen1ValidationUI(fromTyping) {
-    var slotsWrap = document.getElementById('codeSlots');
-    var err = document.getElementById('codeErrorMsg');
-    var preview = document.getElementById('verifiedPreview');
-    var submitBtn = document.getElementById('s1SubmitBtn');
-    var valid = state.code === '482910';
-
-    if (slotsWrap) {
-      slotsWrap.querySelectorAll('.code-digit').forEach(function (inp) {
-        inp.classList.toggle('is-valid', valid);
-      });
-      if (state.code.length === 6 && !valid) {
-        slotsWrap.classList.add('is-error');
-        if (fromTyping) {
-          slotsWrap.classList.remove('is-shake');
-          void slotsWrap.offsetWidth;
-          slotsWrap.classList.add('is-shake');
-        }
-        if (err) err.classList.add('is-visible');
-      } else {
-        slotsWrap.classList.remove('is-error', 'is-shake');
-        if (err) err.classList.remove('is-visible');
-      }
-    }
-    if (preview) preview.classList.toggle('is-open', valid);
-    if (submitBtn) submitBtn.disabled = !(valid && state.consent.data);
+    setTimeout(function () { el.remove(); }, 2200);
   }
 
   function bindCodeInputs() {
-    var container = document.getElementById('screen-1');
-    if (!container) return;
-
-    container.addEventListener('input', function (e) {
-      var target = e.target;
-      if (!target.classList.contains('code-digit')) return;
-      var val = target.value.replace(/\D/g, '').slice(0, 1);
-      target.value = val;
-
-      var inputs = Array.from(container.querySelectorAll('.code-digit'));
-      var idx = parseInt(target.getAttribute('data-code-idx'), 10);
-      if (val && idx < 5) {
-        inputs[idx + 1].focus();
-      }
-      state.code = inputs.map(function (i) { return i.value; }).join('');
-      updateScreen1ValidationUI(true);
-    });
-
-    container.addEventListener('keydown', function (e) {
-      var target = e.target;
-      if (!target.classList.contains('code-digit')) return;
-      var inputs = Array.from(container.querySelectorAll('.code-digit'));
-      var idx = parseInt(target.getAttribute('data-code-idx'), 10);
-      if (e.key === 'Backspace' && !target.value && idx > 0) {
-        inputs[idx - 1].focus();
-        inputs[idx - 1].value = '';
-        state.code = inputs.map(function (i) { return i.value; }).join('');
-        updateScreen1ValidationUI(false);
-      }
-    });
-
-    container.addEventListener('paste', function (e) {
-      var target = e.target;
-      if (!target.classList.contains('code-digit')) return;
-      var text = (e.clipboardData || window.clipboardData).getData('text').replace(/\D/g, '').slice(0, 6);
-      if (!text) return;
-      e.preventDefault();
-      var inputs = Array.from(container.querySelectorAll('.code-digit'));
-      text.split('').forEach(function (ch, i) {
-        if (inputs[i]) inputs[i].value = ch;
+    var slots = document.getElementById('pCodeSlots');
+    if (!slots) return;
+    var inputs = Array.from(slots.querySelectorAll('.code-digit'));
+    inputs.forEach(function (inp) {
+      inp.addEventListener('input', function () {
+        var val = inp.value.replace(/\D/g, '').slice(0, 1);
+        inp.value = val;
+        var idx = parseInt(inp.getAttribute('data-code-idx'), 10);
+        if (val && idx < 5) inputs[idx + 1].focus();
+        state.kyc.code = inputs.map(function (i) { return i.value; }).join('');
+        if (state.kyc.code === '482910') {
+          state.kyc.verified = true;
+          renderAll();
+        } else if (state.kyc.code.length === 6) {
+          slots.classList.add('is-error', 'is-shake');
+          var err = document.getElementById('pCodeError');
+          if (err) err.classList.add('is-visible');
+        } else {
+          slots.classList.remove('is-error', 'is-shake');
+        }
       });
-      state.code = inputs.map(function (i) { return i.value; }).join('');
-      updateScreen1ValidationUI(true);
+      inp.addEventListener('keydown', function (e) {
+        var idx = parseInt(inp.getAttribute('data-code-idx'), 10);
+        if (e.key === 'Backspace' && !inp.value && idx > 0) {
+          inputs[idx - 1].focus();
+          inputs[idx - 1].value = '';
+          state.kyc.code = inputs.map(function (i) { return i.value; }).join('');
+        }
+      });
     });
   }
 
   function startQrScan() {
-    var overlay = document.getElementById('qrOverlay');
-    if (!overlay) return;
-    overlay.classList.add('is-open');
-    overlay.setAttribute('aria-hidden', 'false');
-
+    var ov = document.getElementById('pQrOverlay');
+    if (!ov) return;
+    ov.classList.add('is-open');
     clearTimeout(qrTimer);
     qrTimer = setTimeout(function () {
-      overlay.classList.remove('is-open');
-      overlay.setAttribute('aria-hidden', 'true');
-      var digits = '482910'.split('');
-      var inputs = Array.from(document.querySelectorAll('#codeSlots .code-digit'));
-      state.code = '';
-      inputs.forEach(function (inp) { inp.value = ''; });
-      digits.forEach(function (d, idx) {
-        setTimeout(function () {
-          if (inputs[idx]) inputs[idx].value = d;
-          state.code += d;
-          if (idx === 5) {
-            updateScreen1ValidationUI(false);
-          }
-        }, idx * 75);
-      });
-    }, 1200);
+      ov.classList.remove('is-open');
+      state.kyc.code = '482910';
+      state.kyc.verified = true;
+      renderAll();
+    }, 1100);
+  }
+
+  function stopAutoPlay() {
+    state.autoPlaying = false;
+    clearInterval(autoPlayTimer);
+    autoPlayTimer = null;
+  }
+
+  function toggleAutoPlay() {
+    if (state.autoPlaying) {
+      stopAutoPlay();
+      renderAll();
+      return;
+    }
+    state.autoPlaying = true;
+    applyStepPreset(1);
+    state.autoPlaying = true;
+    renderAll();
+    autoPlayTimer = setInterval(function () {
+      if (state.step >= 6) {
+        stopAutoPlay();
+        renderAll();
+        return;
+      }
+      applyStepPreset(state.step + 1);
+      state.autoPlaying = true;
+      triggerSyncPulse();
+      renderAll();
+    }, 2200);
   }
 
   document.addEventListener('click', function (e) {
-    if (e.target.id === 'sheetBackdrop') {
-      closeSheet();
+    if (e.target.id === 'pSheetBackdrop') {
+      e.target.classList.remove('is-open');
       return;
     }
-    var trigger = e.target.closest('[data-action]');
-    if (!trigger) return;
-    var action = trigger.getAttribute('data-action');
+    var trg = e.target.closest('[data-action]');
+    if (!trg) return;
+    var act = trg.getAttribute('data-action');
 
-    switch (action) {
-      case 'jump-screen':
-      case 'nav': {
-        var targetScr = parseInt(trigger.getAttribute('data-screen'), 10);
-        if (targetScr > 1 && state.code !== '482910') {
-          state.code = '482910';
-          state.consent.data = true;
-          state.consentTime = formatNowTime(state.lang);
-        }
-        closeSheet();
-        goToScreen(targetScr);
+    switch (act) {
+      case 'jump-step':
+        stopAutoPlay();
+        applyStepPreset(parseInt(trg.getAttribute('data-step'), 10));
+        triggerSyncPulse();
+        renderAll();
         break;
-      }
-
-      case 'toggle-lang': {
+      case 'toggle-autoplay':
+        toggleAutoPlay();
+        break;
+      case 'toggle-lang':
         state.lang = state.lang === 'ar' ? 'en' : 'ar';
-        renderAllScreens();
-        if (state.screen === 4 && state.booking.confirmed) {
-          openBookingConfirmedSheet();
-        }
+        renderAll();
         break;
-      }
-
-      case 'reset-demo': {
-        var currentLang = state.lang;
-        state = createInitialState();
-        state.lang = currentLang;
-        closeSheet();
-        renderAllScreens();
-        goToScreen(1);
+      case 'reset-day':
+        stopAutoPlay();
+        applyStepPreset(1);
+        renderAll();
         break;
-      }
-
-      case 'open-qr': {
+      case 'switch-mobile-role':
+        state.mobileRole = trg.getAttribute('data-role');
+        renderAll();
+        break;
+      case 'set-teacher-tab':
+        state.teacherTab = trg.getAttribute('data-tab');
+        renderAll();
+        break;
+      case 'set-parent-tab':
+        state.parentTab = trg.getAttribute('data-tab');
+        renderAll();
+        break;
+      case 'open-qr':
         startQrScan();
         break;
-      }
-
-      case 'close-qr': {
+      case 'close-qr':
         clearTimeout(qrTimer);
-        var ov = document.getElementById('qrOverlay');
-        if (ov) {
-          ov.classList.remove('is-open');
-          ov.setAttribute('aria-hidden', 'true');
+        var ov = document.getElementById('pQrOverlay');
+        if (ov) ov.classList.remove('is-open');
+        break;
+      case 'toggle-pdpl':
+        state.kyc.pdplConsent = !state.kyc.pdplConsent;
+        renderAll();
+        break;
+      case 'confirm-kyc':
+        if (state.kyc.code === '482910' && state.kyc.pdplConsent) {
+          state.kyc.linked = true;
+          state.step = Math.max(state.step, 1);
+          triggerSyncPulse();
+          renderAll();
+          showToast(t('p_toast_linked'));
+        }
+        break;
+      case 'mark-present':
+        if (!state.kyc.linked) state.kyc.linked = true;
+        state.attendance.status = 'present';
+        state.step = Math.max(state.step, 2);
+        state.latestPush = 'safe';
+        triggerSyncPulse();
+        renderAll();
+        break;
+      case 'set-meal':
+        if (!state.kyc.linked) state.kyc.linked = true;
+        state.care.meal = trg.getAttribute('data-val');
+        state.step = Math.max(state.step, 3);
+        if (state.care.nap) state.latestPush = 'care';
+        triggerSyncPulse();
+        renderAll();
+        break;
+      case 'set-nap':
+        if (!state.kyc.linked) state.kyc.linked = true;
+        state.care.nap = trg.getAttribute('data-val');
+        state.step = Math.max(state.step, 3);
+        if (state.care.meal) state.latestPush = 'care';
+        triggerSyncPulse();
+        renderAll();
+        break;
+      case 'set-fw':
+        state.grading.framework = trg.getAttribute('data-fw');
+        renderAll();
+        break;
+      case 'toggle-drop-lowest':
+        state.grading.dropLowest = !state.grading.dropLowest;
+        triggerSyncPulse();
+        renderAll();
+        break;
+      case 'set-stars':
+        if (!state.kyc.linked) state.kyc.linked = true;
+        state.grading.stars = parseInt(trg.getAttribute('data-val'), 10);
+        state.step = Math.max(state.step, 4);
+        triggerSyncPulse();
+        renderAll();
+        break;
+      case 'set-phonics':
+        if (!state.kyc.linked) state.kyc.linked = true;
+        state.grading.phonicsScore = parseInt(trg.getAttribute('data-val'), 10);
+        state.step = Math.max(state.step, 4);
+        triggerSyncPulse();
+        renderAll();
+        break;
+      case 'set-bus':
+        if (!state.kyc.linked) state.kyc.linked = true;
+        state.attendance.status = 'present';
+        state.bus.stage = trg.getAttribute('data-stage');
+        state.step = Math.max(state.step, 5);
+        state.latestPush = 'bus_' + state.bus.stage;
+        triggerSyncPulse();
+        renderAll();
+        break;
+      case 'open-pdpl-sheet': {
+        var bd = document.getElementById('pSheetBackdrop');
+        var sh = document.getElementById('pBottomSheet');
+        if (bd && sh) {
+          sh.innerHTML =
+            '<h3 style="margin:0 0 8px;font-size:17px;color:var(--navy);">' + t('p_pdpl_sheet_title') + '</h3>' +
+            '<p style="margin:0 0 14px;font-size:14px;color:var(--ink);">' + t('p_pdpl_sheet_body') + '</p>' +
+            '<button type="button" class="btn-primary" data-action="close-sheet">' + t('p_close') + '</button>';
+          bd.classList.add('is-open');
         }
         break;
       }
-
-      case 'toggle-consent': {
-        var key = trigger.getAttribute('data-key');
-        state.consent[key] = !state.consent[key];
-        trigger.classList.toggle('is-checked', state.consent[key]);
-        trigger.setAttribute('aria-checked', String(state.consent[key]));
-        if (key === 'data') {
-          if (state.consent.data) {
-            state.consentTime = formatNowTime(state.lang);
-            var tsEl = document.getElementById('consentTs');
-            if (tsEl) {
-              tsEl.textContent = t('s1_consent_timestamp_prefix') + ' ' + state.consentTime;
-              tsEl.classList.add('is-visible');
-            }
-          } else {
-            var tsHide = document.getElementById('consentTs');
-            if (tsHide) tsHide.classList.remove('is-visible');
-          }
-          updateScreen1ValidationUI(false);
-        }
-        break;
-      }
-
-      case 'open-privacy': {
-        openSheet(
-          '<h3 style="margin:0 0 8px;color:var(--navy);font-size:18px;font-weight:800;">' + t('s1_privacy_sheet_title') + '</h3>' +
-          '<p style="margin:0 0 16px;color:var(--ink);font-size:15px;line-height:1.6;">' + t('s1_privacy_sheet_body') + '</p>' +
-          '<button type="button" class="btn-primary" data-action="close-sheet">' + t('s1_privacy_sheet_close') + '</button>'
-        );
-        break;
-      }
-
       case 'close-sheet': {
-        closeSheet();
-        break;
-      }
-
-      case 'submit-s1': {
-        if (state.code === '482910' && state.consent.data) {
-          showToast(t('s1_toast_linked'));
-          setTimeout(function () {
-            goToScreen(2);
-          }, 900);
-        }
-        break;
-      }
-
-      case 'switch-child': {
-        var nextChild = trigger.getAttribute('data-child');
-        if (nextChild === state.child) return;
-        state.child = nextChild;
-        document.querySelectorAll('.sibling-pill').forEach(function (p) {
-          p.classList.toggle('is-active', p.getAttribute('data-child') === nextChild);
-        });
-        var ahmedPanel = document.getElementById('childPanelAhmed');
-        var saraPanel = document.getElementById('childPanelSara');
-        var outgoing = nextChild === 'sara' ? ahmedPanel : saraPanel;
-        var incoming = nextChild === 'sara' ? saraPanel : ahmedPanel;
-        if (outgoing && incoming) {
-          outgoing.classList.add('is-fading');
-          setTimeout(function () {
-            outgoing.classList.add('is-hidden');
-            outgoing.classList.remove('is-fading');
-            incoming.classList.remove('is-hidden');
-            incoming.classList.add('is-fading');
-            requestAnimationFrame(function () {
-              incoming.classList.remove('is-fading');
-            });
-          }, 160);
-        }
-        break;
-      }
-
-      case 'toggle-pin': {
-        state.pinVisible = !state.pinVisible;
-        var pinVal = document.getElementById('pinValue');
-        if (pinVal) pinVal.textContent = state.pinVisible ? '7391' : '••••';
-        break;
-      }
-
-      case 'toggle-hw': {
-        var hwKey = trigger.getAttribute('data-hw');
-        if (hwKey !== 'math') return;
-        state.hw.math = !state.hw.math;
-        trigger.classList.toggle('is-done', state.hw.math);
-        var badgeEl = document.getElementById('hwMathBadge');
-        if (badgeEl) {
-          badgeEl.className = 'hw-badge ' + (state.hw.math ? 'done' : 'due');
-          badgeEl.textContent = state.hw.math ? t('s2_hw_done_badge') : t('s2_hw_due_badge');
-        }
-        var allDone = state.hw.arabic && state.hw.math;
-        var progText = document.getElementById('hwProgressText');
-        var progBar = document.getElementById('hwBarFill');
-        var dot = document.getElementById('saraPendingDot');
-        if (progText) {
-          progText.textContent = allDone ? t('s2_hw_progress_2') : t('s2_hw_progress_1');
-          progText.classList.toggle('is-complete', allDone);
-        }
-        if (progBar) progBar.classList.toggle('is-full', allDone);
-        if (dot) dot.classList.toggle('is-hidden', allDone);
-        break;
-      }
-
-      case 'toggle-child-view': {
-        state.childView = !state.childView;
-        trigger.classList.toggle('is-on', state.childView);
-        trigger.setAttribute('aria-checked', String(state.childView));
-        showToast(state.childView ? t('s2_toast_child_on') : t('s2_toast_child_off'));
-        break;
-      }
-
-      case 'go-broadcast': {
-        goToScreen(3);
-        break;
-      }
-
-      case 'go-booking': {
-        goToScreen(4);
-        break;
-      }
-
-      case 'filter-bc': {
-        state.filter = trigger.getAttribute('data-filter');
-        renderScreen(3);
-        break;
-      }
-
-      case 'confirm-read': {
-        if (state.read) return;
-        state.read = true;
-        state.readTime = formatNowTime(state.lang);
-
-        var card = document.getElementById('pinnedBroadcast');
-        if (card) card.classList.add('is-read');
-
-        var statusPill = document.getElementById('bcStatusPill');
-        if (statusPill) {
-          statusPill.classList.add('is-canceled');
-          statusPill.innerHTML = '<i data-lucide="check-check"></i><span>' + t('s3_whatsapp_canceled') + '</span>';
-        }
-
-        var actionZone = document.getElementById('bcActionZone');
-        if (actionZone) {
-          actionZone.innerHTML =
-            '<div class="read-registered-pill"><i data-lucide="check-check"></i><span>' + t('s3_read_registered') + ' – ' + state.readTime + '</span></div>' +
-            '<button type="button" class="ask-teacher-link" data-action="go-booking">' + t('s3_ask_teacher_link') + '</button>';
-        }
-
-        var navBadge = document.getElementById('navBadge');
-        if (navBadge) {
-          navBadge.textContent = '0';
-          navBadge.classList.add('is-zero');
-        }
-        if (window.lucide) window.lucide.createIcons();
-        break;
-      }
-
-      case 'toggle-booking-child': {
-        state.booking.child = state.booking.child === 'ahmed' ? 'sara' : 'ahmed';
-        renderScreen(4);
-        break;
-      }
-
-      case 'set-format': {
-        state.booking.format = trigger.getAttribute('data-fmt');
-        document.querySelectorAll('.format-pill').forEach(function (p) {
-          p.classList.toggle('is-active', p.getAttribute('data-fmt') === state.booking.format);
-        });
-        var cBtnFmt = document.getElementById('s4ConfirmBtn');
-        if (cBtnFmt && state.booking.slot) cBtnFmt.textContent = getS4CtaText();
-        break;
-      }
-
-      case 'set-day': {
-        state.booking.day = trigger.getAttribute('data-day');
-        state.booking.slot = null;
-        renderScreen(4);
-        break;
-      }
-
-      case 'pick-slot': {
-        var slot = trigger.getAttribute('data-slot');
-        state.booking.slot = slot;
-        document.querySelectorAll('.slot-btn:not(.is-booked)').forEach(function (b) {
-          var isSel = b.getAttribute('data-slot') === slot;
-          b.classList.toggle('is-selected', isSel);
-          var lbl = formatSlotLabel(b.getAttribute('data-slot'), state.lang);
-          b.innerHTML = (isSel ? '<i data-lucide="check" style="width:17px;height:17px;"></i>' : '') + '<span>' + lbl + '</span>';
-        });
-        var cBtn = document.getElementById('s4ConfirmBtn');
-        if (cBtn) {
-          cBtn.disabled = false;
-          cBtn.textContent = getS4CtaText();
-        }
-        if (window.lucide) window.lucide.createIcons();
-        break;
-      }
-
-      case 'pick-topic': {
-        var tp = trigger.getAttribute('data-topic');
-        state.booking.topic = state.booking.topic === tp ? null : tp;
-        document.querySelectorAll('.topic-chip').forEach(function (c) {
-          c.classList.toggle('is-active', c.getAttribute('data-topic') === state.booking.topic);
-        });
-        break;
-      }
-
-      case 'confirm-booking': {
-        if (!state.booking.slot) return;
-        state.booking.confirmed = true;
-        var dayArr = state.booked[state.booking.day];
-        if (dayArr && dayArr.indexOf(state.booking.slot) === -1) {
-          dayArr.push(state.booking.slot);
-        }
-        renderScreen(4);
-        openBookingConfirmedSheet();
-        break;
-      }
-
-      case 'cancel-booking': {
-        var bDay = state.booking.day;
-        var bSlot = state.booking.slot;
-        if (bSlot && state.booked[bDay]) {
-          state.booked[bDay] = state.booked[bDay].filter(function (s) { return s !== bSlot; });
-        }
-        state.booking.confirmed = false;
-        state.booking.slot = null;
-        closeSheet();
-        renderScreen(4);
-        showToast(t('s4_toast_canceled'));
-        break;
-      }
-
-      case 'sheet-back-today': {
-        closeSheet();
-        goToScreen(2);
+        var bdc = document.getElementById('pSheetBackdrop');
+        if (bdc) bdc.classList.remove('is-open');
         break;
       }
     }
   });
 
-  // Init
+  window.addEventListener('message', function (ev) {
+    if (ev.data && ev.data.type === 'set-step' && ev.data.step) {
+      stopAutoPlay();
+      applyStepPreset(parseInt(ev.data.step, 10));
+      triggerSyncPulse();
+      renderAll();
+    }
+  });
+
+  window.addEventListener('resize', scaleDualStage);
+
   applyQueryParams();
-  renderAllScreens();
-  bindCodeInputs();
-  goToScreen(state.screen);
-  if (state.screen === 4 && state.booking.confirmed) {
-    openBookingConfirmedSheet();
-  }
+  renderAll();
 })();
