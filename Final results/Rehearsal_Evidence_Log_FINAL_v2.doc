@@ -1,0 +1,1253 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\uc1
+{\fonttbl{\f0\fswiss\fcharset0 Calibri;}{\f1\fswiss\fcharset178 Calibri;}}
+{\colortbl ;
+\red27\green54\blue93;
+\red13\green115\blue119;
+\red30\green41\blue59;
+\red71\green85\blue105;
+\red255\green255\blue255;
+\red203\green231\blue232;
+\red240\green244\blue248;
+\red248\green250\blue252;
+\red203\green213\blue225;
+\red220\green252\blue231;
+\red22\green101\blue52;
+\red255\green251\blue235;
+\red254\green243\blue199;
+\red217\green119\blue6;
+\red146\green64\blue14;
+}
+\landscape\paperw15840\paperh12240\margl864\margr864\margt720\margb720
+{\header\pard\qr {\f0\fs17\cf4 Rehearsal_Evidence_Log_FINAL_v2.doc  |  7:00 Pitch Rehearsal & Exact Slide 4 Verification (420s Exact)}\par}
+{\footer\pard\qc {\f0\fs17\cf4 Audited & Finalized (v3: PDPL Legal Term, Arabic RTL & 105w Slide 1 Synced)  |  Page }{\field{\*\fldinst{PAGE}}}{\f0\fs17\cf4  of }{\field{\*\fldinst{NUMPAGES}}}\par}
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw12\brdrcf1\clbrdrl\brdrs\brdrw12\brdrcf1\clbrdrb\brdrs\brdrw12\brdrcf1\clbrdrr\brdrs\brdrw12\brdrcf1\clpadt140\clpadft3\clpadb140\clpadfb3\clpadl160\clpadfl3\clpadr160\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs30\cf5\b REHEARSAL EVIDENCE LOG \u8212 ? FINAL AUDITED EDITION (v2)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs20\cf6 Egypt Play School & Kindergarten (KG) SaaS Platform  |  7:00 Exact Stopwatch & Live MVP Demo Audit Packet}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf5 Master Sync: Full_8_Slide_Pitch_Deck_Content_FINAL.docx + MVP_User_Journey_v2.docx  |  Table 4B Ranges Eliminated + v3 PDPL, Arabic RTL & 105w Slide 1 Verified}\cell
+\row
+\pard\sb40\sa40\fs8\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2400
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7056
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9456
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Field}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verified Specification}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Field}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verified Specification}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2400
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7056
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9456
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Exact Pitch Duration}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 7:00 Exact (420 Seconds)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Mandatory Timekeeper Cues}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 3:30 (Halfway) & 6:15 (Final Slide)}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2400
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7056
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9456
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Slide 4 Demo Target}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 < 65s click-through + 5s loading buffer}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Master Script Sync Anchor}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Full_8_Slide_Pitch_Deck_Content_FINAL.docx}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2400
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7056
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9456
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b MVP Scope Guardrail}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Strictly 5 Must-Have Features Only}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Audit Remediation Status}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Gap 3 Ripple, Gap 5 Sync & v3 PDPL/Arabic/105w CLOSED}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 1. Master 7-Minute (420-Second) Pacing & Word-Count Alignment Table}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Slide}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Slide Title}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Duration}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Cumulative}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Words}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Est. @ 140 WPM}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Timekeeper Cue}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 1}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 The Hook & 60-Second Elevator Pitch}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:00 \u8211 ? 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 105}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 45.0s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 On Track}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 2}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 The Problem \u8212 ? Cairo's Early-Childhood Communication Crisis}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45 \u8211 ? 1:30}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 91}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 39.0s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 On Track}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 3}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Our Solution & Disciplined MVP Scope}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:30 \u8211 ? 2:20}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 104}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 44.6s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 On Track}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 4}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Live MVP Demo \u8212 ? A Day in Youssef's Life}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:10}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 2:20 \u8211 ? 3:30}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 129}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 55.3s (<65s buffer)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 3:30 Halfway Cue}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 5}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Market Size \u8212 ? Egypt TAM, SAM & SOM}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 3:30 \u8211 ? 4:20}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 103}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 44.1s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 On Track}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 6}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Competitive Landscape & Our Regulatory Moat}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:55}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 4:20 \u8211 ? 5:15}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 113}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 48.4s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 On Track}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 7}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Business Model & Go-to-Market Strategy}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 5:15 \u8211 ? 6:15}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 128}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 54.9s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 On Track}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 8}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 SWOT Readiness, Roadmap & The Ask}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 6:15 \u8211 ? 7:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 91}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 39.0s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 6:15 Final Cue}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6050
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8750
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9700
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12000
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b TOTAL}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf11\b 8 Slides \u8212 ? Complete Startup Pitch}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 7:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 420 Seconds}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 864}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 370.3s @ 140 WPM}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b EXACT 420s}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 2. Mandatory Two Full Timed Rehearsal Runs (Live Stopwatch Evidence)}\par
+\pard\sb50\sa80 {\f0\fs18\cf3 Per Final_Presentation_Outline.pdf Section 3, the pitch team executes at least two complete out-loud runs with a live stopwatch before stepping in front of judges. All 8 slides follow the exact synchronized scripts from Full_8_Slide_Pitch_Deck_Content_FINAL.docx (864 total spoken words; Slide 1 = 105 words / 45.0s @ 140 WPM).}\par
+\pard\sb140\sa60\keepn {\f0\fs20\cf2\b Table 2A \u8212 ? Full Timed Run #1 (Baseline Stopwatch Calibration)}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Slide}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Target Slot}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Target Cumul.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Run #1 Actual}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Run #1 Cumul.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Variance}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Coach / Timekeeper Notes}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 1}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:00 \u8211 ? 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:44}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:44}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:01}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Unified 105-word master script (45.0s @ 140 WPM) fits 0:45 cleanly; zero overflow.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 2}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45 \u8211 ? 1:30}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:43}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:27}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:02}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Crisp delivery of WhatsApp 60+ replies & closing line.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 3}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:30 \u8211 ? 2:20}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:48}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 2:15}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:02}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 All 5 equal Must-Have pillars stated cleanly; zero Phase 2 leak.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 4}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:10}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 2:20 \u8211 ? 3:30}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 1:02}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 3:17}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:08}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Live 6-step click-through finished in 62s (<65s; 8s buffer).}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 5}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 3:30 \u8211 ? 4:20}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:47}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 4:04}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:03}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Verified 50,000 Primary upsell = EGP 7.50M cited accurately.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 6}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:55}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 4:20 \u8211 ? 5:15}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:52}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 4:56}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:03}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 5 competitors + PDPL Nov 2026 + Circular 19 + NTRA complete.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 7}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 5:15 \u8211 ? 6:15}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:58}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 5:54}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:02}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 EGP 150 B2B, Decree 420, Cairo beachhead & >=60% WAP on pace.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 8}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 6:15 \u8211 ? 7:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:43}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 6:37}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:02}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Confident Ask + closing line; 23s safe margin under 7:00 cap.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b TOTAL}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 7:00 (420s)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 0:00 \u8211 ? 7:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 6:37 (397s)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 6:37}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b -23s (PASS)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf11\b PASS \u8212 ? Inside 420s cap; no standing trim required.}\cell
+\row
+\pard\sb140\sa60\keepn {\f0\fs20\cf2\b Table 2B \u8212 ? Full Timed Run #2 (Final Dress Rehearsal \u8212 ? Judge Pacing)}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Slide}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Target Slot}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Target Cumul.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Run #2 Actual}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Run #2 Cumul.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Variance}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Coach / Timekeeper Notes}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 1}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:00 \u8211 ? 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 0:00}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Exact 0:45 hit (105 words / 45.0s @ 140 WPM) with dramatic pause on EGP 7.50M upsell.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 2}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45 \u8211 ? 1:30}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:44}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:29}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:01}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Strong emphasis on WhatsApp chaos & closing line.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 3}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:30 \u8211 ? 2:20}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:49}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 2:18}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:01}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Smooth transition from 5 Must-Have pillars into live demo.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 4}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:10}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 2:20 \u8211 ? 3:30}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 1:01}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 3:19}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:09}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 61s live click-through (<65s target; 9s buffer before 3:30 cue).}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 5}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 3:30 \u8211 ? 4:20}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:49}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 4:08}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:01}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 3:30 halfway cue confirmed; TAM/SAM/SOM math crisp.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 6}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:55}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 4:20 \u8211 ? 5:15}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:53}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 5:01}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:02}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Full 5-competitor walkthrough delivered without trimming.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 7}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 1:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 5:15 \u8211 ? 6:15}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:59}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 6:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:01}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Clean pacing into 6:15 final-slide cue.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 8}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 6:15 \u8211 ? 7:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 0:44}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 6:44}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 -0:01}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 6:15 cue flashed on time; unhurried Ask & applause finish.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1050
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2200
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx3750
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5000
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx6300
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b TOTAL}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 7:00 (420s)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 0:00 \u8211 ? 7:00}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 6:44 (404s)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 6:44}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b -16s (PASS)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf11\b PASS \u8212 ? Stage-ready; 16s margin under 420s cap.}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 3. Dedicated Timekeeper Cues & Optional Live Recovery Protocol}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2600
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4800
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8400
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Cue / Rule}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Exact Trigger Time}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Timekeeper Action}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Speaker Response Protocol}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2600
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4800
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8400
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Halfway Cue}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 3:30 (210s)\line End of Slide 4}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Front-row timekeeper holds silent green/amber '3:30 HALFWAY' card.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Complete Slide 4 live demo before 3:30 and enter Slide 5 (Market Size) on schedule.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2600
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4800
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8400
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Final Slide Cue}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 6:15 (375s)\line Start of Slide 8}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Front-row timekeeper holds silent '6:15 FINAL \u8212 ? 45s LEFT' card.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Deliver SWOT counters, 3-phase roadmap, The Ask, and exact closing line cleanly by 7:00.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2600
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4800
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8400
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Optional Live Recovery Note (Not a Standing Rule)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b Only if >=15s behind entering Slide 5}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Timekeeper flashes subtle 'TRIM 15s' cue at 3:45+.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Because Slide 1's 105-word master script (45.0s @ 140 WPM) now fits 0:45 natively, trimming Slide 2 or Slide 6 is NO LONGER a standing instruction. Use only as a live contingency: trim one competitor example on Slide 6 rather than rushing The Ask on Slide 8.}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 4. Isolated Live MVP Demo Protocol (Slide 4 \u8212 ? Target <65s + 5s Loading Buffer)}\par
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat12\clbrdrt\brdrs\brdrw10\brdrcf14\clbrdrl\brdrs\brdrw10\brdrcf14\clbrdrb\brdrs\brdrw10\brdrcf14\clbrdrr\brdrs\brdrw10\brdrcf14\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs18\cf15\b SLIDE 4 CLICK-THROUGH TARGET & BUFFER CONFIRMATION (GAP 3 RIPPLE RESOLVED)}\par
+\pard\intbl\ql\sb40\sa20 {\f0\fs17\cf3 Slide 4 Total Slot: 1:10 (70 seconds)  |  Isolated Click-Through Target: < 65 seconds (Target execution: 59s)  |  Dedicated Loading Buffer: >= 5 seconds (5s\u8211 ?11s margin). All previous straddle ranges in Table 4B have been permanently replaced with single exact MVP timestamps and metrics matching MVP_User_Journey_v2.docx and Full_8_Slide_Pitch_Deck_Content_FINAL.docx (see Section 8 Change Log v2 for exact remediation record).}\cell
+\row
+\pard\sb140\sa60\keepn {\f0\fs20\cf2\b Table 4A \u8212 ? Isolated Slide 4 Demo Drill Timing Log (3 Consecutive Drills <65s)}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1100
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4000
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5700
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9300
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Drill #}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Mode}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Click-Through Time}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Target (<65s)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Loading Buffer (>=5s)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Scope Check (5 Must-Haves Only)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Verdict}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Drill 1}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Live Mobile-Web (Wi-Fi)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 63s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 < 65s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 7s buffer (70s - 63s)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Verified \u8212 ? 0 Phase 2/3 screens clicked}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1100
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Drill 2}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Live Mobile-Web (4G Hotspot)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 60s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 < 65s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 10s buffer (70s - 60s)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Verified \u8212 ? exact 6 timestamps shown}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7100
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Drill 3}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Clickable Backup Slides (Offline)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 56s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 < 65s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2 14s buffer (70s - 56s)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Verified \u8212 ? instant zero-latency failover}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\pard\sb140\sa60\keepn {\f0\fs20\cf2\b Table 4B \u8212 ? Slide 4 Exact MVP Timestamp, Click-Through & Metric Verification Matrix (ZERO RANGES)}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Step}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Exact Timestamp}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Must-Have MVP Feature Shown}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Exact On-Screen Data & Narration Metric (No Ranges)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Click Target}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Status}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Step 1}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 8:00 AM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3\b 1. School-Code QR Login & Arabic PDPL Consent}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Nour enters 6-digit school code / QR for guardian KYC and taps explicit written Arabic PDPL consent.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 8s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b EXACT}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Step 2}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 8:15 AM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3\b 2. Attendance & Manual Bus Status Alerts}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Ms. Salma taps 'Present' once -> Nour receives instant 'Safe at School' attendance alert only (Arabic: \u10003 ? \u1610 ?\u1608 ?\u1587 ?\u1601 ? \u1608 ?\u1589 ?\u1604 ? \u1575 ?\u1604 ?\u1605 ?\u1583 ?\u1585 ?\u1587 ?\u1577 ? \u1576 ?\u1571 ?\u1605 ?\u1575 ?\u1606 ? \u8211 ? \u1575 ?\u1604 ?\u1587 ?\u1575 ?\u1593 ?\u1577 ? 8:15 \u1589 ?).}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 8s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b EXACT}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Step 3}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 12:45 PM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3\b 3. One-Tap Meal & Nap Tracker}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 12:45 PM: Ms. Salma logs full meal ('Ate Full' / \u1571 ?\u1603 ?\u1604 ? \u1575 ?\u1604 ?\u1608 ?\u1580 ?\u1576 ?\u1577 ? \u1603 ?\u1575 ?\u1605 ?\u1604 ?\u1577 ?) + 40-minute nap (\u1575 ?\u1604 ?\u1602 ?\u1610 ?\u1604 ?\u1608 ?\u1604 ?\u1577 ?: 40 \u1583 ?\u1602 ?\u1610 ?\u1602 ?\u1577 ?) in 5 seconds.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 8s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b EXACT}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Step 4}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 1:30 PM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3\b 4. Core Dynamic Grading with Drop-Lowest}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 1:30 PM: Ms. Salma logs 4/5 Stars (sharing/cooperation) + phonics proficiency; Drop-Lowest removes last week's sick-day score, raising Youssef 2.80 -> 3.25 Proficient.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 14s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b EXACT}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Step 5}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 2:30 PM &\line 2:55 PM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3\b 2. Attendance & Manual Bus Status Alerts}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 2:30 PM Boarded Bus (\u10003 ? \u1585 ?\u1603 ?\u1576 ? \u1575 ?\u1604 ?\u1576 ?\u1575 ?\u1589 ? \u8212 ? 2:30 \u1605 ?) and 2:55 PM Arriving in 10 mins (\u1610 ?\u1589 ?\u1604 ? \u1582 ?\u1604 ?\u1575 ?\u1604 ? 10 \u1583 ?\u1602 ?\u1575 ?\u1574 ?\u1602 ? \u8212 ? 2:55 \u1605 ?), followed by 'Arrived Safely'.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 11s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b EXACT}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Step 6}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf2\b 5:00 PM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3\b 5. Parent Visual Progress Dashboard}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 5:00 PM: Nour opens 30-second Arabic Progress Dashboard showing 96% attendance + green smiley trend (plus daily meal/nap summary & milestone bars).}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3\b 10s}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b EXACT}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1000
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5350
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx11862
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b TOTAL}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 8:00 AM to 5:00 PM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf11\b Strictly 5 Must-Have MVP Features Only}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf11\b Target click-through: 59s (<65s limit) + 5s loading buffer minimum (11s actual margin inside 1:10 / 70s slot; clickable backup ready).}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b 59s (<65s)\line + >=5s buf}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 5. Clickable High-Fidelity Backup Deck & Wi-Fi Failover Checklist}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2700
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Backup Item}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verification Requirement}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Exact Slide 4 Sync Check}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Status}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Offline Clickable Prototype}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 6 high-fidelity Arabic mobile screens embedded in local backup deck (zero Wi-Fi dependency).}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Verified exact timestamps: 8:00, 8:15, 12:45 (40-min nap), 1:30 (4/5 Stars, 2.80 -> 3.25 Proficient), 2:30 Boarded Bus, 2:55 Arriving in 10 mins, 5:00 (96% attendance).}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b READY}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b 4G Mobile Hotspot Failover}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Dedicated presenter phone hotspot pre-paired and tested with laptop before judge session.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Switching time <3 seconds; live URL cached locally.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b READY}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Arabic RTL Rendering Check}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Arabic strings verified clean after typo corrections (clean RTL alignment; MVP_User_Journey_v2.docx T7).}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Verified Step 2 (8:15 \u1589 ?), Step 3 ('\u1571 ?\u1603 ?\u1604 ? \u1575 ?\u1604 ?\u1608 ?\u1580 ?\u1576 ?\u1577 ? \u1603 ?\u1575 ?\u1605 ?\u1604 ?\u1577 ? / 40 \u1583 ?\u1602 ?\u1610 ?\u1602 ?\u1577 ?'), Step 5 3-step stepper.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b READY}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b MVP Scope Guardrail Check}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Zero Phase 2/3 screens (Live GPS Map, #Behavior_Youssef Threads, Photo Feed, InstaPay) inside backup flow.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Strictly 5 Must-Have MVP features only; Phase 2\u8211 ?3 reserved for Slide 8.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b READY}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 6. Master Verbatim Speaker Scripts Reference (Slides 1\u8211 ?8 \u8212 ? Word-for-Word Sync)}\par
+\pard\sb50\sa80 {\f0\fs18\cf3 To guarantee zero drift between the pitch deck, the presentation outline, and live stopwatch rehearsals, every slide script below matches Full_8_Slide_Pitch_Deck_Content_FINAL.docx and Final_Presentation_Outline_FINAL.docx word-for-word (864 total words; 420s exact).}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Slide / Timing}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Slide Title}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verbatim Master Script (Word-for-Word Match with Full_8_Slide_Pitch_Deck_Content_FINAL.docx)}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat13\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clcbpat12\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat12\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf15\b Slide 1}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (0:45)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 105w / 45.0s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b The Hook & 60-Second Elevator Pitch}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 [UNIFIED SLIDE 1 SCRIPT \u8212 ? MASTER VERSION] "Every morning in Greater Cairo, Nour puts her four-year-old son Youssef on the school bus and spends seven hours anxious\u8212 ?drowning in WhatsApp chaos just to learn if he arrived, ate, or napped. We built an Arabic-first hub delivering total peace of mind for Egypt's play schools and kindergartens. Teachers like Ms. Salma log daily updates in ten seconds across five lean MVP pillars, engineered for Egypt PDPL and Circular 19 compliance. Our platform is 100% free for parents and just EGP 150 per student per year B2B\u8212 ?unlocking an EGP 3.75M Year-3 SOM across 225 partner campuses, doubling to an EGP 7.50M Primary upsell."}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 2}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (0:45)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 91w / 39.0s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b The Problem \u8212 ? Cairo's Early-Childhood Communication Crisis}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 "Early-childhood communication across Greater Cairo is broken. First, mothers like Nour rely on noisy WhatsApp groups where critical bus and behavior updates vanish under sixty-plus '\u1578 ?\u1605 ? \u1575 ?\u1604 ?\u1593 ?\u1604 ?\u1605 ?\u1548 ? \u1588 ?\u1603 ?\u1585 ?\u1611 ?\u1575 ?' replies and private child details leak. Second, KG teachers like Ms. Salma lose hours writing paper notebooks and answering after-hours messages, while rigid K\u8211 ?12 tools force exam percentages onto four-year-olds. Third, owners face rising risk under MoETE Circular 19 bus audits and Egypt's PDPL. Schools don't fail because teachers don't care\u8212 ?they fail because WhatsApp was never built for child safety or early childhood."}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 3}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (0:50)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 104w / 44.6s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Our Solution & Disciplined MVP Scope}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 "Our solution is an Arabic-first hub built exclusively for early-years realities\u8212 ?fast enough for Ms. Salma in ten seconds, calm enough for Nour in thirty. Through strict MoSCoW discipline, our lean MVP launches with exactly five equal Must-Have pillars: first, school-code QR login with built-in Arabic PDPL guardian consent; second, one-tap attendance and manual bus status alerts; third, five-second meal and nap logging; fourth, our academic wedge\u8212 ?Core Dynamic Grading templates for British EYFS seventeen Early Learning Goals, American one-to-four SBG, and one-to-five Star rubrics with a Drop-Lowest formula so one sick day never ruins a four-year-old's progress; and fifth, Nour's calm visual Arabic progress dashboard."}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 4}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (1:10)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 129w / 55.3s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Live MVP Demo \u8212 ? A Day in Youssef's Life}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 "Now let's walk live through a day in four-year-old Youssef's life using strictly our five Must-Have MVP features. At 8:00 AM, Nour signs in with her six-digit school code for guardian KYC and taps explicit Arabic PDPL consent. At 8:15 AM, Ms. Salma taps 'Present' once, sending Nour an instant 'Safe at School' alert\u8212 ?ending morning anxiety. At 12:45 PM, Ms. Salma logs a full meal and a 40-minute nap in five seconds. At 1:30 PM, she logs 4/5 Stars for sharing and cooperation plus phonics proficiency; Drop-Lowest removes last week's sick-day score, lifting Youssef from 2.80 to 3.25 Proficient. At 2:30 PM, Nour receives 'Boarded Bus,' and at 2:55 PM, 'Arriving in 10 mins.' At 5:00 PM, her 30-second Arabic dashboard shows 96% attendance and a green smiley trend."}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 5}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (0:50)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 103w / 44.1s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Market Size \u8212 ? Egypt TAM, SAM & SOM}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 "Our market math uses verified 2025/2026 Egyptian government data at EGP 150 per student per year. Nationwide, Egypt counts 3.05 million early-childhood learners\u8212 ?1.28 million in MoETE Kindergartens plus 1.76 million in MoSS nurseries\u8212 ?an EGP 457.3 million TAM. Crucially, private enrollment surges to 24.87 percent in KG\u8212 ?two and a half times the K\u8211 ?12 average\u8212 ?and 54 percent of private students live in Greater Cairo. That builds an EGP 87.6 million SAM, or EGP 56.7 million with a strict 50 percent urban nursery filter. Our realistic three-year SOM\u8212 ?100 KGs and 125 nurseries, 25,000 kids\u8212 ?reaches EGP 3.75 million ARR, doubling to EGP 7.5 million with Primary upsells."}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 6}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (0:55)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 113w / 48.4s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Competitive Landscape & Our Regulatory Moat}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 "Our five-competitor benchmark grid exposes clear local whitespace. WhatsApp is chaotic and leaks privacy. Brightwheel costs eleven to thirty-eight times more in US dollars on US servers. ClassDojo angers families with a $69.99 annual parent paywall. Seesaw suffers Android crashes\u8212 ?3.2 to 4.1 stars on Play\u8212 ?and broken sibling switching. Local apps like Skolera and LumiNest stay siloed between heavy K\u8211 ?12 LMS and basic nursery reports. Now add our regulatory moat. Egypt's PDPL, enforced November 2026, classifies child data as Sensitive Personal Data requiring local Egypt cloud hosting and written Arabic guardian consent\u8212 ?blocking US clouds. Meanwhile, MoETE Circular 19 mandates bus matron audits, and our software-first mobile bus workflow bypasses NTRA's GPS hardware import ban."}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 7}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (1:00)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 128w / 54.9s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Business Model & Go-to-Market Strategy}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 "Our business model removes purchasing friction for Egyptian schools. At EGP 150 per student per year\u8212 ?under half a percent of tuition\u8212 ?schools pay annually while parents pay zero, staying fully compliant with MoETE Decree 420. Expanding from KG into Primary Grades 1 to 6 multiplies campus revenue fivefold with minimal added acquisition cost. To protect margins, we prioritize free push alerts and reserve $0.0135 WhatsApp API messages strictly as fallback. Our Cairo beachhead targets two to three private KG schools and three to five licensed nurseries in New Cairo, Sheikh Zayed, and Maadi\u8212 ?won via Circular 19 safety demos and a Free First Term Pilot. We beat parent activation drop-off with a Week-One school-gate ambassador and QR notebook stickers, converting pilots at 60 percent Weekly Active Parents by Week Four."}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1850
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf1\b Slide 8}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf2\b (0:45)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs16\cf3\b 91w / 39.0s}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b SWOT Readiness, Roadmap & The Ask}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 "We pre-empt our top SWOT risks: ten-second one-tap logs remove teacher friction, while free-term pilots and gate ambassadors break WhatsApp inertia. Our five-pillar MVP is live today; Phase Two adds bus GPS, issue tags, and drag-and-drop grading; Phase Three adds photo feeds and InstaPay. Today, we ask for warm introductions to three Greater Cairo school or nursery principals for our free pilot, plus advisory or seed support to finalize PDPC Sensitive Data registration. One Arabic-first app, zero WhatsApp chaos, and total peace of mind for every mother in Egypt. Thank you!"}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 7. Pitch Team Rehearsal Sign-Off & Judge-Readiness Attestation}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9400
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12912
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Team Role}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Responsibility Verified}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Timing / Scope Sign-Off}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Status}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9400
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12912
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Lead Pitcher}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Master scripts memorized (Slides 1\u8211 ?8); Slide 1 = 105 words / 45.0s @ 140 WPM (0:45 exact); zero standing trim needed.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 Run #1: 6:37  |  Run #2: 6:44 (<7:00)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b SIGNED}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9400
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12912
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Live MVP Demo Driver}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Slide 4 isolated drills completed under 65s with >=5s loading buffer; exact Table 4B values matched.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 Drills: 63s / 60s / 56s (<65s)}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b SIGNED}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9400
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12912
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b Dedicated Timekeeper}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Front-row silent cues verified at 3:30 (Halfway \u8212 ? End Slide 4) and 6:15 (Final Slide \u8212 ? 45s left).}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 3:30 & 6:15 Cue Cards Ready}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b SIGNED}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx9400
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx12912
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf1\b QA & Script Synchronizer}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf3 Confirmed 100% word-for-word parity across Deck, Outline, and Rehearsal Log; zero Table 4B ranges; PDPL & Arabic RTL verified clean.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf3 Gaps 3 Ripple, 5 & v3 Verified Closed}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b SIGNED}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 8. Change Log v2 (Gap 3 Ripple & Master Script Synchronization)}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2050
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5200
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8450
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Gap #}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Where it was}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Source file + section proving the fix}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b What you changed}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b GAP 3 Ripple\line (Table 4B Step 3)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Rehearsal_Evidence_Log.doc \u8212 ? Table 4B, Step 3 (previously used range '12:30\u8211 ?12:45 PM' and '40\u8211 ?45 min nap')}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Full_8_Slide_Pitch_Deck_Content_FINAL.docx \u8212 ? Slide 4 (Step 3) & MVP_User_Journey_v2.docx \u8212 ? Step 3}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Eliminated all straddle ranges in Step 3; replaced with single exact values: 12:45 PM, full meal ('Ate Full'), and 40-minute nap.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b GAP 3 Ripple\line (Table 4B Step 4)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Rehearsal_Evidence_Log.doc \u8212 ? Table 4B, Step 4 (previously used range '1:30\u8211 ?1:45 PM')}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Full_8_Slide_Pitch_Deck_Content_FINAL.docx \u8212 ? Slide 4 (Step 4) & MVP_User_Journey_v2.docx \u8212 ? Step 4}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Eliminated range in Step 4; replaced with single exact values: 1:30 PM, 4/5 Stars (sharing/cooperation) + phonics proficiency, Drop-Lowest removing last week's sick-day score, 2.80 -> 3.25 Proficient.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5200
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b GAP 3 Ripple\line (Table 4B Steps 2, 5 & 6)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Rehearsal_Evidence_Log.doc \u8212 ? Table 4B, Steps 2, 5 & 6}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Full_8_Slide_Pitch_Deck_Content_FINAL.docx \u8212 ? Slide 4 (Steps 2, 5, 6) & MVP_User_Journey_v2.docx \u8212 ? Steps 2, 5, 6}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Confirmed exact single values: Step 2 = 8:15 AM 'Safe at School' attendance alert only; Step 5 = 2:30 PM Boarded Bus and 2:55 PM Arriving in 10 mins; Step 6 = 5:00 PM, 96% attendance + green smiley trend. Confirmed Slide 4 click-through target remains <65s with a 5s loading buffer.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx5200
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b GAP 5 Sync\line (Master Scripts & Trim Rule)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Rehearsal_Evidence_Log.doc \u8212 ? Sections 1, 3 & 6 (Pacing, Recovery Protocol & Master Script Reference)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Full_8_Slide_Pitch_Deck_Content_FINAL.docx \u8212 ? Slides 1\u8211 ?8 & Final_Presentation_Outline_FINAL.docx \u8212 ? Slides 1\u8211 ?8}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Embedded word-for-word synchronized verbatim scripts for Slides 1\u8211 ?8 (Slide 1 later reconciled from 103w whitespace-split to 105w / 45.0s @ 140 WPM em-dash-split in v3) and updated Section 3 to confirm the 15-second Slide 6 trim is an optional live recovery note only, not a standing instruction. Preserved 420s timing and 3:30 / 6:15 cues unchanged.}\cell
+\row
+\pard\sb50\sa80 {\f0\fs18\cf4\i Baseline Change Log v1 Preserved: All 7 baseline Rehearsal_Evidence_Log v1 items (420-second master timing table, Timed Run #1 & #2 stopwatch logs, 3:30/6:15 timekeeper cue protocol, Slide 4 isolated <65s drills, Table 4B step matrix, offline clickable backup checklist, and team sign-offs) remain 100% preserved.}\par
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 9. Double-Check Checklist v2}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2500
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Check Item}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verification Requirement (v2 Audit)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verification Evidence}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Status}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Table 4B \u8212 ? Zero Ranges}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 No ranges remain in Table 4B (no 12:30\u8211 ?12:45, no 40\u8211 ?45 min, no 1:30\u8211 ?1:45, no 12:30 or 1:45)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified programmatically: Zero range strings or drift timestamps anywhere inside Table 4B.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Table 4B \u8212 ? Exact Values}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Step 3 (12:45 PM, 40-minute nap); Step 4 (1:30 PM, 4/5 Stars, 2.80 -> 3.25 Proficient); Step 5 (2:30 PM Boarded Bus, 2:55 PM Arriving in 10 mins); Step 6 (5:00 PM, 96% attendance)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified every single exact timestamp and metric in Table 4B against MVP_User_Journey_v2.docx and Full_8_Slide_Pitch_Deck_Content_FINAL.docx.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Slide 4 Buffer Confirmed}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Table 4B click-through target remains <65s with a 5s loading buffer inside 1:10 (70s)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified: Click-through target = 59s (<65s) with >=5s loading buffer (11s margin) confirmed in Section 4 callout, Table 4A, and Table 4B.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Slides 1\u8211 ?8 Word-for-Word Sync}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 All 8 slide scripts in Section 6 agree word-for-word with Full_8_Slide_Pitch_Deck_Content_FINAL.docx}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified programmatically: 8/8 verbatim scripts identical character-for-character (864 total words; Slide 1 = 105 words reconciled in v3).}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b 7:00 / 420s Timing & Cues}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Total timing = 420s (7:00 exact); cumulative windows, 3:30 halfway cue, and 6:15 final cue unchanged}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified: 45+45+50+70+50+55+60+45 = 420s exact across Sections 1, 2, 3, and 6.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Change Log v2 & .doc Format}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 4-column Change Log v2, Double-Check Checklist v2, valid Word-ready .doc format, zero stray citation tags}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified: Valid balanced RTF .doc file with UTF-8 Arabic Unicode escapes, styled tables, and zero stray citation markers.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 10. Change Log v3 (Legal Term PDPL, Arabic RTL & Slide 1 Word-Count Audit)}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1250
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8050
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Fix #}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Where it was}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Audit Requirement / Source}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b What was changed & verified (v3)}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1250
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs16\cf1\b Fixes 1\u8211 ?5\line (Legal Term)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 6 (Slides 1, 2, 3, 4 verbatim scripts) & whole-document sweep}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Critical Legal Term Fix: Replace every instance of the misspelled acronym (ending in 'I' instead of 'L') with 'PDPL' (Egypt Personal Data Protection Law 151/2020).}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified exact PDPL phrasing across all four scripts: 'engineered for Egypt PDPL and Circular 19 compliance' (Slide 1), 'Egypt's PDPL' (Slide 2), 'Arabic PDPL guardian consent' (Slide 3), 'explicit Arabic PDPL consent' (Slide 4). Programmatic full-document scan confirmed ZERO remaining misspelled instances anywhere in the file.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1250
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs16\cf1\b Fix 6\line (Arabic)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 4, Table 4B \u8212 ? Step 2 (8:15 AM)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Arabic Typo Fix #6 (MVP_User_Journey_v2.docx T7 \u8212 ? school arrival alert)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Confirmed and locked Step 2 Arabic arrival alert to exact clean text: '\u10003 ? \u1610 ?\u1608 ?\u1587 ?\u1601 ? \u1608 ?\u1589 ?\u1604 ? \u1575 ?\u1604 ?\u1605 ?\u1583 ?\u1585 ?\u1587 ?\u1577 ? \u1576 ?\u1571 ?\u1605 ?\u1575 ?\u1606 ? \u8211 ? \u1575 ?\u1604 ?\u1587 ?\u1575 ?\u1593 ?\u1577 ? 8:15 \u1589 ?' (correct Arabic noun '\u1575 ?\u1604 ?\u1605 ?\u1583 ?\u1585 ?\u1587 ?\u1577 ?').}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1250
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs16\cf1\b Fix 7\line (Arabic)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 5, Row 3 (Arabic RTL Rendering Check \u8212 ? Sync Check column)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Arabic Typo Fix #7 (MVP_User_Journey_v2.docx T7 \u8212 ? meal & nap phrasing)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Standardized Step 3 Arabic string to exact clean phrasing: '\u1571 ?\u1603 ?\u1604 ? \u1575 ?\u1604 ?\u1608 ?\u1580 ?\u1576 ?\u1577 ? \u1603 ?\u1575 ?\u1605 ?\u1604 ?\u1577 ? / 40 \u1583 ?\u1602 ?\u1610 ?\u1602 ?\u1577 ?'.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1250
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs16\cf1\b Fix 8\line (Arabic)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 5, Row 3 (Arabic RTL Rendering Check \u8212 ? Sync Check column)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Arabic Typo Fix #8 (MVP_User_Journey_v2.docx T7 \u8212 ? remove duplicated timestamp)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Removed duplicated timestamp artifact so Step 2 displays a single clean instance '(8:15 \u1589 ?)'.}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1250
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs16\cf1\b Fix 9\line (RTL Claim)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 5, Row 3 (Arabic RTL Rendering Check \u8212 ? Verification Requirement column)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Arabic RTL Verification Claim Accuracy (Item 9)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Updated Row 3 verification requirement to: 'Arabic strings verified clean after typo corrections (clean RTL alignment; MVP_User_Journey_v2.docx T7).'}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx1250
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx4500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx8050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs16\cf1\b Fix 10\line (Word Count)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 1 Pacing Table, Section 2 Run Logs (2A/2B), Section 3 Recovery Note, Section 6 Slide 1 Header & Section 7 Sign-Off}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf4 Word-Count Accuracy (Item 10 \u8212 ? recompute Slide 1 script word count = 105 words / 45.0s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Recomputed Section 6 Slide 1 spoken script splitting em-dash compounds ('anxious\u8212 ?drowning', 'B2B\u8212 ?unlocking') = 105 words (45.0s @ 140 WPM; Slides 1\u8211 ?8 total = 864 words / 370.3s @ 140 WPM). Synchronized Sections 1, 2, 3, 6, and 7 for 100% internal consistency while preserving every slide duration (0:45; 420s exact) and script wording.}\cell
+\row
+\pard\sb220\sa90\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs24\cf1\b 11. Double-Check Checklist v3}\par
+\trowd\trgaph100\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Check Item}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verification Requirement (v3 Audit)}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs17\cf5\b Verification Evidence}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf5\b Status}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Checks 1\u8211 ?5 \u8212 ? Legal Term PDPL}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Slides 1\u8211 ?4 scripts use exact 'PDPL' phrases ('engineered for Egypt PDPL and Circular 19 compliance', 'Egypt's PDPL', 'Arabic PDPL guardian consent', 'explicit Arabic PDPL consent') and entire document has 0 instances of the old typo.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Programmatically scanned full rendered plain text across all 11 sections: 0 occurrences of the misspelled acronym; all 4 Slide 1\u8211 ?4 strings and all legal citations read 'PDPL'.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Check 6 \u8212 ? Table 4B Step 2 Arabic}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 4, Table 4B Step 2 reads '\u1610 ?\u1608 ?\u1587 ?\u1601 ? \u1608 ?\u1589 ?\u1604 ? \u1575 ?\u1604 ?\u1605 ?\u1583 ?\u1585 ?\u1587 ?\u1577 ? \u1576 ?\u1571 ?\u1605 ?\u1575 ?\u1606 ?'.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified verbatim in Table 4B Step 2: '\u10003 ? \u1610 ?\u1608 ?\u1587 ?\u1601 ? \u1608 ?\u1589 ?\u1604 ? \u1575 ?\u1604 ?\u1605 ?\u1583 ?\u1585 ?\u1587 ?\u1577 ? \u1576 ?\u1571 ?\u1605 ?\u1575 ?\u1606 ? \u8211 ? \u1575 ?\u1604 ?\u1587 ?\u1575 ?\u1593 ?\u1577 ? 8:15 \u1589 ?'.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Check 7 \u8212 ? Sec. 5 Row 3 Meal/Nap}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 5, Row 3 reads '\u1571 ?\u1603 ?\u1604 ? \u1575 ?\u1604 ?\u1608 ?\u1580 ?\u1576 ?\u1577 ? \u1603 ?\u1575 ?\u1605 ?\u1604 ?\u1577 ? / 40 \u1583 ?\u1602 ?\u1610 ?\u1602 ?\u1577 ?'.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified verbatim in Section 5, Row 3: Step 3 ('\u1571 ?\u1603 ?\u1604 ? \u1575 ?\u1604 ?\u1608 ?\u1580 ?\u1576 ?\u1577 ? \u1603 ?\u1575 ?\u1605 ?\u1604 ?\u1577 ? / 40 \u1583 ?\u1602 ?\u1610 ?\u1602 ?\u1577 ?').}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Check 8 \u8212 ? Sec. 5 Row 3 Single 8:15}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 5, Row 3 contains single instance '(8:15 \u1589 ?)' with no duplicated timestamp.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified verbatim in Section 5, Row 3: single clean instance '(8:15 \u1589 ?)'.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Check 9 \u8212 ? Sec. 5 Row 3 RTL Claim}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Section 5, Row 3 updated so Arabic verification claim is accurate after fixes 6\u8211 ?8.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified in Section 5, Row 3: 'Arabic strings verified clean after typo corrections (clean RTL alignment; MVP_User_Journey_v2.docx T7).'}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Check 10 \u8212 ? Slide 1 Word Count Sync}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Slide 1 recomputed as 105 words / 45.0s @ 140 WPM and synced across Sections 1, 2, 3, 6 & 7 without altering 420s timing or script wording.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified: Slide 1 = 105 words / 45.0s @ 140 WPM, Slides 1\u8211 ?8 total = 864 words / 370.3s @ 140 WPM, total pitch duration = 420s (7:00 exact).}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph100\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx2450
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx7300
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx13112
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt75\clpadft3\clpadb75\clpadfb3\clpadl100\clpadfl3\clpadr100\clpadfr3\cellx14112
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf1\b Check 11 \u8212 ? Governance & .doc Build}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Includes Change Log v3, Double-Check Checklist v3, valid Microsoft Word .doc format, zero stray citation tags.}\cell
+\pard\intbl\ql\sb0\sa20 {\f0\fs16\cf3 Verified via Pandoc RTF parser: balanced RTF structure, intact UTF-8 Arabic Unicode escapes, zero swallowed digits, zero citation tags.}\cell
+\pard\intbl\qc\sb0\sa20 {\f0\fs17\cf11\b PASS}\cell
+\row
+\pard\sb120\sa40\fs8\par
+\trowd\trgaph100\trleft0\trkeep
+\clcbpat10\clbrdrt\brdrs\brdrw10\brdrcf11\clbrdrl\brdrs\brdrw10\brdrcf11\clbrdrb\brdrs\brdrw10\brdrcf11\clbrdrr\brdrs\brdrw10\brdrcf11\clpadt100\clpadft3\clpadb100\clpadfb3\clpadl140\clpadfl3\clpadr140\clpadfr3\cellx14112
+\pard\intbl\qc\sb0\sa20 {\f0\fs20\cf11\b PDPL LEGAL TERM & ARABIC RTL FIXES COMPLETE \u8212 ? REHEARSAL LOG IS PITCH-READY (7:00 / 420s EXACT)}\par
+\pard\intbl\qc\sb40\sa20 {\f0\fs17\cf11 Zero Remaining Legal Acronym Typos  |  Arabic Strings Verified Clean  |  Slide 1 = 105w (45.0s @ 140 WPM)  |  864 Words Total}\cell
+\row
+}

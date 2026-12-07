@@ -1,0 +1,624 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\uc1
+{\fonttbl{\f0\fswiss\fcharset0 Calibri;}{\f1\fswiss\fcharset178 Calibri;}}
+{\colortbl ;
+\red27\green54\blue93;
+\red13\green115\blue119;
+\red30\green41\blue59;
+\red71\green85\blue105;
+\red255\green255\blue255;
+\red203\green231\blue232;
+\red240\green244\blue248;
+\red248\green250\blue252;
+\red203\green213\blue225;
+\red220\green252\blue231;
+\red22\green101\blue52;
+\red255\green251\blue235;
+\red254\green243\blue199;
+\red217\green119\blue6;
+\red146\green64\blue14;
+}
+\paperw12240\paperh15840\margl936\margr936\margt864\margb864
+{\header\pard\qr {\f0\fs17\cf4 Full_8_Slide_Pitch_Deck_Content_FINAL-v2.doc  |  Audited 8-Slide Pitch Deck & Final Review Record (862 Words / 7:00 Exact)}\par}
+{\footer\pard\qc {\f0\fs17\cf4 Egypt Play School & KG Arabic-First B2B SaaS  |  Gaps 1, 3a, 3b, 4 & 5 Closed  |  Page }{\field{\*\fldinst{PAGE}}}{\f0\fs17\cf4  of }{\field{\*\fldinst{NUMPAGES}}}\par}
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw12\brdrcf1\clbrdrl\brdrs\brdrw12\brdrcf1\clbrdrb\brdrs\brdrw12\brdrcf1\clbrdrr\brdrs\brdrw12\brdrcf1\clpadt160\clpadft3\clpadb160\clpadfb3\clpadl180\clpadfl3\clpadr180\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs30\cf5\b FULL 8-SLIDE PITCH DECK CONTENT \u8212 ? FINAL AUDITED EDITION}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs20\cf6 Egypt Play School & Kindergarten (KG) SaaS Platform  |  Arabic-First Early-Years Hub}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf5 Format: 8-Slide Pitch Deck + Live Mobile-Web MVP Walkthrough  |  Exact Duration: 7:00 (420s)  |  Audit Status: GAPS 1, 3a, 3b, 4 & SLIDE 1 SCRIPT CLOSED}\cell
+\row
+\pard\sb40\sa40\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1800
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5184
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6984
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Target Market}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Greater Cairo Private Play Schools & KGs}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Core Personas}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Nour (Om Youssef), Youssef (4), Ms. Salma}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1800
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5184
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6984
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Business Model}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 EGP 150/student/yr B2B (EGP 0 Parents)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Audit Anchor}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Main_Business_Plan, Final_Presentation_Outline, MVP_User_Journey}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1800
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5184
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6984
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Total Duration}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 7 Minutes Exact (7:00 / 420 Seconds)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Total Spoken Words}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 862 Words (369.4s @ 140 WPM \u8212 ? PASS)}\cell
+\row
+\pard\sb240\sa100\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs25\cf1\b 1. Master 7-Minute Pacing & Speaking-Pace Verification (420 Seconds Exact)}\par
+\trowd\trgaph108\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf5\b Slide}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Slide Title}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf5\b Duration}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf5\b Cumulative}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf5\b Words}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf5\b Est. Time (@ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Audit Status}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 1}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 The Hook & 60-Second Elevator Pitch}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:00 \u8211 ? 0:45}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 103}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 44.1s (41.2s\u8211 ?47.5s)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Synced (103w Master)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 2}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 The Problem \u8212 ? Cairo's Early-Childhood Communication Crisis}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:45 \u8211 ? 1:30}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 91}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 39.0s (36.4s\u8211 ?42.0s)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Gap 3a Closed (91w)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 3}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Our Solution & Disciplined MVP Scope}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 1:30 \u8211 ? 2:20}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 104}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 44.6s (41.6s\u8211 ?48.0s)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Gap 4 Closed (104w)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 4}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Live MVP Demo \u8212 ? A Day in Youssef's Life}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 1:10}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 2:20 \u8211 ? 3:30}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 129}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 55.3s (<65s buffer)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Gap 3b Closed (129w)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 5}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Market Size \u8212 ? Egypt TAM, SAM & SOM}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:50}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 3:30 \u8211 ? 4:20}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 103}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 44.1s (41.2s\u8211 ?47.5s)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Gap 1 Closed (103w)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 6}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Competitive Landscape & Our Regulatory Moat}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:55}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 4:20 \u8211 ? 5:15}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 113}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 48.4s (45.2s\u8211 ?52.2s)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Verified Match (113w)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 7}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Business Model & Go-to-Market Strategy}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 1:00}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 5:15 \u8211 ? 6:15}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 128}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 54.9s (51.2s\u8211 ?59.1s)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Verified Match (128w)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf1\b Slide 8}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 SWOT Readiness, Roadmap & The Ask}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 0:45}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 6:15 \u8211 ? 7:00}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3\b 91}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf3 39.0s (36.4s\u8211 ?42.0s)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf3 Verified Match (91w)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx880
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx4260
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5040
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx6260
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx7000
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx8700
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b TOTAL}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf11\b 8 Slides \u8212 ? Complete Startup Pitch}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b 7:00}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b 420 Seconds}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b 862}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b 369.4s @ 140 WPM (PASS)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf11\b 100% REHEARSAL SYNC}\cell
+\row
+\pard\sb100\sa40\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat13\clbrdrt\brdrs\brdrw10\brdrcf14\clbrdrl\brdrs\brdrw10\brdrcf14\clbrdrb\brdrs\brdrw10\brdrcf14\clbrdrr\brdrs\brdrw10\brdrcf14\clpadt90\clpadft3\clpadb90\clpadfb3\clpadl140\clpadfl3\clpadr140\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf15\b UNIFIED SLIDE 1 SCRIPT \u8212 ? MASTER VERSION  (103 words | 44.1s @ 140 WPM | Fits 0:45 Slot \u8212 ? Synchronized Across Pitch Deck & Presentation Outline)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat12\clbrdrt\brdrs\brdrw10\brdrcf14\clbrdrl\brdrs\brdrw10\brdrcf14\clbrdrb\brdrs\brdrw10\brdrcf14\clbrdrr\brdrs\brdrw10\brdrcf14\clpadt100\clpadft3\clpadb100\clpadfb3\clpadl140\clpadfl3\clpadr140\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "Every morning in Greater Cairo, Nour puts her four-year-old son Youssef on the school bus and spends seven hours anxious\u8212 ?drowning in WhatsApp chaos just to learn if he arrived, ate, or napped. We built an Arabic-first hub delivering total peace of mind for Egypt's play schools and kindergartens. Teachers like Ms. Salma log daily updates in ten seconds across five lean MVP pillars, engineered for Egypt PDPL and Circular 19 compliance. Our platform is 100% free for parents and just EGP 150 per student per year B2B\u8212 ?unlocking an EGP 3.75M Year-3 SOM across 225 partner campuses, doubling to an EGP 7.50M Primary upsell."}\cell
+\row
+\pard\sb240\sa100\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs25\cf1\b 2. Full Slide-by-Slide Pitch Deck Content (Slides 1\u8211 ?8)}\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 1 \u8212 ? The Hook & 60-Second Elevator Pitch   }{\f0\fs18\cf6 |   Duration: 0:45 (0:00 \u8211 ? 0:45)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Centerpiece Headline: }{\f0\fs17\cf3 One Arabic-First Hub for Egypt's Early Years \u8212 ? Zero WhatsApp Chaos, Total Peace of Mind.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b Split Hero Visual: }{\f0\fs17\cf3 Left \u8212 ? Nour (Om Youssef) watching 4-year-old Youssef board his morning KG bus with worry; Right \u8212 ? Clean Arabic mobile screen showing a green 'Safe at School' badge.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 3 Anchor KPI Badges (bottom strip): }{\f0\fs17\cf3 'EGP 150 / Student / Year (B2B)'  |  'EGP 0 Forever for Parents'  |  'Egypt PDPL & Circular 19 Ready'.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat13\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat12\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf15\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 103 words (44.1s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf15\b [UNIFIED SLIDE 1 SCRIPT \u8212 ? MASTER VERSION]}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs18\cf3\i "Every morning in Greater Cairo, Nour puts her four-year-old son Youssef on the school bus and spends seven hours anxious\u8212 ?drowning in WhatsApp chaos just to learn if he arrived, ate, or napped. We built an Arabic-first hub delivering total peace of mind for Egypt's play schools and kindergartens. Teachers like Ms. Salma log daily updates in ten seconds across five lean MVP pillars, engineered for Egypt PDPL and Circular 19 compliance. Our platform is 100% free for parents and just EGP 150 per student per year B2B\u8212 ?unlocking an EGP 3.75M Year-3 SOM across 225 partner campuses, doubling to an EGP 7.50M Primary upsell."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline.pdf (Pacing Overview, Slide 1); Final_Presentation_Outline_FINAL.docx (Slide 1); Rehearsal_Evidence_Log_FINAL.doc (Sec. 6, Slide 1); Main_Business_Plan.pdf (Task 5 & Sec. B)}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 2 \u8212 ? The Problem \u8212 ? Cairo's Early-Childhood Communication Crisis   }{\f0\fs18\cf6 |   Duration: 0:45 (0:45 \u8211 ? 1:30)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Hero Visual (Gap 3a Restored Verbatim): }{\f0\fs17\cf3 Realistic phone mockup of a noisy Arabic school WhatsApp group buried under 60+ '\u1578 ?\u1605 ? \u1575 ?\u1604 ?\u1593 ?\u1604 ?\u1605 ?\u1548 ? \u1588 ?\u1603 ?\u1585 ?\u1611 ?\u1575 ?' replies + 3 bold pain icons (WhatsApp Chaos, Zero Bus Visibility, Exposed Behavioral Issues).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 3-Column Stakeholder Pain Breakdown: }\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Parents (Nour / Om Youssef): }{\f0\fs17\cf3 7-hour daily blind spot on bus arrival, meals, and naps; urgent notices buried under 60+ '\u1578 ?\u1605 ? \u1575 ?\u1604 ?\u1593 ?\u1604 ?\u1605 ?\u1548 ? \u1588 ?\u1603 ?\u1585 ?\u1611 ?\u1575 ?' replies; child privacy leaks.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? KG Teachers (Ms. Salma): }{\f0\fs17\cf3 Overwhelmed by manual paper notebooks, after-hours WhatsApp replies, and rigid K\u8211 ?12 grading tools built for exams\u8212 ?not 4-year-olds.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? School Owners & Principals: }{\f0\fs17\cf3 Rising compliance risk under MoETE Circular No. 19 (bus matron & pickup audits) and Egypt PDPL Law 151/2020 (sensitive child data).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b Signature Closing Line (On-Slide Takeaway): }{\f0\fs17\cf3 "Schools don't fail because teachers don't care\u8212 ?they fail because WhatsApp was never built for child safety or early childhood."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat8\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 91 words (39.0s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "Early-childhood communication across Greater Cairo is broken. First, mothers like Nour rely on noisy WhatsApp groups where critical bus and behavior updates vanish under sixty-plus '\u1578 ?\u1605 ? \u1575 ?\u1604 ?\u1593 ?\u1604 ?\u1605 ?\u1548 ? \u1588 ?\u1603 ?\u1585 ?\u1611 ?\u1575 ?' replies and private child details leak. Second, KG teachers like Ms. Salma lose hours writing paper notebooks and answering after-hours messages, while rigid K\u8211 ?12 tools force exam percentages onto four-year-olds. Third, owners face rising risk under MoETE Circular 19 bus audits and Egypt's PDPL. Schools don't fail because teachers don't care\u8212 ?they fail because WhatsApp was never built for child safety or early childhood."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline.pdf (Slide 2 Visual & Signature Closing Line); Final_Presentation_Outline_FINAL.docx (Slide 2); Main_Business_Plan.pdf (Tasks 1\u8211 ?3)}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 3 \u8212 ? Our Solution & Disciplined MVP Scope   }{\f0\fs18\cf6 |   Duration: 0:50 (1:30 \u8211 ? 2:20)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Strict 5-Pillar Must-Have MVP Architecture Grid (Gap 4 Rebuilt): }{\f0\fs17\cf3 Equal-weight 5-pillar layout displaying ONLY Must-Have MVP features \u8212 ? NO Right-Side Phase 2\u8211 ?3 Roadmap Badge (Phase 2\u8211 ?3 Roadmap reserved exclusively for Slide 8):}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 1. School-Code PDPL Login (QR Login & Arabic PDPL Consent): }{\f0\fs17\cf3 6-digit school-code / QR onboarding with explicit written Arabic guardian consent (under-15 Egypt PDPL compliance & guardian KYC).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 2. Attendance & Manual Bus Alerts: }{\f0\fs17\cf3 One-tap teacher attendance triggering instant 'Safe at School' alerts + manual bus milestones ('Boarded Bus', 'Arriving in 10 mins', 'Arrived Safely').}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 3. Meal & Nap Tracker: }{\f0\fs17\cf3 5-second one-tap care buttons (Ate Full / Ate Half / Didn't Eat; Nap duration).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 4. Dynamic Grading Drop-Lowest: }{\f0\fs17\cf3 Pre-built UK EYFS (17 ELGs, Emerging/Expected), US 1\u8211 ?4 SBG, and 1\u8211 ?5 Star rubrics with Weighted Average & Drop-Lowest formulas.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 5. Parent Dashboard (Visual Progress Dashboard): }{\f0\fs17\cf3 Single Arabic screen for monthly attendance rate, daily meal/nap log, green smiley behavior trend, and academic milestone bars.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat8\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 104 words (44.6s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "Our solution is an Arabic-first hub built exclusively for early-years realities\u8212 ?fast enough for Ms. Salma in ten seconds, calm enough for Nour in thirty. Through strict MoSCoW discipline, our lean MVP launches with exactly five equal Must-Have pillars: first, school-code QR login with built-in Arabic PDPL guardian consent; second, one-tap attendance and manual bus status alerts; third, five-second meal and nap logging; fourth, our academic wedge\u8212 ?Core Dynamic Grading templates for British EYFS seventeen Early Learning Goals, American one-to-four SBG, and one-to-five Star rubrics with a Drop-Lowest formula so one sick day never ruins a four-year-old's progress; and fifth, Nour's calm visual Arabic progress dashboard."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline_FINAL.docx (Slide 3); MVP_User_Journey_v3.docx (Strict 5 Must-Have Guardrail); Main_Business_Plan.pdf (Task 4 MoSCoW)}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat2\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 4 \u8212 ? Live MVP Demo \u8212 ? A Day in Youssef's Life   }{\f0\fs18\cf6 |   Duration: 1:10 (2:20 \u8211 ? 3:30)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf2\b LIVE INTERACTIVE MOBILE-WEB MVP WALKTHROUGH: }{\f0\fs17\cf3 Rehearse click-through to < 65s (preserving a 5+ second load buffer; clickable high-fidelity slide backup ready).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 6-Step Walkthrough Strip (8:00 \u8211 ? 5:00) \u8212 ? Strictly the 5 Must-Have MVP Features Only (Gap 3b Aligned): }\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Step 1 (8:00 \u8212 ? Onboarding): }{\f0\fs17\cf3 Nour enters her 6-digit school code / QR for guardian KYC & taps explicit Arabic PDPL consent.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Step 2 (8:15 \u8212 ? Arrival): }{\f0\fs17\cf3 Ms. Salma taps 'Present' once \u8594 ? Nour receives an instant 'Safe at School' attendance alert only.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Step 3 (12:45 \u8212 ? Care Log): }{\f0\fs17\cf3 Ms. Salma logs full meal ('Ate Full') + 40-min nap in 5 seconds.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Step 4 (1:30 \u8212 ? Dynamic Grading): }{\f0\fs17\cf3 Ms. Salma logs 4/5 Stars (sharing/cooperation) + phonics proficiency; Drop-Lowest automatically removes last week's sick-day score, raising Youssef from 2.80 \u8594 ? 3.25 Proficient.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Step 5 (2:30 & 2:55 \u8212 ? Dismissal): }{\f0\fs17\cf3 Manual bus milestones \u8212 ? 2:30 Boarded Bus and 2:55 Arriving in 10 mins (followed by 'Arrived Safely').}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Step 6 (5:00 \u8212 ? Evening Review): }{\f0\fs17\cf3 Nour opens her 30-second Arabic Progress Dashboard showing 96% attendance + green smiley trend (plus daily meal/nap summary & milestone bars).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b MVP Guardrail Footer: }{\f0\fs17\cf3 Strictly the 5 Must-Have MVP features only \u8212 ? all Phase 2\u8211 ?3 items remain reserved exclusively for the Slide 8 Roadmap.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat8\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 129 words (55.3s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "Now let's walk live through a day in four-year-old Youssef's life using strictly our five Must-Have MVP features. At 8:00 AM, Nour signs in with her six-digit school code for guardian KYC and taps explicit Arabic PDPL consent. At 8:15 AM, Ms. Salma taps 'Present' once, sending Nour an instant 'Safe at School' alert\u8212 ?ending morning anxiety. At 12:45 PM, Ms. Salma logs a full meal and a 40-minute nap in five seconds. At 1:30 PM, she logs 4/5 Stars for sharing and cooperation plus phonics proficiency; Drop-Lowest removes last week's sick-day score, lifting Youssef from 2.80 to 3.25 Proficient. At 2:30 PM, Nour receives 'Boarded Bus,' and at 2:55 PM, 'Arriving in 10 mins.' At 5:00 PM, her 30-second Arabic dashboard shows 96% attendance and a green smiley trend."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 MVP_User_Journey_v3.docx (6-Step 8:00\u8211 ?5:00 Walkthrough); Final_Presentation_Outline_FINAL.docx (Slide 4); Rehearsal_Evidence_Log_FINAL.doc (Slide 4 & Table 4B)}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 5 \u8212 ? Market Size \u8212 ? Egypt TAM, SAM & SOM   }{\f0\fs18\cf6 |   Duration: 0:50 (3:30 \u8211 ? 4:20)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Concentric Funnel Visual (Priced at EGP 150 / student / year): }\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? TAM: }{\f0\fs17\cf3 EGP 457.31M ARR \u8212 ? 3,048,762 nationwide early-childhood learners (1.28M MoETE KG + 1.76M MoSS Nurseries across 48,225 nurseries).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? SAM (Full): }{\f0\fs17\cf3 EGP 87.60M ARR \u8212 ? 584,017 Greater Cairo Private KG (172.4k) + Cairo Nurseries (411.6k).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? SAM (Urban Filter): }{\f0\fs17\cf3 EGP 56.73M ARR \u8212 ? 378,233 kids applying a strict 50% urban nursery filter.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? SOM (Year 3): }{\f0\fs17\cf3 EGP 3.75M ARR \u8212 ? 25,000 kids (100 Private KGs + 125 Play Schools; ~4.3% of full Cairo SAM).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? SOM (+ Primary Upsell \u8212 ? Gap 1 Fixed): }{\f0\fs17\cf3 EGP 7.50M ARR \u8212 ? 50,000 students expanding into Primary Grades 1\u8211 ?6 across 50 partner campuses (50,000 \u215 ? EGP 150 = EGP 7.50M; 50 campuses \u215 ? 1,000 students \u215 ? EGP 150 = EGP 7.50M).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 2 Structural Callout Badges: }{\f0\fs17\cf3 '24.87% Private KG Share (2.5\u215 ? K\u8211 ?12 Avg)'  |  '54% of Private Students in Greater Cairo'.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat8\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 103 words (44.1s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "Our market math uses verified 2025/2026 Egyptian government data at EGP 150 per student per year. Nationwide, Egypt counts 3.05 million early-childhood learners\u8212 ?1.28 million in MoETE Kindergartens plus 1.76 million in MoSS nurseries\u8212 ?an EGP 457.3 million TAM. Crucially, private enrollment surges to 24.87 percent in KG\u8212 ?two and a half times the K\u8211 ?12 average\u8212 ?and 54 percent of private students live in Greater Cairo. That builds an EGP 87.6 million SAM, or EGP 56.7 million with a strict 50 percent urban nursery filter. Our realistic three-year SOM\u8212 ?100 KGs and 125 nurseries, 25,000 kids\u8212 ?reaches EGP 3.75 million ARR, doubling to EGP 7.5 million with Primary upsells."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Main_Business_Plan.pdf (Sec. B: Market Size Summary Table); Financial_Model_EGP150_FINAL.docx (Sec. 2); Final_Presentation_Outline_FINAL.docx (Slide 5)}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 6 \u8212 ? Competitive Landscape & Our Regulatory Moat   }{\f0\fs18\cf6 |   Duration: 0:55 (4:20 \u8211 ? 5:15)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Top Half \u8212 ? Crisp 5-Competitor Benchmark Grid (Rows: Price, Features, Target Users, User Reviews / Gaps): }\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Our Platform: }{\f0\fs17\cf3 EGP 150/yr B2B (EGP 0 parents) | Arabic-first, Bus Alerts, Meal/Nap, EYFS/SBG Grading, Egypt PDPL Cloud.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? WhatsApp Groups: }{\f0\fs17\cf3 Free | Chaotic chat, zero structure, child privacy leaks, buried updates.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Brightwheel: }{\f0\fs17\cf3 $36\u8211 ?$120/yr USD (11\u215 ?\u8211 ?38\u215 ? more) | English-first, US servers (PDPL risk), no read receipts.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? ClassDojo: }{\f0\fs17\cf3 Free base + $69.99/yr parent paywall | Parent paywall backlash, gamified avatars, weak KG ops.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Seesaw: }{\f0\fs17\cf3 Paid USD | Android crashes (3.2\u9733 ?\u8211 ?4.1\u9733 ? Play Store), broken sibling switching, English-first.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Local Apps (Skolera / LumiNest): }{\f0\fs17\cf3 Varying EGP | Siloed between heavy K\u8211 ?12 LMS (Skolera) and basic nursery reports (LumiNest).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b Bottom Half \u8212 ? 2 Legal Shield Icons + NTRA Badge: }{\f0\fs17\cf3 'Egypt PDPL Law 151/2020 (Enforced Nov 2026)'  |  'MoETE Circular No. 19 (Nov 2025)'  |  'NTRA Software-First Bus Workflow (Zero Hardware Import)'.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat8\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 113 words (48.4s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "Our five-competitor benchmark grid exposes clear local whitespace. WhatsApp is chaotic and leaks privacy. Brightwheel costs eleven to thirty-eight times more in US dollars on US servers. ClassDojo angers families with a $69.99 annual parent paywall. Seesaw suffers Android crashes\u8212 ?3.2 to 4.1 stars on Play\u8212 ?and broken sibling switching. Local apps like Skolera and LumiNest stay siloed between heavy K\u8211 ?12 LMS and basic nursery reports. Now add our regulatory moat. Egypt's PDPL, enforced November 2026, classifies child data as Sensitive Personal Data requiring local Egypt cloud hosting and written Arabic guardian consent\u8212 ?blocking US clouds. Meanwhile, MoETE Circular 19 mandates bus matron audits, and our software-first mobile bus workflow bypasses NTRA's GPS hardware import ban."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline_FINAL.docx (Slide 6); Main_Business_Plan.pdf (Task 2 SWOT & Task 3: Expanded 5-Competitor Benchmark Grid)}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 7 \u8212 ? Business Model & Go-to-Market Strategy   }{\f0\fs18\cf6 |   Duration: 1:00 (5:15 \u8211 ? 6:15)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Left Half \u8212 ? Unit Economics Strip & BMC Highlights: }\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? B2B Pricing: }{\f0\fs17\cf3 EGP 150 / Student / Year B2B (~EGP 12.50/mo; <0.5% of private tuition).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Parent Pricing: }{\f0\fs17\cf3 EGP 0 Forever for Parents (100% compliant with MoETE Decree No. 420 ban on parent surcharges).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Primary Upsell: }{\f0\fs17\cf3 5\u215 ? Campus Upsell (KG \u8594 ? Primary Grades 1\u8211 ?6 expansion at negligible incremental CAC).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Margin Protection: }{\f0\fs17\cf3 Free push alerts first \u8594 ? WhatsApp Business API ($0.0135/msg) \u8594 ? A2P SMS ($0.028\u8211 ?$0.035/msg) emergency fallback only (83.8% Unit CM; 10.4x CM LTV:CAC).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b Right Half \u8212 ? 4-Step Greater Cairo Pilot Funnel: }\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 1. Beachhead: }{\f0\fs17\cf3 2\u8211 ?3 private KG schools + 3\u8211 ?5 licensed nurseries in New Cairo, Sheikh Zayed & Maadi.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 2. Acquisition: }{\f0\fs17\cf3 15-min Circular-19 safety demos \u8594 ? risk-free Free First Term Pilot.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 3. Funnel Risk Mitigation: }{\f0\fs17\cf3 Week-1 school-gate onboarding ambassador + QR notebook stickers (beats parent drop-off).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b 4. North-Star KPI: }{\f0\fs17\cf3 \u8805 ?60% Weekly Active Parents (WAP) by Week 4 \u8594 ? Paid Annual Contract.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat8\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 128 words (54.9s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "Our business model removes purchasing friction for Egyptian schools. At EGP 150 per student per year\u8212 ?under half a percent of tuition\u8212 ?schools pay annually while parents pay zero, staying fully compliant with MoETE Decree 420. Expanding from KG into Primary Grades 1 to 6 multiplies campus revenue fivefold with minimal added acquisition cost. To protect margins, we prioritize free push alerts and reserve $0.0135 WhatsApp API messages strictly as fallback. Our Cairo beachhead targets two to three private KG schools and three to five licensed nurseries in New Cairo, Sheikh Zayed, and Maadi\u8212 ?won via Circular 19 safety demos and a Free First Term Pilot. We beat parent activation drop-off with a Week-One school-gate ambassador and QR notebook stickers, converting pilots at 60 percent Weekly Active Parents by Week Four."}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline_FINAL.docx (Slide 7); Main_Business_Plan.pdf (Task 1 BMC & Task 6 GTM); 1_Page_GTM_Plan_FINAL.docx; Financial_Model_EGP150_FINAL.docx}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt95\clpadft3\clpadb95\clpadfb3\clpadl130\clpadfl3\clpadr130\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs20\cf5\b SLIDE 8 \u8212 ? SWOT Readiness, Roadmap & The Ask   }{\f0\fs18\cf6 |   Duration: 0:45 (6:15 \u8211 ? 7:00)}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Visual / On-Slide Elements}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Top Strip \u8212 ? SWOT Pre-Emption: }{\f0\fs17\cf3 Teacher Friction \u8594 ? 10-second one-tap logs  |  WhatsApp Inertia \u8594 ? Free-Term Pilots & Week-1 Gate Ambassadors.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b Middle \u8212 ? Clean 3-Phase Horizontal Roadmap Timeline: }\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Phase 1 (Live MVP Today): }{\f0\fs17\cf3 5 Must-Haves (School-Code PDPL Login, Attendance & Manual Bus Alerts, Meal & Nap Tracker, Dynamic Grading Drop-Lowest, Parent Dashboard).}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Phase 2 (Commercial Launch \u8212 ? Roadmap): }{\f0\fs17\cf3 Live Software-First Matron Bus GPS, Private Issue Tags (#Behavior_Youssef), Full Drag-and-Drop Grading Builder, Emergency Broadcasts.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b \u8226 ? Phase 3 (Scale & Upsell \u8212 ? Roadmap): }{\f0\fs17\cf3 Private Daily Photo/Video Feed, AI School FAQ Assistant, EGP Tuition & InstaPay Fee Tracker.}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs17\cf1\b Bottom Banner (Bold Dark Navy) \u8212 ? THE ASK + Team Contact QR Code: }{\f0\fs17\cf3 1) Warm introductions to 3 Greater Cairo private school/nursery principals for our Free First Term Pilot  |  2) Advisory/seed support (EGP 1.0M\u8211 ?1.25M buffer) to finalize PDPC Sensitive Data registration.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clcbpat8\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf1\b Speaker Notes (Verbatim)}\par
+\pard\intbl\ql\sb45\sa25 {\f0\fs16\cf2\b 91 words (39.0s @ 140 WPM)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs18\cf3\i "We pre-empt our top SWOT risks: ten-second one-tap logs remove teacher friction, while free-term pilots and gate ambassadors break WhatsApp inertia. Our five-pillar MVP is live today; Phase Two adds bus GPS, issue tags, and drag-and-drop grading; Phase Three adds photo feeds and InstaPay. Today, we ask for warm introductions to three Greater Cairo school or nursery principals for our free pilot, plus advisory or seed support to finalize PDPC Sensitive Data registration. One Arabic-first app, zero WhatsApp chaos, and total peace of mind for every mother in Egypt. Thank you!"}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2232
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Data Source}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline_FINAL.docx (Slide 8); Main_Business_Plan.pdf (Tasks 2 & 4); Rehearsal_Evidence_Log_FINAL.doc (Slide 8)}\cell
+\row
+\pard\sb40\sa60\fs8\par
+\pard\sb240\sa100\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs25\cf1\b 3. Mandatory Rehearsal & Time-Recovery Protocol}\par
+\pard\li320\fi-180\sb40\sa40 {\f0\fs18\cf1\b \u8226 ? Two Full Timed Runs: }{\f0\fs18\cf3 Practice all 8 slides out loud at least twice with a live stopwatch before pitching to judges.}\par
+\pard\li320\fi-180\sb40\sa40 {\f0\fs18\cf1\b \u8226 ? Dedicated Timekeeper Cues: }{\f0\fs18\cf3 Seat one teammate in the front row flashing silent cues at 3:30 (halfway \u8212 ? end of Slide 4) and 6:15 (final slide \u8212 ? 45 seconds left).}\par
+\pard\li320\fi-180\sb40\sa40 {\f0\fs18\cf1\b \u8226 ? Isolate the Live Demo (Slide 4): }{\f0\fs18\cf3 Rehearse the 6-step mobile-web click-through separately until under 65 seconds, preserving a 5+ second loading buffer; keep a clickable high-fidelity slide backup ready in case Wi-Fi drops.}\par
+\pard\li320\fi-180\sb40\sa40 {\f0\fs18\cf1\b \u8226 ? Optional Live Recovery Contingency (Standing Trim No Longer Required): }{\f0\fs18\cf3 Because Slide 1 now uses the unified 103-word master script (44.1s @ 140 WPM, fitting natively inside 0:45), trimming 15 seconds from Slide 2 or Slide 6 is no longer required as a standing rule\u8212 ?retain it strictly as a live contingency if unexpected stage lag puts you 15 seconds behind entering Slide 5.}\par
+\pard\sb240\sa100\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs25\cf1\b 4. 4-Point Audit Verification & Change Log v2}\par
+\trowd\trgaph108\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1150
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx3250
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5600
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Gap #}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Where It Was (Slide + Section)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Source File + Section Proving Fix}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b What Was Changed & Verified}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1150
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx3250
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5600
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b GAP 1}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Slide 5 \u8212 ? Visual / On-Slide Elements (SOM + Primary Upsell bullet)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Main_Business_Plan.pdf (Sec. B Market Size Summary Table); Financial_Model_EGP150_FINAL.docx (Sec. 2); Final_Presentation_Outline_FINAL.docx (Slide 5)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Changed '75,000 students' to '50,000 students' with explicit arithmetic: 50,000 \u215 ? EGP 150 = EGP 7.50M (50 campuses \u215 ? 1,000 students \u215 ? EGP 150 = EGP 7.50M ARR). Zero occurrences of '75,000' remain.}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1150
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx3250
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5600
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b GAP 3a}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Slide 2 \u8212 ? Visual / On-Slide Elements & Speaker Notes}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline.pdf (Slide 2 Visual & Signature Closing Line); Final_Presentation_Outline_FINAL.docx (Slide 2)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Restored verbatim phone mockup of a noisy Arabic WhatsApp group buried under 60+ '\u1578 ?\u1605 ? \u1575 ?\u1604 ?\u1593 ?\u1604 ?\u1605 ?\u1548 ? \u1588 ?\u1603 ?\u1585 ?\u1611 ?\u1575 ?' replies + 3 bold pain icons (WhatsApp Chaos, Zero Bus Visibility, Exposed Behavioral Issues) AND restored the exact closing line: "Schools don't fail because teachers don't care\u8212 ?they fail because WhatsApp was never built for child safety or early childhood." (91 words).}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1150
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx3250
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5600
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b GAP 3b}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Slide 4 \u8212 ? Visual / On-Slide Elements & Speaker Notes (6-Step Walkthrough)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 MVP_User_Journey_v3.docx (6-Step 8:00\u8211 ?5:00 Walkthrough); Final_Presentation_Outline_FINAL.docx (Slide 4); Rehearsal_Evidence_Log_FINAL.doc (Table 4B)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Aligned every timestamp & metric back to source: 8:00 school-code KYC + PDPL consent; 8:15 'Safe at School' attendance alert only; 12:45 full meal + 40-min nap; 1:30 4/5 Stars + phonics with Drop-Lowest lifting 2.80 \u8594 ? 3.25 Proficient; 2:30 Boarded Bus & 2:55 Arriving in 10 mins; 5:00 dashboard showing 96% attendance + green smiley trend. Removed all drift values (12:30 PM, 45-min nap, 1:45 PM, Monday's sick day). Preserved <65s buffer (129 words: 55.3s @ 140 WPM).}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1150
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx3250
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5600
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b GAP 4}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Slide 3 \u8212 ? Visual / On-Slide Elements & Speaker Notes}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Final_Presentation_Outline_FINAL.docx (Slide 3); MVP_User_Journey_v3.docx (Scope Guardrail \u8212 ? Strictly 5 Must-Have Features Only); Main_Business_Plan.pdf (Task 4 MoSCoW)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Rebuilt Slide 3 as a strict 5-Pillar Must-Have MVP grid with equal weight (1. School-Code PDPL Login, 2. Attendance & Manual Bus Alerts, 3. Meal & Nap Tracker, 4. Dynamic Grading Drop-Lowest, 5. Parent Dashboard). Removed the Right-Side Phase 2\u8211 ?3 Roadmap Badge and Phase 2\u8211 ?3 feature listings from Slide 3 so Phase 2\u8211 ?3 appears on Slide 8 only (104 words).}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx1150
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx3250
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5600
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b GAP 5 (part)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Slide 1 \u8212 ? Speaker Notes (Verbatim) + Master Script Callout Box}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf4 Rehearsal_Evidence_Log_FINAL.doc (Sec. 6, Slide 1); Final_Presentation_Outline_FINAL.docx (Slide 1); Main_Business_Plan.pdf (Task 5 & Sec. B)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Synchronized Slide 1 Speaker Notes to the unified 103-word script (44.1s @ 140 WPM, fitting 0:45 natively) labeled 'UNIFIED SLIDE 1 SCRIPT \u8212 ? MASTER VERSION'. Synced all 8 slide scripts to exact rehearsal word counts: 103 / 91 / 104 / 129 / 103 / 113 / 128 / 91 = 862 words total.}\cell
+\row
+\pard\sb240\sa100\keepn\brdrb\brdrs\brdrw20\brsp40\brdrcf2 {\f0\fs25\cf1\b 5. Double-Check Checklist v2 & Cross-Deliverable Final Status}\par
+\trowd\trgaph108\trleft0\trkeep\trhdr
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat1\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Check Item}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Requirement / Guardrail}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs17\cf5\b Verification Evidence}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf5\b Status}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b (a) GAP 1 \u8212 ? Slide 5 Headcount & Math}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Reads '50,000 students' with '50,000 \u215 ? EGP 150 = EGP 7.50M' (50 campuses \u215 ? 1,000 students \u215 ? EGP 150 = EGP 7.50M); zero '75,000'}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Verified on Slide 5 Visuals & Change Log v2; zero occurrences of '75,000' anywhere on Slide 5.}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b (b) GAP 3a \u8212 ? Slide 2 Mockup & Closing Line}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Phone mockup '60+ \u1578 ?\u1605 ? \u1575 ?\u1604 ?\u1593 ?\u1604 ?\u1605 ?\u1548 ? \u1588 ?\u1603 ?\u1585 ?\u1611 ?\u1575 ? replies' + 3 pain icons AND exact closing line restored verbatim}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Verified verbatim on Slide 2 Visuals & 91-word Speaker Notes.}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b (c) GAP 3b \u8212 ? Slide 4 Demo Alignment}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Exact match: 8:00 / 8:15 / 12:45 / 40-min nap / 1:30 / 4/5 Stars / 2.80 \u8594 ? 3.25 Proficient / 2:30 Boarded Bus / 2:55 Arriving in 10 mins / 96% attendance / 5:00}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 All 11 exact markers verified on Slide 4 Visuals & 129-word Speaker Notes (55.3s @ 140 WPM < 65s buffer).}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b (d) GAP 4 \u8212 ? Slide 3 Strict 5-Pillar Grid}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Strict 5-pillar Must-Have MVP grid with equal weight and NO right-side Phase 2\u8211 ?3 badge}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 All 5 Must-Have pillars verified on Slide 3; zero Phase 2\u8211 ?3 badge on Slide 3; roadmap on Slide 8 only (104 words).}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b (e) GAP 5 \u8212 ? Unified Slide 1 Script & 862-Word Sync}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 103 / 91 / 104 / 129 / 103 / 113 / 128 / 91 = 862 words total matching Rehearsal_Evidence_Log_FINAL}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Programmatically verified exact .split() word counts across all 8 slides = 862 words (369.4s @ 140 WPM).}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clcbpat7\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Global Rule \u8212 ? 7:00 / 420s Exact Timing}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 0:45 + 0:45 + 0:50 + 1:10 + 0:50 + 0:55 + 1:00 + 0:45 = 420 seconds exact across all pitch files}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Verified 420s exact with 3:30 halfway cue, 6:15 final cue, and Slides 6\u8211 ?8 preserved.}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b PASS}\cell
+\row
+\trowd\trgaph108\trleft0\trkeep
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx2050
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx5500
+\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx9468
+\clcbpat10\clbrdrt\brdrs\brdrw6\brdrcf9\clbrdrl\brdrs\brdrw6\brdrcf9\clbrdrb\brdrs\brdrw6\brdrcf9\clbrdrr\brdrs\brdrw6\brdrcf9\clpadt85\clpadft3\clpadb85\clpadfb3\clpadl110\clpadfl3\clpadr110\clpadfr3\cellx10368
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf1\b Cross-Deliverable Final Sync (All 6 Files)}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 Full_8_Slide_Pitch_Deck_Content_FINAL, Final_Presentation_Outline_FINAL, 1_Page_GTM_Plan_FINAL, Financial_Model_EGP150_FINAL, MVP_User_Journey_v3, Rehearsal_Evidence_Log_FINAL}\cell
+\pard\intbl\ql\sb0\sa25 {\f0\fs16\cf3 All 6 project deliverables reconciled with zero gaps remaining (ALL DELIVERABLES COMPLETE \u8212 ? ZERO GAPS REMAIN).}\cell
+\pard\intbl\qc\sb0\sa25 {\f0\fs17\cf11\b PASS}\cell
+\row
+\pard\sb140\sa60\fs8\par
+\trowd\trgaph108\trleft0\trkeep
+\clcbpat10\clbrdrt\brdrs\brdrw10\brdrcf11\clbrdrl\brdrs\brdrw10\brdrcf11\clbrdrb\brdrs\brdrw10\brdrcf11\clbrdrr\brdrs\brdrw10\brdrcf11\clpadt110\clpadft3\clpadb110\clpadfb3\clpadl140\clpadfl3\clpadr140\clpadfr3\cellx10368
+\pard\intbl\qc\sb0\sa25 {\f0\fs21\cf11\b DECK FINAL \u8212 ? GAPS 1, 3, 4 CLOSED AND WORD COUNTS MATCH REHEARSAL LOG}\par
+\pard\intbl\qc\sb45\sa25 {\f0\fs18\cf11\b ALL DELIVERABLES COMPLETE \u8212 ? ZERO GAPS REMAIN}\cell
+\row
+}

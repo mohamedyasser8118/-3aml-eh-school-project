@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Full_8_Slide_Pitch_Deck_Content_FINAL_v3.doc</title>
+<!--[if gte mso 9]>
+<xml>
+  <w:WordDocument>
+    <w:View>Print</w:View>
+    <w:Zoom>100</w:Zoom>
+    <w:DoNotOptimizeForBrowser/>
+  </w:WordDocument>
+</xml>
+<![endif]-->
+<style>
+  @page Section1 {
+    size: 8.5in 11.0in;
+    margin: 0.6in 0.6in 0.6in 0.6in;
+    mso-header-margin: 0.3in;
+    mso-footer-margin: 0.3in;
+    mso-header: h1;
+    mso-footer: f1;
+  }
+  div.Section1 { page: Section1; }
+  body {
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    font-size: 9.5pt;
+    color: #1E293B;
+    line-height: 1.35;
+    margin: 0;
+    padding: 0;
+  }
+  p.MsoHeader, p.MsoFooter {
+    font-family: Calibri, Arial, sans-serif;
+    font-size: 8pt;
+    color: #475569;
+    margin: 0;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    mso-table-lspace: 0pt;
+    mso-table-rspace: 0pt;
+  }
+  thead { display: table-header-group; }
+  tr.no-split { page-break-inside: avoid; break-inside: avoid; }
+  .banner-tbl {
+    border: 1.5pt solid #1B365D;
+    margin-bottom: 6pt;
+  }
+  .banner-cell {
+    background-color: #1B365D;
+    color: #FFFFFF;
+    padding: 10pt 12pt;
+  }
+  .banner-title {
+    font-size: 14.5pt;
+    font-weight: bold;
+    color: #FFFFFF;
+    margin: 0 0 3pt 0;
+  }
+  .banner-sub {
+    font-size: 10pt;
+    color: #CBE7E8;
+    margin: 0 0 3pt 0;
+  }
+  .banner-meta {
+    font-size: 8.2pt;
+    color: #FFFFFF;
+    margin: 0;
+  }
+  .meta-tbl {
+    border: 0.75pt solid #CBD5E1;
+    margin-bottom: 10pt;
+  }
+  .meta-tbl td {
+    border: 0.75pt solid #CBD5E1;
+    padding: 4.5pt 7pt;
+    font-size: 8.5pt;
+    vertical-align: middle;
+  }
+  .meta-k {
+    background-color: #F0F4F8;
+    color: #1B365D;
+    font-weight: bold;
+  }
+  h2.sec-hdr {
+    font-size: 12pt;
+    font-weight: bold;
+    color: #1B365D;
+    border-bottom: 1.5pt solid #0D7377;
+    padding-bottom: 3pt;
+    margin: 12pt 0 6pt 0;
+    page-break-after: avoid;
+  }
+  .data-tbl {
+    border: 0.75pt solid #CBD5E1;
+    margin-bottom: 8pt;
+  }
+  .data-tbl th {
+    background-color: #1B365D;
+    color: #FFFFFF;
+    font-size: 8.2pt;
+    font-weight: bold;
+    padding: 5pt 5pt;
+    border: 0.75pt solid #CBD5E1;
+    text-align: center;
+  }
+  .data-tbl td {
+    border: 0.75pt solid #CBD5E1;
+    padding: 4.5pt 5.5pt;
+    font-size: 8.2pt;
+    vertical-align: top;
+    word-wrap: break-word;
+  }
+  .data-tbl tr.alt td { background-color: #F0F4F8; }
+  .tot-row td {
+    background-color: #FEF3C7 !important;
+    color: #92400E;
+    font-weight: bold;
+    vertical-align: middle !important;
+  }
+  .master-tbl {
+    border: 1.25pt solid #D97706;
+    margin: 8pt 0 10pt 0;
+  }
+  .master-hdr {
+    background-color: #FEF3C7;
+    color: #92400E;
+    font-weight: bold;
+    font-size: 8.8pt;
+    padding: 5.5pt 9pt;
+    border-bottom: 0.75pt solid #D97706;
+  }
+  .master-body {
+    background-color: #FFFBEB;
+    color: #1E293B;
+    font-style: italic;
+    font-size: 9pt;
+    padding: 7pt 9pt;
+  }
+  .card-tbl {
+    border: 0.75pt solid #CBD5E1;
+    margin-bottom: 8pt;
+  }
+  .card-tbl td {
+    border: 0.75pt solid #CBD5E1;
+    vertical-align: top;
+  }
+  .slide-hdr-navy {
+    background-color: #1B365D;
+    color: #FFFFFF;
+    padding: 6pt 9pt;
+  }
+  .slide-hdr-teal {
+    background-color: #0D7377;
+    color: #FFFFFF;
+    padding: 6pt 9pt;
+  }
+  .slide-title { font-size: 10pt; font-weight: bold; color: #FFFFFF; }
+  .slide-dur { font-size: 8.5pt; color: #CBE7E8; }
+  .lbl-cell {
+    background-color: #F0F4F8;
+    color: #1B365D;
+    font-weight: bold;
+    font-size: 8.5pt;
+    padding: 6pt 7pt;
+  }
+  .note-l-amber {
+    background-color: #FEF3C7;
+    color: #92400E;
+    font-weight: bold;
+    font-size: 8.5pt;
+    padding: 6pt 7pt;
+  }
+  .wc-meta {
+    font-weight: normal;
+    font-size: 7.8pt;
+    color: #475569;
+    margin-top: 3pt;
+  }
+  .val-cell { padding: 6pt 8pt; font-size: 8.7pt; }
+  .note-r { background-color: #F8FAFC; padding: 6pt 8pt; font-size: 8.8pt; }
+  .note-r-amber { background-color: #FFFBEB; padding: 6pt 8pt; font-size: 8.8pt; }
+  .src-cell { padding: 4.5pt 8pt; font-size: 8pt; color: #475569; }
+  .master-tag { font-size: 8pt; font-weight: bold; color: #92400E; margin-bottom: 3pt; }
+  .script-txt { font-style: italic; color: #1E293B; }
+  .vis-p { margin: 0 0 3pt 0; }
+  .vis-bul { margin: 0 0 2.5pt 10pt; }
+  .vis-num { margin: 0 0 2.5pt 6pt; }
+  .navy { color: #1B365D; }
+  .teal { color: #0D7377; }
+  .bold { font-weight: bold; }
+  .c { text-align: center; }
+  .l { text-align: left; }
+  .src-wrap { word-break: normal; overflow-wrap: break-word; }
+  .proto-p { margin: 0 0 4pt 10pt; font-size: 8.8pt; }
+  .badge-pass {
+    display: inline-block;
+    background-color: #DCFCE7;
+    color: #166534;
+    font-weight: bold;
+    font-size: 8pt;
+    padding: 2pt 6pt;
+    border-radius: 3pt;
+  }
+  .badge-pend {
+    display: inline-block;
+    background-color: #FEF3C7;
+    color: #92400E;
+    font-weight: bold;
+    font-size: 8pt;
+    padding: 2pt 5pt;
+    border-radius: 3pt;
+  }
+  .status-box {
+    border: 1.25pt solid #0D7377;
+    background-color: #F0FDF4;
+    color: #166534;
+    text-align: center;
+    padding: 8pt 10pt;
+    margin-top: 10pt;
+    font-weight: bold;
+    font-size: 10pt;
+  }
+  .status-sub {
+    font-weight: normal;
+    font-size: 8.3pt;
+    color: #475569;
+    margin-top: 3pt;
+  }
+  table#hrdftrtbl { margin: 0in 0in 0in 900in; width: 1px; height: 1px; overflow: hidden; }
+</style>
+</head>
+<body>
+<div class="Section1">
+
+<!-- TOP BANNER TABLE (PAGE 1) -->
+<table class="banner-tbl" cellspacing="0" cellpadding="0">
+  <tr class="no-split">
+    <td class="banner-cell">
+      <div class="banner-title">FULL 8-SLIDE PITCH DECK CONTENT — FINAL AUDITED EDITION (v3)</div>
+      <div class="banner-sub">Egypt Play School &amp; Kindergarten (KG) SaaS Platform &nbsp;|&nbsp; Arabic-First Early-Years Hub</div>
+      <div class="banner-meta">Format: 8-Slide Pitch Deck + Live Mobile-Web MVP Walkthrough &nbsp;|&nbsp; Exact Duration: 7:00 (420s) &nbsp;|&nbsp; Audit Status: GAPS 1, 3a, 3b, 4 &amp; SLIDE 1 SCRIPT CLOSED — REMAINING: D1 (Rehearsal Log PDPI sync), D2–D5 (internal polish), D6 (4 FINAL files pending).</div>
+    </td>
+  </tr>
+</table>
+
+<!-- METADATA TABLE -->
+<table class="meta-tbl" cellspacing="0" cellpadding="0">
+  <tr class="no-split">
+    <td class="meta-k" style="width:18%;">Target Market</td>
+    <td style="width:32%;">Greater Cairo Private Play Schools &amp; KGs</td>
+    <td class="meta-k" style="width:18%;">Core Personas</td>
+    <td style="width:32%;">Nour (Om Youssef), Youssef (4), Ms. Salma</td>
+  </tr>
+  <tr class="no-split">
+    <td class="meta-k">Business Model</td>
+    <td>EGP 150/student/yr B2B (EGP 0 Parents)</td>
+    <td class="meta-k">Audit Anchor</td>
+    <td>Main_Business_Plan, Final_Presentation_Outline, MVP_User_Journey</td>
+  </tr>
+  <tr class="no-split">
+    <td class="meta-k">Total Duration</td>
+    <td>7 Minutes Exact (7:00 / 420 Seconds)</td>
+    <td class="meta-k">Total Spoken Words</td>
+    <td>867 Words (371.6s @ 140 WPM — PASS)</td>
+  </tr>
+</table>
+
+<!-- SECTION 1: PACING TABLE -->
+<h2 class="sec-hdr">1. Master 7-Minute Pacing &amp; Speaking-Pace Verification (420 Seconds Exact)</h2>
+<table class="data-tbl" cellspacing="0" cellpadding="0">
+  <thead>
+    <tr class="no-split">
+      <th style="width:8%;">Slide</th>
+      <th style="width:27%; text-align:left;">Slide Title</th>
+      <th style="width:8%;">Duration</th>
+      <th style="width:11%;">Cumulative</th>
+      <th style="width:7%;">Words</th>
+      <th style="width:16%;">Est. Time (@ 140 WPM)</th>
+      <th style="width:23%;">Audit Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr>
+      <td class="c bold navy">Slide 1</td>
+      <td class="l">The Hook &amp; 60-Second Elevator Pitch</td>
+      <td class="c">0:45</td>
+      <td class="c">0:00 – 0:45</td>
+      <td class="c bold">108</td>
+      <td class="c">46.3s (43.2s–49.8s)</td>
+      <td class="c">Updated D7 (108w / 46.3s)</td>
+    </tr>
+    <tr class="alt">
+      <td class="c bold navy">Slide 2</td>
+      <td class="l">The Problem — Cairo's Early-Childhood Communication Crisis</td>
+      <td class="c">0:45</td>
+      <td class="c">0:45 – 1:30</td>
+      <td class="c bold">91</td>
+      <td class="c">39.0s (36.4s–42.0s)</td>
+      <td class="c">Gap 3a &amp; D4 Closed (91w)</td>
+    </tr>
+    <tr>
+      <td class="c bold navy">Slide 3</td>
+      <td class="l">Our Solution &amp; Disciplined MVP Scope</td>
+      <td class="c">0:50</td>
+      <td class="c">1:30 – 2:20</td>
+      <td class="c bold">104</td>
+      <td class="c">44.6s (41.6s–48.0s)</td>
+      <td class="c">Gap 4 &amp; D5 Closed (104w)</td>
+    </tr>
+    <tr class="alt">
+      <td class="c bold navy">Slide 4</td>
+      <td class="l">Live MVP Demo — A Day in Youssef's Life</td>
+      <td class="c">1:10</td>
+      <td class="c">2:20 – 3:30</td>
+      <td class="c bold">129</td>
+      <td class="c">55.3s (&lt;65s buffer)</td>
+      <td class="c">Gap 3b &amp; D5 Closed (129w)</td>
+    </tr>
+    <tr>
+      <td class="c bold navy">Slide 5</td>
+      <td class="l">Market Size — Egypt TAM, SAM &amp; SOM</td>
+      <td class="c">0:50</td>
+      <td class="c">3:30 – 4:20</td>
+      <td class="c bold">103</td>
+      <td class="c">44.1s (41.2s–47.5s)</td>
+      <td class="c">Gap 1 Closed (103w)</td>
+    </tr>
+    <tr class="alt">
+      <td class="c bold navy">Slide 6</td>
+      <td class="l">Competitive Landscape &amp; Our Regulatory Moat</td>
+      <td class="c">0:55</td>
+      <td class="c">4:20 – 5:15</td>
+      <td class="c bold">113</td>
+      <td class="c">48.4s (45.2s–52.2s)</td>
+      <td class="c">Verified Match (113w)</td>
+    </tr>
+    <tr>
+      <td class="c bold navy">Slide 7</td>
+      <td class="l">Business Model &amp; Go-to-Market Strategy</td>
+      <td class="c">1:00</td>
+      <td class="c">5:15 – 6:15</td>
+      <td class="c bold">128</td>
+      <td class="c">54.9s (51.2s–59.1s)</td>
+      <td class="c">Verified Match (128w)</td>
+    </tr>
+    <tr class="alt">
+      <td class="c bold navy">Slide 8</td>
+      <td class="l">SWOT Readiness, Roadmap &amp; The Ask</td>
+      <td class="c">0:45</td>
+      <td class="c">6:15 – 7:00</td>
+      <td class="c bold">91</td>
+      <td class="c">39.0s (36.4s–42.0s)</td>
+      <td class="c">D2 Verified (91w)</td>
+    </tr>
+    <tr class="tot-row no-split">
+      <td class="c">TOTAL</td>
+      <td class="l">8 Slides — Complete Startup Pitch</td>
+      <td class="c">7:00</td>
+      <td class="c">420 Seconds</td>
+      <td class="c">867</td>
+      <td class="c">371.6s @ 140 WPM (PASS)</td>
+      <td class="l">REHEARSAL SYNC PENDING — Rehearsal_Evidence_Log_FINAL.doc still uses 'PDPI'; sync will read 100% once Prompt F1 is applied to the Rehearsal Log.</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- MASTER SLIDE 1 SCRIPT BOX -->
+<table class="master-tbl" cellspacing="0" cellpadding="0">
+  <tr class="no-split">
+    <td class="master-hdr">UNIFIED SLIDE 1 SCRIPT — MASTER VERSION (108 words / 46.3s @ 140 WPM | 43.2s @ 150 WPM — D7 Updated)</td>
+  </tr>
+  <tr class="no-split">
+    <td class="master-body">&ldquo;Every morning in Greater Cairo, Nour puts her four-year-old son Youssef on the school bus and spends seven hours anxious—drowning in WhatsApp chaos just to learn if he arrived, ate, or napped. We built an Arabic-first hub delivering total peace of mind for Egypt's play schools and kindergartens. Teachers like Ms. Salma log daily updates in ten seconds across five lean MVP pillars, engineered for Egypt PDPL and Circular 19 compliance. Our platform is 100% free for parents and just EGP 150 per student per year B2B—unlocking an EGP 3.75M Year-3 SOM across 225 partner sites — 100 KGs and 125 nurseries, doubling to an EGP 7.50M Primary upsell.&rdquo;</td>
+  </tr>
+</table>
+
+<!-- SECTION 2: SLIDES 1-8 -->
+<h2 class="sec-hdr">2. Full Slide-by-Slide Pitch Deck Content (Slides 1–8)</h2>
+
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-navy">
+          <span class="slide-title">SLIDE 1 — The Hook &amp; 60-Second Elevator Pitch</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 0:45 (0:00 – 0:45)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong>Centerpiece Headline: </strong>One Arabic-First Hub for Egypt's Early Years — Zero WhatsApp Chaos, Total Peace of Mind.</p>
+<p class="vis-p"><strong>Split Hero Visual: </strong>Left — Nour (Om Youssef) watching 4-year-old Youssef board his morning KG bus with worry; Right — Clean Arabic mobile screen showing a green 'Safe at School' badge.</p>
+<p class="vis-p"><strong>3 Anchor KPI Badges (bottom strip): </strong>'EGP 150 / Student / Year (B2B)' | 'EGP 0 Forever for Parents' | 'Egypt PDPL & Circular 19 Ready'.</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="note-l-amber" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">108 words / 46.3s @ 140 WPM<br/>(43.2s @ 150 WPM)</div>
+        </td>
+        <td class="note-r-amber" style="width:79%;">
+          <div class="master-tag">[UNIFIED SLIDE 1 SCRIPT — MASTER VERSION (D7 UPDATED)]</div>
+          <div class="script-txt">&ldquo;Every morning in Greater Cairo, Nour puts her four-year-old son Youssef on the school bus and spends seven hours anxious—drowning in WhatsApp chaos just to learn if he arrived, ate, or napped. We built an Arabic-first hub delivering total peace of mind for Egypt's play schools and kindergartens. Teachers like Ms. Salma log daily updates in ten seconds across five lean MVP pillars, engineered for Egypt PDPL and Circular 19 compliance. Our platform is 100% free for parents and just EGP 150 per student per year B2B—unlocking an EGP 3.75M Year-3 SOM across 225 partner sites — 100 KGs and 125 nurseries, doubling to an EGP 7.50M Primary upsell.&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">Final_Presentation_Outline.pdf (Pacing Overview, Slide 1); Final_Presentation_Outline_FINAL.docx (Slide 1); Rehearsal_Evidence_Log_FINAL.doc (Sec. 6, Slide 1); Main_Business_Plan.pdf (Task 5 &amp; Sec. B)</td>
+      </tr>
+    </table>
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-navy">
+          <span class="slide-title">SLIDE 2 — The Problem — Cairo's Early-Childhood Communication Crisis</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 0:45 (0:45 – 1:30)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong class="navy">Hero Visual (Gap 3a Restored Verbatim): </strong>Realistic phone mockup of a noisy Arabic school WhatsApp group buried under 60+ '<span dir="rtl">تم العلم، شكرًا</span>' replies + 3 bold pain icons (WhatsApp Chaos, Zero Bus Visibility, Exposed Behavioral Issues).</p>
+<p class="vis-p"><strong class="navy">3-Column Stakeholder Pain Breakdown:</strong></p>
+<p class="vis-bul">&bull;&nbsp;<strong>Parents (Nour / Om Youssef): </strong>7-hour daily blind spot on bus arrival, meals, and naps; urgent notices buried under 60+ '<span dir="rtl">تم العلم، شكرًا</span>' replies; child privacy leaks.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>KG Teachers (Ms. Salma): </strong>Overwhelmed by manual paper notebooks, after-hours WhatsApp replies, and rigid K–12 grading tools built for exams—not 4-year-olds.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>School Owners & Principals: </strong>Rising compliance risk under MoETE Circular No. 19 (bus matron & pickup audits) and Egypt PDPL Law 151/2020 (sensitive child data).</p>
+<p class="vis-p"><strong class="navy">Signature Closing Line (On-Slide Takeaway): </strong>"Schools don't fail because teachers don't care—they fail because WhatsApp was never built for child safety or early childhood."</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">91 words (39.0s @ 140 WPM)</div>
+        </td>
+        <td class="note-r" style="width:79%;">
+          
+          <div class="script-txt">&ldquo;Early-childhood communication across Greater Cairo is broken. First, mothers like Nour rely on noisy WhatsApp groups where critical bus and behavior updates vanish under sixty-plus '<span dir="rtl">تم العلم، شكرًا</span>' replies and private child details leak. Second, KG teachers like Ms. Salma lose hours writing paper notebooks and answering after-hours messages, while rigid K–12 tools force exam percentages onto four-year-olds. Third, owners face rising risk under MoETE Circular 19 bus audits and Egypt's PDPL. Schools don't fail because teachers don't care—they fail because WhatsApp was never built for child safety or early childhood.&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">Final_Presentation_Outline.pdf (Slide 2 Visual &amp; Signature Closing Line); Final_Presentation_Outline_FINAL.docx (Slide 2); Main_Business_Plan.pdf (Tasks 1–3)</td>
+      </tr>
+    </table>
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-navy">
+          <span class="slide-title">SLIDE 3 — Our Solution &amp; Disciplined MVP Scope</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 0:50 (1:30 – 2:20)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong class="navy">Strict 5-Pillar Must-Have MVP Architecture Grid (Gap 4 Rebuilt): </strong>Equal-weight 5-pillar layout displaying ONLY Must-Have MVP features — NO Right-Side Phase 2–3 Roadmap Badge (Phase 2–3 Roadmap reserved exclusively for Slide 8):</p>
+<p class="vis-num"><strong>1. School-Code PDPL Login (QR Login & Arabic PDPL Consent): </strong>6-digit school-code / QR onboarding with explicit written Arabic guardian consent (under-15 Egypt PDPL compliance & guardian KYC).</p>
+<p class="vis-num"><strong>2. Attendance & Manual Bus Alerts: </strong>One-tap teacher attendance triggering instant 'Safe at School' alerts + manual bus milestones ('Boarded Bus', 'Arriving in 10 mins', 'Arrived Safely').</p>
+<p class="vis-num"><strong>3. Meal & Nap Tracker: </strong>5-second one-tap care buttons (Ate Full / Ate Half / Didn't Eat; Nap duration).</p>
+<p class="vis-num"><strong>4. Dynamic Grading Drop-Lowest: </strong>Pre-built UK EYFS (17 ELGs, Emerging/Expected), US 1–4 SBG, and 1–5 Star rubrics with Weighted Average & Drop-Lowest formulas.</p>
+<p class="vis-num"><strong>5. Parent Dashboard (Visual Progress Dashboard): </strong>Single Arabic screen for monthly attendance rate, daily meal/nap log, green smiley behavior trend, and academic milestone bars.</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">104 words (44.6s @ 140 WPM)</div>
+        </td>
+        <td class="note-r" style="width:79%;">
+          
+          <div class="script-txt">&ldquo;Our solution is an Arabic-first hub built exclusively for early-years realities—fast enough for Ms. Salma in ten seconds, calm enough for Nour in thirty. Through strict MoSCoW discipline, our lean MVP launches with exactly five equal Must-Have pillars: first, school-code QR login with built-in Arabic PDPL guardian consent; second, one-tap attendance and manual bus status alerts; third, five-second meal and nap logging; fourth, our academic wedge—Core Dynamic Grading templates for British EYFS seventeen Early Learning Goals, American one-to-four SBG, and one-to-five Star rubrics with a Drop-Lowest formula so one sick day never ruins a four-year-old's progress; and fifth, Nour's calm visual Arabic progress dashboard.&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">Final_Presentation_Outline_FINAL.docx (Slide 3); MVP_User_Journey_v2.docx (Strict 5 Must-Have Guardrail); Main_Business_Plan.pdf (Task 4 MoSCoW)</td>
+      </tr>
+    </table>
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-teal">
+          <span class="slide-title">SLIDE 4 — Live MVP Demo — A Day in Youssef's Life</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 1:10 (2:20 – 3:30)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong class="teal">LIVE INTERACTIVE MOBILE-WEB MVP WALKTHROUGH: </strong>Rehearse click-through to &lt; 65s (preserving a 5+ second load buffer; clickable high-fidelity slide backup ready).</p>
+<p class="vis-p"><strong class="navy">6-Step Walkthrough Strip (8:00 – 5:00) — Strictly the 5 Must-Have MVP Features Only (Gap 3b Aligned):</strong></p>
+<p class="vis-bul">&bull;&nbsp;<strong>Step 1 (8:00 — Onboarding): </strong>Nour enters her 6-digit school code / QR for guardian KYC &amp; taps explicit Arabic PDPL consent.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Step 2 (8:15 — Arrival): </strong>Ms. Salma taps 'Present' once → Nour receives an instant 'Safe at School' attendance alert only.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Step 3 (12:45 — Care Log): </strong>Ms. Salma logs full meal ('Ate Full') + 40-min nap in 5 seconds.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Step 4 (1:30 — Dynamic Grading): </strong>Ms. Salma logs 4/5 Stars (sharing/cooperation) + phonics proficiency; Drop-Lowest automatically removes last week's sick-day score, raising Youssef from 2.80 → 3.25 Proficient.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Step 5 (2:30 &amp; 2:55 — Dismissal): </strong>Manual bus milestones — 2:30 Boarded Bus and 2:55 Arriving in 10 mins (followed by 'Arrived Safely').</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Step 6 (5:00 — Evening Review): </strong>Nour opens her 30-second Arabic Progress Dashboard showing 96% attendance + green smiley trend (plus daily meal/nap summary &amp; milestone bars).</p>
+<p class="vis-p"><strong class="navy">MVP Guardrail Footer: </strong>Strictly the 5 Must-Have MVP features only — all Phase 2–3 items remain reserved exclusively for the Slide 8 Roadmap.</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">129 words (55.3s @ 140 WPM)<br/>(51.6s–59.5s @ 150–130)</div>
+        </td>
+        <td class="note-r" style="width:79%;">
+          
+          <div class="script-txt">&ldquo;Now let's walk live through a day in four-year-old Youssef's life using strictly our five Must-Have MVP features. At 8:00 AM, Nour signs in with her six-digit school code for guardian KYC and taps explicit Arabic PDPL consent. At 8:15 AM, Ms. Salma taps 'Present' once, sending Nour an instant 'Safe at School' alert—ending morning anxiety. At 12:45 PM, Ms. Salma logs a full meal and a 40-minute nap in five seconds. At 1:30 PM, she logs 4/5 Stars for sharing and cooperation plus phonics proficiency; Drop-Lowest removes last week's sick-day score, lifting Youssef from 2.80 to 3.25 Proficient. At 2:30 PM, Nour receives 'Boarded Bus,' and at 2:55 PM, 'Arriving in 10 mins.' At 5:00 PM, her 30-second Arabic dashboard shows 96% attendance and a green smiley trend.&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">MVP_User_Journey_v2.docx (6-Step 8:00–5:00 Walkthrough); Final_Presentation_Outline_FINAL.docx (Slide 4); Rehearsal_Evidence_Log_FINAL.doc (Slide 4 &amp; Table 4B)</td>
+      </tr>
+    </table>
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-navy">
+          <span class="slide-title">SLIDE 5 — Market Size — Egypt TAM, SAM &amp; SOM</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 0:50 (3:30 – 4:20)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong class="navy">Concentric Funnel Visual (Priced at EGP 150 / student / year):</strong></p>
+<p class="vis-bul">&bull;&nbsp;<strong>TAM: </strong>EGP 457.31M ARR — 3,048,762 nationwide early-childhood learners (1.28M MoETE KG + 1.76M MoSS Nurseries across 48,225 nurseries).</p>
+<p class="vis-bul">&bull;&nbsp;<strong>SAM (Full): </strong>EGP 87.60M ARR — 584,017 Greater Cairo Private KG (172.4k) + Cairo Nurseries (411.6k).</p>
+<p class="vis-bul">&bull;&nbsp;<strong>SAM (Urban Filter): </strong>EGP 56.73M ARR — 378,233 kids applying a strict 50% urban nursery filter.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>SOM (Year 3): </strong>EGP 3.75M ARR — 25,000 kids (100 Private KGs + 125 Play Schools; ~4.3% of full Cairo SAM).</p>
+<p class="vis-bul">&bull;&nbsp;<strong>SOM (+ Primary Upsell — Gap 1 Fixed): </strong>EGP 7.50M ARR — 50,000 students expanding into Primary Grades 1–6 across 50 partner campuses (50,000 × EGP 150 = EGP 7.50M; 50 campuses × 1,000 students × EGP 150 = EGP 7.50M).</p>
+<p class="vis-p"><strong>2 Structural Callout Badges: </strong>'24.87% Private KG Share (2.5× K–12 Avg)' | '54% of Private Students in Greater Cairo'.</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">103 words (44.1s @ 140 WPM)</div>
+        </td>
+        <td class="note-r" style="width:79%;">
+          
+          <div class="script-txt">&ldquo;Our market math uses verified 2025/2026 Egyptian government data at EGP 150 per student per year. Nationwide, Egypt counts 3.05 million early-childhood learners—1.28 million in MoETE Kindergartens plus 1.76 million in MoSS nurseries—an EGP 457.3 million TAM. Crucially, private enrollment surges to 24.87 percent in KG—two and a half times the K–12 average—and 54 percent of private students live in Greater Cairo. That builds an EGP 87.6 million SAM, or EGP 56.7 million with a strict 50 percent urban nursery filter. Our realistic three-year SOM—100 KGs and 125 nurseries, 25,000 kids—reaches EGP 3.75 million ARR, doubling to EGP 7.5 million with Primary upsells.&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">Main_Business_Plan.pdf (Sec. B: Market Size Summary Table); Financial_Model_EGP150_FINAL.docx (Sec. 2); Final_Presentation_Outline_FINAL.docx (Slide 5)</td>
+      </tr>
+    </table>
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-navy">
+          <span class="slide-title">SLIDE 6 — Competitive Landscape &amp; Our Regulatory Moat</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 0:55 (4:20 – 5:15)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong class="navy">Top Half — Crisp 5-Competitor Benchmark Grid (Rows: Price, Features, Target Users, User Reviews / Gaps):</strong></p>
+<p class="vis-bul">&bull;&nbsp;<strong>Our Platform: </strong>EGP 150/yr B2B (EGP 0 parents) | Arabic-first, Bus Alerts, Meal/Nap, EYFS/SBG Grading, Egypt PDPL Cloud.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>WhatsApp Groups: </strong>Free | Chaotic chat, zero structure, child privacy leaks, buried updates.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Brightwheel: </strong>$36–$120/yr USD (11×–38× more) | English-first, US servers (PDPL risk), no read receipts.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>ClassDojo: </strong>Free base + $69.99/yr parent paywall | Parent paywall backlash, gamified avatars, weak KG ops.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Seesaw: </strong>Paid USD | Android crashes (3.2★–4.1★ Play Store), broken sibling switching, English-first.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Local Apps (Skolera / LumiNest): </strong>Varying EGP | Siloed between heavy K–12 LMS (Skolera) and basic nursery reports (LumiNest).</p>
+<p class="vis-p"><strong class="navy">Bottom Half — 2 Legal Shield Icons + NTRA Badge: </strong>'Egypt PDPL Law 151/2020 (Enforced Nov 2026)' | 'MoETE Circular No. 19 (Nov 2025)' | 'NTRA Software-First Bus Workflow (Zero Hardware Import)'.</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">113 words (48.4s @ 140 WPM)</div>
+        </td>
+        <td class="note-r" style="width:79%;">
+          
+          <div class="script-txt">&ldquo;Our five-competitor benchmark grid exposes clear local whitespace. WhatsApp is chaotic and leaks privacy. Brightwheel costs eleven to thirty-eight times more in US dollars on US servers. ClassDojo angers families with a $69.99 annual parent paywall. Seesaw suffers Android crashes—3.2 to 4.1 stars on Play—and broken sibling switching. Local apps like Skolera and LumiNest stay siloed between heavy K–12 LMS and basic nursery reports. Now add our regulatory moat. Egypt's PDPL, enforced November 2026, classifies child data as Sensitive Personal Data requiring local Egypt cloud hosting and written Arabic guardian consent—blocking US clouds. Meanwhile, MoETE Circular 19 mandates bus matron audits, and our software-first mobile bus workflow bypasses NTRA's GPS hardware import ban.&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">Final_Presentation_Outline_FINAL.docx (Slide 6); Main_Business_Plan.pdf (Task 2 SWOT &amp; Task 3: Expanded 5-Competitor Benchmark Grid)</td>
+      </tr>
+    </table>
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-navy">
+          <span class="slide-title">SLIDE 7 — Business Model &amp; Go-to-Market Strategy</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 1:00 (5:15 – 6:15)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong class="navy">Left Half — Unit Economics Strip &amp; BMC Highlights:</strong></p>
+<p class="vis-bul">&bull;&nbsp;<strong>B2B Pricing: </strong>EGP 150 / Student / Year B2B (~EGP 12.50/mo; &lt;0.5% of private tuition).</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Parent Pricing: </strong>EGP 0 Forever for Parents (100% compliant with MoETE Decree No. 420 ban on parent surcharges).</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Primary Upsell: </strong>5× Campus Upsell (KG → Primary Grades 1–6 expansion at negligible incremental CAC).</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Margin Protection: </strong>Free push alerts first → WhatsApp Business API ($0.0135/msg) → A2P SMS ($0.028–$0.035/msg) emergency fallback only (83.8% Unit CM; 10.4x CM LTV:CAC).</p>
+<p class="vis-p"><strong class="navy">Right Half — 4-Step Greater Cairo Pilot Funnel:</strong></p>
+<p class="vis-num"><strong>1. Beachhead: </strong>2–3 private KG schools + 3–5 licensed nurseries in New Cairo, Sheikh Zayed &amp; Maadi.</p>
+<p class="vis-num"><strong>2. Acquisition: </strong>15-min Circular-19 safety demos → risk-free Free First Term Pilot.</p>
+<p class="vis-num"><strong>3. Funnel Risk Mitigation: </strong>Week-1 school-gate onboarding ambassador + QR notebook stickers (beats parent drop-off).</p>
+<p class="vis-num"><strong>4. North-Star KPI: </strong>≥60% Weekly Active Parents (WAP) by Week 4 → Paid Annual Contract.</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">128 words (54.9s @ 140 WPM)</div>
+        </td>
+        <td class="note-r" style="width:79%;">
+          
+          <div class="script-txt">&ldquo;Our business model removes purchasing friction for Egyptian schools. At EGP 150 per student per year—under half a percent of tuition—schools pay annually while parents pay zero, staying fully compliant with MoETE Decree 420. Expanding from KG into Primary Grades 1 to 6 multiplies campus revenue fivefold with minimal added acquisition cost. To protect margins, we prioritize free push alerts and reserve $0.0135 WhatsApp API messages strictly as fallback. Our Cairo beachhead targets two to three private KG schools and three to five licensed nurseries in New Cairo, Sheikh Zayed, and Maadi—won via Circular 19 safety demos and a Free First Term Pilot. We beat parent activation drop-off with a Week-One school-gate ambassador and QR notebook stickers, converting pilots at 60 percent Weekly Active Parents by Week Four.&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">Final_Presentation_Outline_FINAL.docx (Slide 7); Main_Business_Plan.pdf (Task 1 BMC &amp; Task 6 GTM); 1_Page_GTM_Plan_FINAL.docx; Financial_Model_EGP150_FINAL.docx</td>
+      </tr>
+    </table>
+    <table class="card-tbl" cellspacing="0" cellpadding="0">
+      <tr class="no-split">
+        <td colspan="2" class="slide-hdr-navy">
+          <span class="slide-title">SLIDE 8 — SWOT Readiness, Roadmap &amp; The Ask</span>
+          <span class="slide-dur">&nbsp;&nbsp;|&nbsp;&nbsp;Duration: 0:45 (6:15 – 7:00)</span>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Visual / On-Slide Elements</td>
+        <td class="val-cell" style="width:79%;"><p class="vis-p"><strong class="navy">Top Strip — SWOT Pre-Emption: </strong>Teacher Friction → 10-second one-tap logs | WhatsApp Inertia → Free-Term Pilots &amp; Week-1 Gate Ambassadors.</p>
+<p class="vis-p"><strong class="navy">Middle — Clean 3-Phase Horizontal Roadmap Timeline:</strong></p>
+<p class="vis-bul">&bull;&nbsp;<strong>Phase 1 (Live MVP Today): </strong>5 Must-Haves (School-Code PDPL Login, Attendance &amp; Manual Bus Alerts, Meal &amp; Nap Tracker, Dynamic Grading Drop-Lowest, Parent Dashboard).</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Phase 2 (Commercial Launch — Roadmap): </strong>Live Software-First Matron Bus GPS, Private Issue Tags (#Behavior_Youssef), Full Drag-and-Drop Grading Builder, Emergency Broadcasts.</p>
+<p class="vis-bul">&bull;&nbsp;<strong>Phase 3 (Scale &amp; Upsell — Roadmap): </strong>Private Daily Photo/Video Feed, AI School FAQ Assistant, EGP Tuition &amp; InstaPay Fee Tracker.</p>
+<p class="vis-p"><strong class="navy">Bottom Banner (Bold Dark Navy) — THE ASK + Team Contact QR Code: </strong>1) Warm introductions to 3 Greater Cairo private school/nursery principals for our Free First Term Pilot | 2) Advisory/seed support (EGP 1.0M–1.25M buffer) to finalize PDPC Sensitive Data registration.</p></td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">
+          <div>Speaker Notes<br/>(Verbatim)</div>
+          <div class="wc-meta">91 words (39.0s @ 140 WPM)</div>
+        </td>
+        <td class="note-r" style="width:79%;">
+          
+          <div class="script-txt">&ldquo;We pre-empt our top SWOT risks: ten-second one-tap logs remove teacher friction, while free-term pilots and gate ambassadors break WhatsApp inertia. Our five-pillar MVP is live today; Phase Two adds bus GPS, issue tags, and drag-and-drop grading; Phase Three adds photo feeds and InstaPay. Today, we ask for warm introductions to three Greater Cairo school or nursery principals for our free pilot, plus advisory or seed support to finalize PDPC Sensitive Data registration. One Arabic-first app, zero WhatsApp chaos, and total peace of mind for every mother in Egypt. Thank you!&rdquo;</div>
+        </td>
+      </tr>
+      <tr class="no-split">
+        <td class="lbl-cell" style="width:21%;">Data Source</td>
+        <td class="src-cell" style="width:79%;">Final_Presentation_Outline_FINAL.docx (Slide 8); Main_Business_Plan.pdf (Tasks 2 &amp; 4); Rehearsal_Evidence_Log_FINAL.doc (Slide 8)</td>
+      </tr>
+    </table>
+
+<!-- SECTION 3: REHEARSAL PROTOCOL -->
+<h2 class="sec-hdr">3. Mandatory Rehearsal &amp; Time-Recovery Protocol</h2>
+<p class="proto-p">&bull;&nbsp;<strong class="navy">Two Full Timed Runs:</strong> Practice all 8 slides out loud at least twice with a live stopwatch before pitching to judges.</p>
+<p class="proto-p">&bull;&nbsp;<strong class="navy">Dedicated Timekeeper Cues:</strong> Seat one teammate in the front row flashing silent cues at 3:30 (halfway — end of Slide 4) and 6:15 (final slide — 45 seconds left).</p>
+<p class="proto-p">&bull;&nbsp;<strong class="navy">Isolate the Live Demo (Slide 4):</strong> Rehearse the 6-step mobile-web click-through separately until under 65 seconds, preserving a 5+ second loading buffer; keep a clickable high-fidelity slide backup ready in case Wi-Fi drops.</p>
+<p class="proto-p">&bull;&nbsp;<strong class="navy">Optional Live Recovery Contingency (Standing Trim No Longer Required):</strong> Because Slide 1 now uses the D7-updated 108-word master script (46.3s @ 140 WPM / 43.2s @ 150 WPM, fitting 0:45 cleanly at 144+ WPM), trimming 15 seconds from Slide 2 or Slide 6 is no longer required as a standing rule—retain it strictly as a live contingency if unexpected stage lag puts you 15 seconds behind entering Slide 5.</p>
+
+<!-- SECTION 4: CHANGE LOG v2 -->
+<h2 class="sec-hdr">4. 4-Point Audit Verification &amp; Change Log v2</h2>
+<table class="data-tbl" cellspacing="0" cellpadding="0">
+  <thead>
+    <tr class="no-split">
+      <th style="width:11%;">Gap #</th>
+      <th style="width:21%; text-align:left;">Where It Was (Slide + Section)</th>
+      <th style="width:28%; text-align:left;">Source File + Section Proving Fix</th>
+      <th style="width:40%; text-align:left;">What Was Changed &amp; Verified</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="no-split"><td class="c bold navy">GAP 1</td><td class="l">Slide 5 — Visual / On-Slide Elements (SOM + Primary Upsell bullet)</td><td class="l src-wrap">Main_Business_Plan.pdf (Sec. B Market Size Summary Table); Financial_Model_EGP150_FINAL.docx (Sec. 2); Final_Presentation_Outline_FINAL.docx (Slide 5)</td><td class="l">Changed '75,000 students' to '50,000 students' with explicit arithmetic: 50,000 × EGP 150 = EGP 7.50M (50 campuses × 1,000 students × EGP 150 = EGP 7.50M ARR). Zero occurrences of '75,000' remain.</td></tr>
+<tr class="alt no-split"><td class="c bold navy">GAP 3a</td><td class="l">Slide 2 — Visual / On-Slide Elements &amp; Speaker Notes</td><td class="l src-wrap">Final_Presentation_Outline.pdf (Slide 2 Visual &amp; Signature Closing Line); Final_Presentation_Outline_FINAL.docx (Slide 2)</td><td class="l">Restored verbatim phone mockup of a noisy Arabic WhatsApp group buried under 60+ '<span dir="rtl">تم العلم، شكرًا</span>' replies + 3 bold pain icons (WhatsApp Chaos, Zero Bus Visibility, Exposed Behavioral Issues) AND restored the exact closing line: "Schools don't fail because teachers don't care—they fail because WhatsApp was never built for child safety or early childhood." (91 words).</td></tr>
+<tr class="no-split"><td class="c bold navy">GAP 3b</td><td class="l">Slide 4 — Visual / On-Slide Elements &amp; Speaker Notes (6-Step Walkthrough)</td><td class="l src-wrap">MVP_User_Journey_v2.docx (6-Step 8:00–5:00 Walkthrough); Final_Presentation_Outline_FINAL.docx (Slide 4); Rehearsal_Evidence_Log_FINAL.doc (Table 4B)</td><td class="l">Aligned every timestamp & metric back to source: 8:00 school-code KYC + PDPL consent; 8:15 'Safe at School' attendance alert only; 12:45 full meal + 40-min nap; 1:30 4/5 Stars + phonics with Drop-Lowest lifting 2.80 → 3.25 Proficient; 2:30 Boarded Bus & 2:55 Arriving in 10 mins; 5:00 dashboard showing 96% attendance + green smiley trend. Removed all drift values (12:30 PM, 45-min nap, 1:45 PM, Monday's sick day). Preserved <65s buffer (129 words: 55.3s @ 140 WPM).</td></tr>
+<tr class="alt no-split"><td class="c bold navy">GAP 4</td><td class="l">Slide 3 — Visual / On-Slide Elements &amp; Speaker Notes</td><td class="l src-wrap">Final_Presentation_Outline_FINAL.docx (Slide 3); MVP_User_Journey_v2.docx (Scope Guardrail — Strictly 5 Must-Have Features Only); Main_Business_Plan.pdf (Task 4 MoSCoW)</td><td class="l">Rebuilt Slide 3 as a strict 5-Pillar Must-Have MVP grid with equal weight (1. School-Code PDPL Login, 2. Attendance & Manual Bus Alerts, 3. Meal & Nap Tracker, 4. Dynamic Grading Drop-Lowest, 5. Parent Dashboard). Removed the Right-Side Phase 2–3 Roadmap Badge and Phase 2–3 feature listings from Slide 3 so Phase 2–3 appears on Slide 8 only (104 words).</td></tr>
+<tr class="no-split"><td class="c bold navy">GAP 5 (part)</td><td class="l">Slide 1 — Speaker Notes (Verbatim) + Master Script Callout Box</td><td class="l src-wrap">Rehearsal_Evidence_Log_FINAL.doc (Sec. 6, Slide 1); Final_Presentation_Outline_FINAL.docx (Slide 1); Main_Business_Plan.pdf (Task 5 &amp; Sec. B)</td><td class="l">Synchronized Slide 1 Speaker Notes to the unified master script labeled 'UNIFIED SLIDE 1 SCRIPT — MASTER VERSION' (originally 103 words / 44.1s @ 140 WPM in v2; updated under D7 in v3 to 108 words / 46.3s @ 140 WPM, raising 8-slide total from 862 to 867 words).</td></tr>
+  </tbody>
+</table>
+
+<!-- SECTION 5: DOUBLE-CHECK CHECKLIST v2 -->
+<h2 class="sec-hdr">5. Double-Check Checklist v2 &amp; Cross-Deliverable Final Status</h2>
+<table class="data-tbl" cellspacing="0" cellpadding="0">
+  <thead>
+    <tr class="no-split">
+      <th style="width:22%; text-align:left;">Check Item</th>
+      <th style="width:29%; text-align:left;">Requirement / Guardrail</th>
+      <th style="width:39%; text-align:left;">Verification Evidence</th>
+      <th style="width:10%;">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="no-split"><td class="l bold navy">(a) GAP 1 — Slide 5 Headcount &amp; Math</td><td class="l">Reads '50,000 students' with '50,000 × EGP 150 = EGP 7.50M' (50 campuses × 1,000 students × EGP 150 = EGP 7.50M); zero '75,000'</td><td class="l">Verified on Slide 5 Visuals &amp; Change Log v2; zero occurrences of '75,000' anywhere on Slide 5.</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="alt no-split"><td class="l bold navy">(b) GAP 3a — Slide 2 Mockup &amp; Closing Line</td><td class="l">Phone mockup '60+ <span dir="rtl">تم العلم، شكرًا</span> replies' + 3 pain icons AND exact closing line restored verbatim</td><td class="l">Verified verbatim on Slide 2 Visuals &amp; 91-word Speaker Notes (period after Egypt's PDPL verified under D4).</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="no-split"><td class="l bold navy">(c) GAP 3b — Slide 4 Demo Alignment</td><td class="l">Exact match: 8:00 / 8:15 / 12:45 / 40-min nap / 1:30 / 4/5 Stars / 2.80 → 3.25 Proficient / 2:30 Boarded Bus / 2:55 Arriving in 10 mins / 96% attendance / 5:00</td><td class="l">All 11 exact markers verified on Slide 4 Visuals &amp; 129-word Speaker Notes (55.3s @ 140 WPM &lt; 65s buffer).</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="alt no-split"><td class="l bold navy">(d) GAP 4 — Slide 3 Strict 5-Pillar Grid</td><td class="l">Strict 5-pillar Must-Have MVP grid with equal weight and NO right-side Phase 2–3 badge</td><td class="l">All 5 Must-Have pillars verified on Slide 3; zero Phase 2–3 badge on Slide 3; roadmap on Slide 8 only (104 words).</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="no-split"><td class="l bold navy">(e) GAP 5 — Unified Slide 1 Script &amp; Rehearsal Sync (D1 Softened)</td><td class="l">108 / 91 / 104 / 129 / 103 / 113 / 128 / 91 = 867 words total (after D7 Slide 1 edit); Rehearsal Log sync requires PDPL parity</td><td class="l">REHEARSAL SYNC PENDING — Rehearsal_Evidence_Log_FINAL.doc still uses 'PDPI'; sync will read 100% once Prompt F1 is applied to the Rehearsal Log.</td><td class="c"><span class="badge-pend">PENDING</span></td></tr>
+<tr class="alt no-split"><td class="l bold navy">Global Rule — 7:00 / 420s Exact Timing</td><td class="l">0:45 + 0:45 + 0:50 + 1:10 + 0:50 + 0:55 + 1:00 + 0:45 = 420 seconds exact across all pitch files</td><td class="l">Verified 420s exact with 3:30 halfway cue, 6:15 final cue, and Slides 6–8 timing preserved.</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="no-split"><td class="l bold navy">Cross-Deliverable Final Sync (D1 Guardrail)</td><td class="l">Do not claim full 6-file zero-gap completion until the 4 missing FINAL files exist and Prompt F1 is applied to the Rehearsal Log</td><td class="l">Completion claim withheld per D1 pending finalization of the 4 missing FINAL files and Rehearsal Log PDPL sync.</td><td class="c"><span class="badge-pend">PENDING</span></td></tr>
+  </tbody>
+</table>
+
+<!-- SECTION 6: CHANGE LOG v3 -->
+<h2 class="sec-hdr">6. Change Log v3 (Targeted Audit Fixes D1–D7)</h2>
+<table class="data-tbl" cellspacing="0" cellpadding="0">
+  <thead>
+    <tr class="no-split">
+      <th style="width:8%;">Fix #</th>
+      <th style="width:22%; text-align:left;">Where It Was</th>
+      <th style="width:28%; text-align:left;">Audit Requirement (D1–D7)</th>
+      <th style="width:42%; text-align:left;">What Was Changed &amp; Verified (v3)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="no-split"><td class="c bold navy">D1</td><td class="l">Page 1 Section 1 TOTAL Row ('Audit Status'), Section 5 Checklist Row (e), Section 5 Final Sync Row &amp; Bottom Banner</td><td class="l">D1 — Soften legacy Page 1 rehearsal-sync label and Section 5 (e); withhold the full cross-deliverable zero-gap completion claim until the 4 missing FINAL files exist</td><td class="l">Replaced the legacy Page 1 rehearsal-sync badge and updated Section 5 Double-Check (e) verbatim to: "REHEARSAL SYNC PENDING — Rehearsal_Evidence_Log_FINAL.doc still uses 'PDPI'; sync will read 100% once Prompt F1 is applied to the Rehearsal Log." Removed the premature completion claim from Section 5 and the closing banner.</td></tr>
+<tr class="alt no-split"><td class="c bold navy">D2</td><td class="l">Slide 8 — Visual / On-Slide Elements (Top Strip)</td><td class="l">D2 — Standardize Slide 8 Visual SWOT heading spelling to 'SWOT Pre-Emption'</td><td class="l">Verified Slide 8 Top Strip reads 'SWOT Pre-Emption' with zero legacy spelling typos anywhere in the document.</td></tr>
+<tr class="no-split"><td class="c bold navy">D3</td><td class="l">Section 4 — Change Log v2 (Source File + Section Proving Fix column)</td><td class="l">D3 — Standardize all 4+ Section 4 Word citations to 'Final_Presentation_Outline_FINAL.docx' and the PDF citation to 'Final_Presentation_Outline.pdf' (eliminating broken/truncated filename strings)</td><td class="l">Standardized all Section 4 references to clean 'Final_Presentation_Outline_FINAL.docx' (5 rows) and 'Final_Presentation_Outline.pdf' (GAP 3a) with non-breaking filename formatting; verified zero broken or truncated outline filenames anywhere in the file.</td></tr>
+<tr class="alt no-split"><td class="c bold navy">D4</td><td class="l">Slide 2 — Speaker Notes (Verbatim)</td><td class="l">D4 — Insert a period after "Egypt's PDPL" before "Schools don't fail..."</td><td class="l">Verified exact punctuation: "…under MoETE Circular 19 bus audits and Egypt's PDPL. Schools don't fail because teachers don't care—they fail because WhatsApp was never built for child safety or early childhood." (91 words / 39.0s @ 140 WPM preserved).</td></tr>
+<tr class="no-split"><td class="c bold navy">D5</td><td class="l">Slide 3 &amp; Slide 4 — Data Source rows (plus Section 4 reference consistency)</td><td class="l">D5 — Standardize Slide 4 Data Source to 'Rehearsal_Evidence_Log_FINAL.doc' (.doc extension) and Slide 3 &amp; 4 Data Sources to 'MVP_User_Journey_v2.docx' (unless team confirms v3 exists)</td><td class="l">Confirmed Slide 4 Data Source reads 'Rehearsal_Evidence_Log_FINAL.doc' (zero '.docx' references to Rehearsal Log anywhere). Standardized Slide 3 and Slide 4 Data Sources (and aligned Section 4 citations) to 'MVP_User_Journey_v2.docx' per D5. (Audit note: a v3 copy of MVP_User_Journey exists in the project Drive folder — revert to v3 only if the team explicitly confirms v3 as the canonical submission copy.)</td></tr>
+<tr class="alt no-split"><td class="c bold navy">D6</td><td class="l">Page 1 — Top Banner Table (Audit Status field)</td><td class="l">D6 — Update Audit Status from 'GAPS 1, 3a, 3b, 4 &amp; SLIDE 1 SCRIPT CLOSED' to explicit remaining-items string</td><td class="l">Updated Page 1 Audit Status verbatim to: "GAPS 1, 3a, 3b, 4 &amp; SLIDE 1 SCRIPT CLOSED — REMAINING: D1 (Rehearsal Log PDPI sync), D2–D5 (internal polish), D6 (4 FINAL files pending)."</td></tr>
+<tr class="no-split"><td class="c bold navy">D7</td><td class="l">Slide 1 Speaker Notes, Master Script Callout Box, Page 1 Metadata Table, Section 1 Word-Count Table &amp; Section 3 Recovery Note</td><td class="l">D7 — Expand Slide 1 partner-site phrase to 'across 225 partner sites — 100 KGs and 125 nurseries'; recount Slide 1 words and update label &amp; Section 1 total to match</td><td class="l">Applied exact string replacement in Slide 1 script (both Master Box and Slide 1 card). Programmatic recount: replacing the prior 4-word campus phrase with 9 spoken words + 1 standalone em-dash ('across 225 partner sites — 100 KGs and 125 nurseries') yields a net +5 spoken words: 103 + 5 = 108 words (46.3s @ 140 WPM; 43.2s @ 150 WPM; 109 raw whitespace tokens including standalone '—'; 110 MS Word em-dash-split words) — NOT 106. Updated Slide 1 label to '108 words / 46.3s @ 140 WPM' and Section 1 total to 867 words (371.6s @ 140 WPM) while keeping all slide durations at 7:00 / 420s exact.</td></tr>
+  </tbody>
+</table>
+
+<!-- SECTION 7: DOUBLE-CHECK CHECKLIST v3 -->
+<h2 class="sec-hdr">7. Double-Check Checklist v3</h2>
+<table class="data-tbl" cellspacing="0" cellpadding="0">
+  <thead>
+    <tr class="no-split">
+      <th style="width:22%; text-align:left;">Check Item (v3)</th>
+      <th style="width:29%; text-align:left;">Verification Requirement</th>
+      <th style="width:39%; text-align:left;">Verification Evidence</th>
+      <th style="width:10%;">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="no-split"><td class="l bold navy">D1 — Rehearsal Sync &amp; No Premature Completion Claim</td><td class="l">Page 1 TOTAL Audit Status and Section 5 (e) read exact D1 pending string; zero occurrences of premature cross-deliverable zero-gap completion claim</td><td class="l">Verified exact D1 string in both Page 1 Section 1 TOTAL row and Section 5 Checklist row (e); programmatic scan confirms 0 occurrences of the forbidden completion claim.</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="alt no-split"><td class="l bold navy">D2 — Slide 8 SWOT Spelling</td><td class="l">Slide 8 Visual reads 'SWOT Pre-Emption' with zero legacy spelling typos</td><td class="l">Verified Slide 8 Top Strip = 'SWOT Pre-Emption'; global scan confirms 0 legacy spelling typos.</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="no-split"><td class="l bold navy">D3 — Section 4 Clean Filenames</td><td class="l">All Section 4 citations read 'Final_Presentation_Outline_FINAL.docx' and 'Final_Presentation_Outline.pdf' with zero broken/truncated filenames</td><td class="l">Global scan confirms 0 broken/truncated outline filenames anywhere in the document; all 5 Section 4 rows cite 'Final_Presentation_Outline_FINAL.docx' and GAP 3a cites 'Final_Presentation_Outline.pdf'.</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="alt no-split"><td class="l bold navy">D4 — Slide 2 Speaker Notes Period</td><td class="l">Slide 2 Speaker Notes includes period after "Egypt's PDPL." before "Schools don't fail..."</td><td class="l">Verified exact substring "under MoETE Circular 19 bus audits and Egypt's PDPL. Schools don't fail because teachers don't care—they fail because WhatsApp was never built for child safety or early childhood." (91 words unchanged).</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="no-split"><td class="l bold navy">D5 — Data Source Rows</td><td class="l">Slide 4 Data Source uses 'Rehearsal_Evidence_Log_FINAL.doc'; Slide 3 &amp; Slide 4 Data Sources use 'MVP_User_Journey_v2.docx'</td><td class="l">Verified 'Rehearsal_Evidence_Log_FINAL.doc' on Slide 4 (0 wrong .docx extensions globally); verified 'MVP_User_Journey_v2.docx' on Slides 3 &amp; 4.</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="alt no-split"><td class="l bold navy">D6 — Page 1 Audit Status</td><td class="l">Page 1 top table Audit Status reads exact D6 string with remaining items D1, D2–D5, and D6</td><td class="l">Verified verbatim match on Page 1 Banner Table: "GAPS 1, 3a, 3b, 4 &amp; SLIDE 1 SCRIPT CLOSED — REMAINING: D1 (Rehearsal Log PDPI sync), D2–D5 (internal polish), D6 (4 FINAL files pending)."</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="no-split"><td class="l bold navy">D7 — Slide 1 Script &amp; Recounted Totals</td><td class="l">Slide 1 reads 'across 225 partner sites — 100 KGs and 125 nurseries'; Slide 1 word count accurately recounted and synchronized with Section 1 total</td><td class="l">Verified exact phrase in Master Box &amp; Slide 1 card (0 legacy campus phrases globally); recounted to 108 spoken words / 46.3s @ 140 WPM (43.2s @ 150 WPM); Section 1 total updated to 867 words (371.6s @ 140 WPM); Slides 2–8 word counts &amp; 7:00 (420s) timing untouched.</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+<tr class="alt no-split"><td class="l bold navy">Governance Tables &amp; Output Filename</td><td class="l">Output saved as Full_8_Slide_Pitch_Deck_Content_FINAL_v3.doc with Change Log v3 and Double-Check Checklist v3</td><td class="l">Verified clean Word-compatible .doc file with repeating headers, non-splitting rows, UTF-8 Arabic RTL support, Change Log v3 (Sec. 6), and Double-Check Checklist v3 (Sec. 7).</td><td class="c"><span class="badge-pass">PASS</span></td></tr>
+  </tbody>
+</table>
+
+<div class="status-box">
+  <div>DECK v3 COMPLETE — D1–D7 DONE</div>
+  <div class="status-sub">Cross-deliverable final completion remains pending Prompt F1 (Rehearsal Log PDPL sync) and creation of the 4 missing FINAL deliverables.</div>
+</div>
+
+<!-- WORD HEADER & FOOTER DEFINITIONS -->
+<table id="hrdftrtbl" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td>
+      <div style="mso-element:header" id="h1">
+        <p class="MsoHeader" style="text-align:right;">
+          Full_8_Slide_Pitch_Deck_Content_FINAL_v3.doc &nbsp;|&nbsp; Audited 8-Slide Pitch Deck &amp; v3 Review Record (867 Words / 7:00 Exact)
+        </p>
+      </div>
+    </td>
+    <td>
+      <div style="mso-element:footer" id="f1">
+        <p class="MsoFooter" style="text-align:center;">
+          Egypt Play School &amp; KG Arabic-First B2B SaaS &nbsp;|&nbsp; D1–D7 Audit Polish Applied (v3) &nbsp;|&nbsp;
+          Page <span style="mso-field-code:' PAGE '"></span> of <span style="mso-field-code:' NUMPAGES '"></span>
+        </p>
+      </div>
+    </td>
+  </tr>
+</table>
+
+</div>
+</body>
+</html>
