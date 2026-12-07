@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var BRAND = { en: 'Rafeeq', ar: 'رفيق' };
+  var BRAND = { en: '3aml eh', ar: 'عامل ايه' };
 
   function makeInitialStudents() {
     return [
@@ -108,7 +108,8 @@
       workdayEnded: false,
       dayLog: [],
       unreadLogCount: 0,
-      autoPlaying: false
+      autoPlaying: false,
+      shortDemo: false
     };
   }
 
@@ -170,10 +171,12 @@
     var lang = state.lang;
     var viewMode = state.viewMode;
     var mobileRole = state.mobileRole;
+    var shortDemo = state.shortDemo;
     state = createBaseState();
     state.lang = lang;
     state.viewMode = viewMode;
     state.mobileRole = mobileRole;
+    state.shortDemo = shortDemo;
     state.step = stepNum;
 
     var y = getYoussef();
@@ -238,6 +241,9 @@
     var mode = params.get('mode');
     if (mode === 'teacher' || mode === 'parent' || mode === 'dual') {
       state.viewMode = mode;
+    }
+    if (params.get('demo') === 'short') {
+      state.shortDemo = true;
     }
     var st = parseInt(params.get('step'), 10);
     if (st >= 1 && st <= 6) {
@@ -595,10 +601,10 @@
         '<div style="font-size:13px;font-weight:800;color:var(--navy);margin-bottom:7px;display:flex;align-items:center;gap:6px;">' +
           '<i data-lucide="lock" style="width:15px;height:15px;color:var(--teal);"></i><span>' + t('p_pdpl_title') + '</span>' +
         '</div>' +
-        '<div class="consent-row' + (state.kyc.pdplConsent ? ' is-checked' : '') + '" data-action="toggle-pdpl" role="checkbox" aria-checked="' + state.kyc.pdplConsent + '" tabindex="0">' +
+        '<button type="button" class="consent-row' + (state.kyc.pdplConsent ? ' is-checked' : '') + '" data-action="toggle-pdpl" aria-pressed="' + state.kyc.pdplConsent + '">' +
           '<span class="consent-box"><i data-lucide="check"></i></span>' +
           '<span>' + t('p_pdpl_text') + '</span>' +
-        '</div>' +
+        '</button>' +
         (state.kyc.pdplConsent ? '<div style="font-size:11px;font-weight:800;color:var(--teal);margin-top:5px;margin-inline-start:30px;">' + t('p_pdpl_ts') + ' ✓</div>' : '') +
         '<button type="button" class="privacy-link-btn" data-action="open-privacy-sheet">' + t('p_privacy_link') + '</button>' +
       '</div>' +
@@ -652,7 +658,10 @@
 
     return (
       '<button type="button" class="' + pushClass + '" data-action="set-parent-tab" data-tab="log" style="width:100%;text-align:start;cursor:pointer;">' +
-        '<div class="push-head"><i data-lucide="bell" style="width:13px;height:13px;"></i><span>' + t('p_push_title') + '</span></div>' +
+        '<div class="push-head" style="justify-content:space-between;">' +
+          '<span style="display:inline-flex;align-items:center;gap:5px;"><i data-lucide="bell" style="width:13px;height:13px;"></i><span>' + t('p_push_title') + '</span></span>' +
+          '<span class="sim-chip">' + t('sim_badge') + '</span>' +
+        '</div>' +
         '<div class="push-text">' + pushText + '</div>' +
       '</button>' +
 
@@ -809,8 +818,9 @@
       '<div class="toast-host" id="pToastHost"></div>' +
       '<div class="sheet-backdrop" id="pSheetBackdrop" data-action="close-sheet"><div class="bottom-sheet" id="pBottomSheet"></div></div>' +
       '<div class="qr-overlay" id="pQrOverlay">' +
-        '<div style="width:100%;display:flex;justify-content:space-between;align-items:center;">' +
+        '<div style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:6px;">' +
           '<span style="font-weight:800;">' + t('brand_name') + '</span>' +
+          '<span class="sim-chip">' + t('sim_qr_badge') + '</span>' +
           '<button type="button" class="topbar-pill" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.4);" data-action="close-qr">' + t('p_qr_cancel') + '</button>' +
         '</div>' +
         '<div class="qr-viewfinder"><div class="qr-corner tl"></div><div class="qr-corner tr"></div><div class="qr-corner bl"></div><div class="qr-corner br"></div><div class="qr-scan-line"></div><i data-lucide="qr-code" style="width:96px;height:96px;color:rgba(255,255,255,0.25);"></i></div>' +
@@ -855,8 +865,9 @@
     ['autoPlayBtn', 'stageAutoPlayBtn'].forEach(function (id) {
       var btn = document.getElementById(id);
       if (btn) {
+        var playLbl = state.shortDemo ? t('autoplay_short_btn') : t('autoplay_btn');
         btn.innerHTML = '<i data-lucide="' + (state.autoPlaying ? 'x' : 'play') + '"></i><span>' +
-          (state.autoPlaying ? t('autoplay_stop') : t('autoplay_btn')) + '</span>';
+          (state.autoPlaying ? t('autoplay_stop') : playLbl) + '</span>';
       }
     });
 
@@ -896,7 +907,7 @@
     if (!host) return;
     var el = document.createElement('div');
     el.className = 'toast';
-    el.textContent = msg;
+    el.innerHTML = msg + ' <span class="sim-chip" style="margin-inline-start:6px;">' + t('sim_badge') + '</span>';
     host.appendChild(el);
     setTimeout(function () { el.remove(); }, 2200);
   }
@@ -992,21 +1003,58 @@
       renderAll();
       return;
     }
+    var seq = state.shortDemo ? [2, 3, 4, 5, 6] : [1, 2, 3, 4, 5, 6];
+    var intervalMs = state.shortDemo ? 6500 : 2200;
+    var seqPos = 0;
+
     state.autoPlaying = true;
-    applyStepPreset(1);
+    applyStepPreset(seq[0]);
     state.autoPlaying = true;
+    triggerSyncPulse();
     renderAll();
+
     autoPlayTimer = setInterval(function () {
-      if (state.step >= 6) {
+      seqPos += 1;
+      if (seqPos >= seq.length) {
         stopAutoPlay();
         renderAll();
         return;
       }
-      applyStepPreset(state.step + 1);
+      applyStepPreset(seq[seqPos]);
       state.autoPlaying = true;
       triggerSyncPulse();
       renderAll();
-    }, 2200);
+    }, intervalMs);
+  }
+
+  function openRealSimModal() {
+    var bd = document.getElementById('realSimBackdrop');
+    var modal = document.getElementById('realSimModal');
+    if (!bd || !modal) return;
+    modal.innerHTML =
+      '<div class="real-sim-head">' +
+        '<div>' +
+          '<h3 id="realSimTitle" style="margin:0 0 4px;font-size:18px;color:var(--navy);">' + t('rs_title') + '</h3>' +
+          '<p style="margin:0;font-size:13px;font-weight:700;color:var(--muted);">' + t('rs_sub') + '</p>' +
+        '</div>' +
+        '<button type="button" class="topbar-pill" data-action="close-real-sim">' + t('p_close') + '</button>' +
+      '</div>' +
+      '<div class="real-sim-grid">' +
+        '<div class="rs-col">' +
+          '<h4>' + t('rs_real_title') + '</h4>' +
+          '<ul><li>' + t('rs_real_1') + '</li><li>' + t('rs_real_2') + '</li><li>' + t('rs_real_3') + '</li><li>' + t('rs_real_4') + '</li></ul>' +
+        '</div>' +
+        '<div class="rs-col is-sim">' +
+          '<h4>' + t('rs_sim_title') + '</h4>' +
+          '<ul><li>' + t('rs_sim_1') + '</li><li>' + t('rs_sim_2') + '</li><li>' + t('rs_sim_3') + '</li><li>' + t('rs_sim_4') + '</li></ul>' +
+        '</div>' +
+        '<div class="rs-col is-test">' +
+          '<h4>' + t('rs_test_title') + '</h4>' +
+          '<ul><li>' + t('rs_test_1') + '</li><li>' + t('rs_test_2') + '</li></ul>' +
+        '</div>' +
+      '</div>' +
+      '<button type="button" class="btn-primary" data-action="close-real-sim">' + t('p_close') + '</button>';
+    bd.classList.add('is-open');
   }
 
   function openParentSheet(html) {
@@ -1028,7 +1076,7 @@
   }
 
   document.addEventListener('click', function (e) {
-    if (e.target.id === 'pSheetBackdrop' || e.target.id === 'tSheetBackdrop') {
+    if (e.target.id === 'pSheetBackdrop' || e.target.id === 'tSheetBackdrop' || e.target.id === 'realSimBackdrop') {
       e.target.classList.remove('is-open');
       return;
     }
@@ -1039,6 +1087,14 @@
     var activeStudent = getStudent();
 
     switch (act) {
+      case 'open-real-sim':
+        openRealSimModal();
+        break;
+      case 'close-real-sim': {
+        var rsb = document.getElementById('realSimBackdrop');
+        if (rsb) rsb.classList.remove('is-open');
+        break;
+      }
       case 'jump-step':
         stopAutoPlay();
         applyStepPreset(parseInt(trg.getAttribute('data-step'), 10));
@@ -1342,6 +1398,17 @@
       applyStepPreset(parseInt(ev.data.step, 10));
       triggerSyncPulse();
       renderAll();
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      var rsb = document.getElementById('realSimBackdrop');
+      if (rsb && rsb.classList.contains('is-open')) rsb.classList.remove('is-open');
+      var psb = document.getElementById('pSheetBackdrop');
+      if (psb && psb.classList.contains('is-open')) psb.classList.remove('is-open');
+      var tsb = document.getElementById('tSheetBackdrop');
+      if (tsb && tsb.classList.contains('is-open')) tsb.classList.remove('is-open');
     }
   });
 

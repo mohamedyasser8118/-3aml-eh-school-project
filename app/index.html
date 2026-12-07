@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>رفيق | Rafeeq — A Day in Youssef's Life MVP</title>
+  <title>عامل ايه | 3aml eh — A Day in Youssef's Life MVP</title>
   <link rel="stylesheet" href="../assets/fonts/fonts.css" />
   <link rel="stylesheet" href="css/app.css" />
 </head>
@@ -20,7 +20,7 @@
           </svg>
         </span>
         <div>
-          <div class="brand-name" data-brand>رفيق</div>
+          <div class="brand-name" data-brand>عامل ايه</div>
           <div class="brand-sub" data-i18n="studio_subtitle">يوم في حياة يوسف — نموذج الـ MVP الأساسي</div>
         </div>
       </div>
@@ -81,6 +81,10 @@
           <i data-lucide="play"></i>
           <span data-i18n="autoplay_btn">تشغيل اليوم تلقائياً</span>
         </button>
+        <button type="button" class="studio-btn" data-action="open-real-sim">
+          <i data-lucide="info"></i>
+          <span data-i18n="real_sim_btn">حقيقي مقابل محاكاة</span>
+        </button>
         <a class="studio-back-link" href="../presentation/index.html#/4" data-i18n="back_to_deck">← العودة للعرض التقديمي</a>
       </div>
     </aside>
@@ -97,6 +101,7 @@
       </div>
       <div class="stage-mini-actions">
         <button type="button" class="studio-btn is-teal" id="stageAutoPlayBtn" data-action="toggle-autoplay"><i data-lucide="play"></i><span data-i18n="autoplay_btn">تشغيل</span></button>
+        <button type="button" class="studio-btn" data-action="open-real-sim" title="Real vs Simulated"><i data-lucide="info"></i></button>
         <button type="button" class="studio-btn" data-action="toggle-lang"><i data-lucide="languages"></i><span data-i18n="toggle_lang">English</span></button>
         <button type="button" class="studio-btn" data-action="reset-day"><i data-lucide="rotate-ccw"></i></button>
       </div>
@@ -106,6 +111,7 @@
     <div class="mobile-role-bar" id="mobileRoleBar">
       <button type="button" class="mobile-role-btn is-active" data-action="switch-mobile-role" data-role="parent" data-i18n="role_parent_pill">👩 نور — أم يوسف</button>
       <button type="button" class="mobile-role-btn" data-action="switch-mobile-role" data-role="teacher" data-i18n="role_teacher_pill">👩‍🏫 أ. سلمى — المعلمة</button>
+      <button type="button" class="mobile-lang-btn" data-action="open-real-sim" title="Real vs Simulated"><i data-lucide="info" style="width:15px;height:15px;"></i></button>
       <button type="button" class="mobile-lang-btn" data-action="toggle-lang" data-i18n="toggle_lang">English</button>
     </div>
 
@@ -129,6 +135,7 @@
             <i data-lucide="radio"></i>
           </div>
           <span class="sync-label" data-i18n="sync_live_badge">تزامن فوري ✓</span>
+          <span class="sim-chip" data-i18n="sim_badge">محاكاة بالمتصفح</span>
         </div>
 
         <!-- Parent App Column -->
@@ -143,6 +150,11 @@
         </div>
       </div>
     </main>
+
+    <!-- Studio Real vs Simulated Honesty Modal -->
+    <div class="real-sim-backdrop" id="realSimBackdrop" data-action="close-real-sim">
+      <div class="real-sim-modal" id="realSimModal" role="dialog" aria-modal="true" aria-labelledby="realSimTitle"></div>
+    </div>
   </div>
 
   <script src="../assets/vendor/lucide.min.js"></script>
